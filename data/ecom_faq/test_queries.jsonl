@@ -1,0 +1,564 @@
+{"id": "test_0001", "query": "在哪里查看预计出库日期", "faq_id": "FAQ_001", "subset": "standard", "is_ood": false}
+{"id": "test_0002", "query": "等半天了,仓库到底动没动啊", "faq_id": "FAQ_001", "subset": "colloquial", "is_ood": false}
+{"id": "test_0003", "query": "怎么还没发或", "faq_id": "FAQ_001", "subset": "typo", "is_ood": false}
+{"id": "test_0004", "query": "查询发出后的预计抵达日期", "faq_id": "FAQ_002", "subset": "standard", "is_ood": false}
+{"id": "test_0005", "query": "我周五出差,这货赶得及到吗", "faq_id": "FAQ_002", "subset": "colloquial", "is_ood": false}
+{"id": "test_0006", "query": "这个快递几天送搭", "faq_id": "FAQ_002", "subset": "typo", "is_ood": false}
+{"id": "test_0007", "query": "如何打开配送轨迹", "faq_id": "FAQ_003", "subset": "standard", "is_ood": false}
+{"id": "test_0008", "query": "哎帮瞅一眼那个件走到哪儿呗", "faq_id": "FAQ_003", "subset": "colloquial", "is_ood": false}
+{"id": "test_0009", "query": "在哪查勿流进度", "faq_id": "FAQ_003", "subset": "typo", "is_ood": false}
+{"id": "test_0010", "query": "运输轨迹停滞如何报异常", "faq_id": "FAQ_004", "subset": "standard", "is_ood": false}
+{"id": "test_0011", "query": "一直是那一行,我刷新也没变化呀", "faq_id": "FAQ_004", "subset": "colloquial", "is_ood": false}
+{"id": "test_0012", "query": "物流好久没更心", "faq_id": "FAQ_004", "subset": "typo", "is_ood": false}
+{"id": "test_0013", "query": "妥投状态下如何申报未收到", "faq_id": "FAQ_005", "subset": "standard", "is_ood": false}
+{"id": "test_0014", "query": "写着给我了,我翻楼道也找不到", "faq_id": "FAQ_005", "subset": "colloquial", "is_ood": false}
+{"id": "test_0015", "query": "显示己签收但没拿", "faq_id": "FAQ_005", "subset": "typo", "is_ood": false}
+{"id": "test_0016", "query": "运输途中遗失如何申请处理", "faq_id": "FAQ_006", "subset": "standard", "is_ood": false}
+{"id": "test_0017", "query": "网点说他们找不着那箱,现在呢", "faq_id": "FAQ_006", "subset": "colloquial", "is_ood": false}
+{"id": "test_0018", "query": "运书途中丢了怎么办", "faq_id": "FAQ_006", "subset": "typo", "is_ood": false}
+{"id": "test_0019", "query": "签收发现运输包装受损如何取证", "faq_id": "FAQ_007", "subset": "standard", "is_ood": false}
+{"id": "test_0020", "query": "这箱子给压成这样我还能接吗", "faq_id": "FAQ_007", "subset": "colloquial", "is_ood": false}
+{"id": "test_0021", "query": "外相压破该怎么处理", "faq_id": "FAQ_007", "subset": "typo", "is_ood": false}
+{"id": "test_0022", "query": "配送时可以指定送至家门吗", "faq_id": "FAQ_008", "subset": "standard", "is_ood": false}
+{"id": "test_0023", "query": "我抱着孩子下不去,能送上来么", "faq_id": "FAQ_008", "subset": "colloquial", "is_ood": false}
+{"id": "test_0024", "query": "快递可不可以送货尚门", "faq_id": "FAQ_008", "subset": "typo", "is_ood": false}
+{"id": "test_0025", "query": "如何重新获取柜机开门凭证", "faq_id": "FAQ_009", "subset": "standard", "is_ood": false}
+{"id": "test_0026", "query": "人都站柜子跟前了,没码咋整", "faq_id": "FAQ_009", "subset": "colloquial", "is_ood": false}
+{"id": "test_0027", "query": "快递柜没发取件马", "faq_id": "FAQ_009", "subset": "typo", "is_ood": false}
+{"id": "test_0028", "query": "代收站的超期保管规则在哪里看", "faq_id": "FAQ_010", "subset": "standard", "is_ood": false}
+{"id": "test_0029", "query": "我人在外地,那个件能先搁站里不", "faq_id": "FAQ_010", "subset": "colloquial", "is_ood": false}
+{"id": "test_0030", "query": "快递在译站能留多久", "faq_id": "FAQ_010", "subset": "typo", "is_ood": false}
+{"id": "test_0031", "query": "如何选择发货承运商", "faq_id": "FAQ_011", "subset": "standard", "is_ood": false}
+{"id": "test_0032", "query": "别给我发上次那家行不,我这取不了", "faq_id": "FAQ_011", "subset": "colloquial", "is_ood": false}
+{"id": "test_0033", "query": "可以只定一家快递吗", "faq_id": "FAQ_011", "subset": "typo", "is_ood": false}
+{"id": "test_0034", "query": "怎么查看本单的应付配送费用", "faq_id": "FAQ_012", "subset": "standard", "is_ood": false}
+{"id": "test_0035", "query": "东西便宜,就怕寄过来比货还贵", "faq_id": "FAQ_012", "subset": "colloquial", "is_ood": false}
+{"id": "test_0036", "query": "这单要多少油费", "faq_id": "FAQ_012", "subset": "typo", "is_ood": false}
+{"id": "test_0037", "query": "在哪里核对商品的可送达区域", "faq_id": "FAQ_013", "subset": "standard", "is_ood": false}
+{"id": "test_0038", "query": "平台老让我改地址,我这儿不发吗", "faq_id": "FAQ_013", "subset": "colloquial", "is_ood": false}
+{"id": "test_0039", "query": "我们这块能配宋吗", "faq_id": "FAQ_013", "subset": "typo", "is_ood": false}
+{"id": "test_0040", "query": "怎么选送货日期和时段", "faq_id": "FAQ_014", "subset": "standard", "is_ood": false}
+{"id": "test_0041", "query": "我六点才回,别下午就往家送能成吗", "faq_id": "FAQ_014", "subset": "colloquial", "is_ood": false}
+{"id": "test_0042", "query": "怎么预月配送", "faq_id": "FAQ_014", "subset": "typo", "is_ood": false}
+{"id": "test_0043", "query": "同笔订单分箱运输是什么原因", "faq_id": "FAQ_015", "subset": "standard", "is_ood": false}
+{"id": "test_0044", "query": "买一堆结果只到一袋,说是还有一件?", "faq_id": "FAQ_015", "subset": "colloquial", "is_ood": false}
+{"id": "test_0045", "query": "一单为什么分成好几个报裹", "faq_id": "FAQ_015", "subset": "typo", "is_ood": false}
+{"id": "test_0046", "query": "同店多单如何申请合箱寄送", "faq_id": "FAQ_016", "subset": "standard", "is_ood": false}
+{"id": "test_0047", "query": "先别寄,我还有一单,搭一块儿行吗", "faq_id": "FAQ_016", "subset": "colloquial", "is_ood": false}
+{"id": "test_0048", "query": "几个定单能合并发货么", "faq_id": "FAQ_016", "subset": "typo", "is_ood": false}
+{"id": "test_0049", "query": "首次投递未成功如何安排复投", "faq_id": "FAQ_017", "subset": "standard", "is_ood": false}
+{"id": "test_0050", "query": "没接着电话,现在让师傅再来一次行吗", "faq_id": "FAQ_017", "subset": "colloquial", "is_ood": false}
+{"id": "test_0051", "query": "没人拿会二次派宋吗", "faq_id": "FAQ_017", "subset": "typo", "is_ood": false}
+{"id": "test_0052", "query": "在途快件如何申请改址", "faq_id": "FAQ_018", "subset": "standard", "is_ood": false}
+{"id": "test_0053", "query": "都走一半了,临时要搬家还能截住吧", "faq_id": "FAQ_018", "subset": "colloquial", "is_ood": false}
+{"id": "test_0054", "query": "发货后能改地止不", "faq_id": "FAQ_018", "subset": "typo", "is_ood": false}
+{"id": "test_0055", "query": "冷冻食品是否采用控温运输", "faq_id": "FAQ_019", "subset": "standard", "is_ood": false}
+{"id": "test_0056", "query": "天这么热,鱼寄过来不会化一地吧", "faq_id": "FAQ_019", "subset": "colloquial", "is_ood": false}
+{"id": "test_0057", "query": "冷冻品走冷连吗", "faq_id": "FAQ_019", "subset": "typo", "is_ood": false}
+{"id": "test_0058", "query": "件已返回商家如何继续处理", "faq_id": "FAQ_020", "subset": "standard", "is_ood": false}
+{"id": "test_0059", "query": "唉又给退回去了,可我还要这个啊", "faq_id": "FAQ_020", "subset": "colloquial", "is_ood": false}
+{"id": "test_0060", "query": "快递原路退会怎么办", "faq_id": "FAQ_020", "subset": "typo", "is_ood": false}
+{"id": "test_0061", "query": "无理由退货的申请入口在哪里", "faq_id": "FAQ_021", "subset": "standard", "is_ood": false}
+{"id": "test_0062", "query": "没穿过就试一下,想给退喽怎么弄", "faq_id": "FAQ_021", "subset": "colloquial", "is_ood": false}
+{"id": "test_0063", "query": "七天无理有在哪申请", "faq_id": "FAQ_021", "subset": "typo", "is_ood": false}
+{"id": "test_0064", "query": "退件的邮资如何分担", "faq_id": "FAQ_022", "subset": "standard", "is_ood": false}
+{"id": "test_0065", "query": "退回去这一程得我出钱呀", "faq_id": "FAQ_022", "subset": "colloquial", "is_ood": false}
+{"id": "test_0066", "query": "退货油费谁出", "faq_id": "FAQ_022", "subset": "typo", "is_ood": false}
+{"id": "test_0067", "query": "如何为已收商品更换规格尺寸", "faq_id": "FAQ_023", "subset": "standard", "is_ood": false}
+{"id": "test_0068", "query": "这条裤子勒得慌,换个大点的呗", "faq_id": "FAQ_023", "subset": "colloquial", "is_ood": false}
+{"id": "test_0069", "query": "想换大一马", "faq_id": "FAQ_023", "subset": "typo", "is_ood": false}
+{"id": "test_0070", "query": "商品错发颜色怎么提交证据", "faq_id": "FAQ_024", "subset": "standard", "is_ood": false}
+{"id": "test_0071", "query": "图上选的红,手里是黄,这找谁", "faq_id": "FAQ_024", "subset": "colloquial", "is_ood": false}
+{"id": "test_0072", "query": "颜涩发错了怎么申报", "faq_id": "FAQ_024", "subset": "typo", "is_ood": false}
+{"id": "test_0073", "query": "收到的随箱部件不全如何报售后", "faq_id": "FAQ_025", "subset": "standard", "is_ood": false}
+{"id": "test_0074", "query": "翻遍了也没那个转接头啊,怎么补", "faq_id": "FAQ_025", "subset": "colloquial", "is_ood": false}
+{"id": "test_0075", "query": "包里少赔件咋办", "faq_id": "FAQ_025", "subset": "typo", "is_ood": false}
+{"id": "test_0076", "query": "商品初次签收即损坏如何申请售后", "faq_id": "FAQ_026", "subset": "standard", "is_ood": false}
+{"id": "test_0077", "query": "箱没事,里头盘子成两半了", "faq_id": "FAQ_026", "subset": "colloquial", "is_ood": false}
+{"id": "test_0078", "query": "到手商平已经摔坏", "faq_id": "FAQ_026", "subset": "typo", "is_ood": false}
+{"id": "test_0079", "query": "质保期内维修流程是什么", "faq_id": "FAQ_027", "subset": "standard", "is_ood": false}
+{"id": "test_0080", "query": "之前还好好的,现在彻底不转了,能修吧", "faq_id": "FAQ_027", "subset": "colloquial", "is_ood": false}
+{"id": "test_0081", "query": "还在保休期如何报修", "faq_id": "FAQ_027", "subset": "typo", "is_ood": false}
+{"id": "test_0082", "query": "怎样核对设备剩余保修期限", "faq_id": "FAQ_028", "subset": "standard", "is_ood": false}
+{"id": "test_0083", "query": "保卡找不着,还能查到哪年到期吗", "faq_id": "FAQ_028", "subset": "colloquial", "is_ood": false}
+{"id": "test_0084", "query": "保修期献在哪里查", "faq_id": "FAQ_028", "subset": "typo", "is_ood": false}
+{"id": "test_0085", "query": "在哪里查询售后收货地址", "faq_id": "FAQ_029", "subset": "standard", "is_ood": false}
+{"id": "test_0086", "query": "单子都过了,我还不知道寄哪儿啊", "faq_id": "FAQ_029", "subset": "colloquial", "is_ood": false}
+{"id": "test_0087", "query": "退货地止在哪", "faq_id": "FAQ_029", "subset": "typo", "is_ood": false}
+{"id": "test_0088", "query": "退件上门揽收如何安排", "faq_id": "FAQ_030", "subset": "standard", "is_ood": false}
+{"id": "test_0089", "query": "箱子太沉了,麻烦来拿行不", "faq_id": "FAQ_030", "subset": "colloquial", "is_ood": false}
+{"id": "test_0090", "query": "退货尚门取件怎么预定", "faq_id": "FAQ_030", "subset": "typo", "is_ood": false}
+{"id": "test_0091", "query": "自行退件的运单登记入口在哪里", "faq_id": "FAQ_031", "subset": "standard", "is_ood": false}
+{"id": "test_0092", "query": "件寄出都一天了,页面还让我操作啥", "faq_id": "FAQ_031", "subset": "colloquial", "is_ood": false}
+{"id": "test_0093", "query": "自寄的运蛋填哪里", "faq_id": "FAQ_031", "subset": "typo", "is_ood": false}
+{"id": "test_0094", "query": "如何查询商家签收后的验货进度", "faq_id": "FAQ_032", "subset": "standard", "is_ood": false}
+{"id": "test_0095", "query": "他们都拿到货两天了,还要我等呀", "faq_id": "FAQ_032", "subset": "colloquial", "is_ood": false}
+{"id": "test_0096", "query": "卖家收了退或一直不处理", "faq_id": "FAQ_032", "subset": "typo", "is_ood": false}
+{"id": "test_0097", "query": "如何取消进行中的退货申请", "faq_id": "FAQ_033", "subset": "standard", "is_ood": false}
+{"id": "test_0098", "query": "我家里又说留着,刚那申请怎么收回", "faq_id": "FAQ_033", "subset": "colloquial", "is_ood": false}
+{"id": "test_0099", "query": "撤消退换货在哪里", "faq_id": "FAQ_033", "subset": "typo", "is_ood": false}
+{"id": "test_0100", "query": "平台申诉入口以及提交材料在哪里", "faq_id": "FAQ_034", "subset": "standard", "is_ood": false}
+{"id": "test_0101", "query": "店家就回两个字不给,能找官方看看吗", "faq_id": "FAQ_034", "subset": "colloquial", "is_ood": false}
+{"id": "test_0102", "query": "买家售后被拒怎么找平抬", "faq_id": "FAQ_034", "subset": "typo", "is_ood": false}
+{"id": "test_0103", "query": "如何核对退件中是否包括随单礼品", "faq_id": "FAQ_035", "subset": "standard", "is_ood": false}
+{"id": "test_0104", "query": "赠的小袋子我还在,到底寄不寄", "faq_id": "FAQ_035", "subset": "colloquial", "is_ood": false}
+{"id": "test_0105", "query": "退货怎办曾品", "faq_id": "FAQ_035", "subset": "typo", "is_ood": false}
+{"id": "test_0106", "query": "拆封状态是否会影响退货资格", "faq_id": "FAQ_036", "subset": "standard", "is_ood": false}
+{"id": "test_0107", "query": "研究半天没用上,盒拆了,给退吗", "faq_id": "FAQ_036", "subset": "colloquial", "is_ood": false}
+{"id": "test_0108", "query": "拆峰还能退货吗", "faq_id": "FAQ_036", "subset": "typo", "is_ood": false}
+{"id": "test_0109", "query": "如何查看换货补寄件的配送轨迹", "faq_id": "FAQ_037", "subset": "standard", "is_ood": false}
+{"id": "test_0110", "query": "换我的那个咋没动静,新件在哪看", "faq_id": "FAQ_037", "subset": "colloquial", "is_ood": false}
+{"id": "test_0111", "query": "换货的新包果到哪了", "faq_id": "FAQ_037", "subset": "typo", "is_ood": false}
+{"id": "test_0112", "query": "售后期限已过如何提出退回请求", "faq_id": "FAQ_038", "subset": "standard", "is_ood": false}
+{"id": "test_0113", "query": "刚想起来这单要退,早过七天了呀", "faq_id": "FAQ_038", "subset": "colloquial", "is_ood": false}
+{"id": "test_0114", "query": "超过退货期献还可以退吗", "faq_id": "FAQ_038", "subset": "typo", "is_ood": false}
+{"id": "test_0115", "query": "购买组合装可以按子商品退回吗", "faq_id": "FAQ_039", "subset": "standard", "is_ood": false}
+{"id": "test_0116", "query": "两件一起买的,上衣留,裤子退成不成", "faq_id": "FAQ_039", "subset": "colloquial", "is_ood": false}
+{"id": "test_0117", "query": "套妆能只退一件吗", "faq_id": "FAQ_039", "subset": "typo", "is_ood": false}
+{"id": "test_0118", "query": "投保订单发生退件后如何申请理赔", "faq_id": "FAQ_040", "subset": "standard", "is_ood": false}
+{"id": "test_0119", "query": "都给投了保咋还没给油钱呢", "faq_id": "FAQ_040", "subset": "colloquial", "is_ood": false}
+{"id": "test_0120", "query": "运费险怎么理陪", "faq_id": "FAQ_040", "subset": "typo", "is_ood": false}
+{"id": "test_0121", "query": "如何查询返款的预计入账日", "faq_id": "FAQ_041", "subset": "standard", "is_ood": false}
+{"id": "test_0122", "query": "我等着用钱呢,这笔还得等几天呀", "faq_id": "FAQ_041", "subset": "colloquial", "is_ood": false}
+{"id": "test_0123", "query": "退款多久到帐", "faq_id": "FAQ_041", "subset": "typo", "is_ood": false}
+{"id": "test_0124", "query": "怎样查退款的收款账户", "faq_id": "FAQ_042", "subset": "standard", "is_ood": false}
+{"id": "test_0125", "query": "怎么找不着,到底退哪张卡了", "faq_id": "FAQ_042", "subset": "colloquial", "is_ood": false}
+{"id": "test_0126", "query": "退宽会到哪个账户", "faq_id": "FAQ_042", "subset": "typo", "is_ood": false}
+{"id": "test_0127", "query": "退款状态成功但资金未到账如何追踪", "faq_id": "FAQ_043", "subset": "standard", "is_ood": false}
+{"id": "test_0128", "query": "订单说搞定了,我翻半天一分没见呀", "faq_id": "FAQ_043", "subset": "colloquial", "is_ood": false}
+{"id": "test_0129", "query": "显示退成攻但钱没进来", "faq_id": "FAQ_043", "subset": "typo", "is_ood": false}
+{"id": "test_0130", "query": "如何解释实付与退款金额的差额", "faq_id": "FAQ_044", "subset": "standard", "is_ood": false}
+{"id": "test_0131", "query": "不是,我给了九十多,就回来八十几?", "faq_id": "FAQ_044", "subset": "colloquial", "is_ood": false}
+{"id": "test_0132", "query": "退款金娥怎么少了", "faq_id": "FAQ_044", "subset": "typo", "is_ood": false}
+{"id": "test_0133", "query": "如何按订单子项发起部分退款", "faq_id": "FAQ_045", "subset": "standard", "is_ood": false}
+{"id": "test_0134", "query": "其它的都要,别给我全退了呀", "faq_id": "FAQ_045", "subset": "colloquial", "is_ood": false}
+{"id": "test_0135", "query": "怎么部份退款", "faq_id": "FAQ_045", "subset": "typo", "is_ood": false}
+{"id": "test_0136", "query": "待发货状态能否申请仅退款", "faq_id": "FAQ_046", "subset": "standard", "is_ood": false}
+{"id": "test_0137", "query": "还在仓库呢,钱先给我退回来呗", "faq_id": "FAQ_046", "subset": "colloquial", "is_ood": false}
+{"id": "test_0138", "query": "没发或可以退款吗", "faq_id": "FAQ_046", "subset": "typo", "is_ood": false}
+{"id": "test_0139", "query": "运输途中能否办理无需寄回的退款", "faq_id": "FAQ_047", "subset": "standard", "is_ood": false}
+{"id": "test_0140", "query": "都上车了,我还没拿到,能单退钱不", "faq_id": "FAQ_047", "subset": "colloquial", "is_ood": false}
+{"id": "test_0141", "query": "发货后能仅退宽吗", "faq_id": "FAQ_047", "subset": "typo", "is_ood": false}
+{"id": "test_0142", "query": "如何跟踪退款单当前处理阶段", "faq_id": "FAQ_048", "subset": "standard", "is_ood": false}
+{"id": "test_0143", "query": "前天点完退,就没看过,去哪瞅一眼", "faq_id": "FAQ_048", "subset": "colloquial", "is_ood": false}
+{"id": "test_0144", "query": "在哪里看退款近度", "faq_id": "FAQ_048", "subset": "typo", "is_ood": false}
+{"id": "test_0145", "query": "原退款流程结束后可否申请新退款单", "faq_id": "FAQ_049", "subset": "standard", "is_ood": false}
+{"id": "test_0146", "query": "那条退钱的单子没了,我得再来一遍吗", "faq_id": "FAQ_049", "subset": "colloquial", "is_ood": false}
+{"id": "test_0147", "query": "退款被关毕还能再申请吗", "faq_id": "FAQ_049", "subset": "typo", "is_ood": false}
+{"id": "test_0148", "query": "原支付银行账户注销时如何追查退款", "faq_id": "FAQ_050", "subset": "standard", "is_ood": false}
+{"id": "test_0149", "query": "那卡去年就没了啊,还能打回我这儿么", "faq_id": "FAQ_050", "subset": "colloquial", "is_ood": false}
+{"id": "test_0150", "query": "银航卡已经注销了怎么收退款", "faq_id": "FAQ_050", "subset": "typo", "is_ood": false}
+{"id": "test_0151", "query": "分期返款如何在还款计划体现", "faq_id": "FAQ_051", "subset": "standard", "is_ood": false}
+{"id": "test_0152", "query": "货都退了,怎么还提示我下月还呀", "faq_id": "FAQ_051", "subset": "colloquial", "is_ood": false}
+{"id": "test_0153", "query": "分琪付款退款怎么走", "faq_id": "FAQ_051", "subset": "typo", "is_ood": false}
+{"id": "test_0154", "query": "礼品卡付款部分的退款去向是什么", "faq_id": "FAQ_052", "subset": "standard", "is_ood": false}
+{"id": "test_0155", "query": "我刷的是卡券里的钱,给加回卡上吗", "faq_id": "FAQ_052", "subset": "colloquial", "is_ood": false}
+{"id": "test_0156", "query": "礼品咔付的钱能退回么", "faq_id": "FAQ_052", "subset": "typo", "is_ood": false}
+{"id": "test_0157", "query": "退单时已核销优惠券如何处理", "faq_id": "FAQ_053", "subset": "standard", "is_ood": false}
+{"id": "test_0158", "query": "我还想拿那个券重新拍,没了咋办", "faq_id": "FAQ_053", "subset": "colloquial", "is_ood": false}
+{"id": "test_0159", "query": "退单能退优会券嘛", "faq_id": "FAQ_053", "subset": "typo", "is_ood": false}
+{"id": "test_0160", "query": "如何提交订单的降价补偿申请", "faq_id": "FAQ_054", "subset": "standard", "is_ood": false}
+{"id": "test_0161", "query": "我昨天才买!今天就少三十,给补不", "faq_id": "FAQ_054", "subset": "colloquial", "is_ood": false}
+{"id": "test_0162", "query": "降价怎么申价抱", "faq_id": "FAQ_054", "subset": "typo", "is_ood": false}
+{"id": "test_0163", "query": "如何查询差价保障的到期日期", "faq_id": "FAQ_055", "subset": "standard", "is_ood": false}
+{"id": "test_0164", "query": "我记不住买了几天了,保价还有多久呀", "faq_id": "FAQ_055", "subset": "colloquial", "is_ood": false}
+{"id": "test_0165", "query": "价保期献在哪看", "faq_id": "FAQ_055", "subset": "typo", "is_ood": false}
+{"id": "test_0166", "query": "价保申请未通过有哪些核对项", "faq_id": "FAQ_056", "subset": "standard", "is_ood": false}
+{"id": "test_0167", "query": "我看就是同一个东西,怎么老说不给啊", "faq_id": "FAQ_056", "subset": "colloquial", "is_ood": false}
+{"id": "test_0168", "query": "价保申清怎么失败了", "faq_id": "FAQ_056", "subset": "typo", "is_ood": false}
+{"id": "test_0169", "query": "如何查询补差款的预计入账时间", "faq_id": "FAQ_057", "subset": "standard", "is_ood": false}
+{"id": "test_0170", "query": "同意了半天,差额在哪呢还没给呀", "faq_id": "FAQ_057", "subset": "colloquial", "is_ood": false}
+{"id": "test_0171", "query": "保价的钱啥时到帐", "faq_id": "FAQ_057", "subset": "typo", "is_ood": false}
+{"id": "test_0172", "query": "领券导致的实际价差是否适用价格保护", "faq_id": "FAQ_058", "subset": "standard", "is_ood": false}
+{"id": "test_0173", "query": "标价一样,现在发了券便宜了,也能赔吧", "faq_id": "FAQ_058", "subset": "colloquial", "is_ood": false}
+{"id": "test_0174", "query": "用卷降价可以价保吗", "faq_id": "FAQ_058", "subset": "typo", "is_ood": false}
+{"id": "test_0175", "query": "已领取补差后能否发起后续价保", "faq_id": "FAQ_059", "subset": "standard", "is_ood": false}
+{"id": "test_0176", "query": "上回才退我两块,这回又跌了五块呢", "faq_id": "FAQ_059", "subset": "colloquial", "is_ood": false}
+{"id": "test_0177", "query": "能重腹申请价保吗", "faq_id": "FAQ_059", "subset": "typo", "is_ood": false}
+{"id": "test_0178", "query": "重复付款如何提交退款核查", "faq_id": "FAQ_060", "subset": "standard", "is_ood": false}
+{"id": "test_0179", "query": "我点了一下就收我两回,这个怎么退", "faq_id": "FAQ_060", "subset": "colloquial", "is_ood": false}
+{"id": "test_0180", "query": "重复扣宽怎么退一个", "faq_id": "FAQ_060", "subset": "typo", "is_ood": false}
+{"id": "test_0181", "query": "本单可选付款渠道在哪里查询", "faq_id": "FAQ_061", "subset": "standard", "is_ood": false}
+{"id": "test_0182", "query": "我没带卡,手机上还能怎么给钱", "faq_id": "FAQ_061", "subset": "colloquial", "is_ood": false}
+{"id": "test_0183", "query": "有什么支附方式", "faq_id": "FAQ_061", "subset": "typo", "is_ood": false}
+{"id": "test_0184", "query": "如何处理收银台交易失败提示", "faq_id": "FAQ_062", "subset": "standard", "is_ood": false}
+{"id": "test_0185", "query": "点了好几回,都说不让付,怎么回事啊", "faq_id": "FAQ_062", "subset": "colloquial", "is_ood": false}
+{"id": "test_0186", "query": "交意失败怎么办", "faq_id": "FAQ_062", "subset": "typo", "is_ood": false}
+{"id": "test_0187", "query": "支付结果未同步到订单怎么处理", "faq_id": "FAQ_063", "subset": "standard", "is_ood": false}
+{"id": "test_0188", "query": "我钱都给了,怎么那按钮还亮着啊", "faq_id": "FAQ_063", "subset": "colloquial", "is_ood": false}
+{"id": "test_0189", "query": "己扣款还显示待支付", "faq_id": "FAQ_063", "subset": "typo", "is_ood": false}
+{"id": "test_0190", "query": "如何查看本单支付截止时间", "faq_id": "FAQ_064", "subset": "standard", "is_ood": false}
+{"id": "test_0191", "query": "我办完事再付行吗,怕回来单没了", "faq_id": "FAQ_064", "subset": "colloquial", "is_ood": false}
+{"id": "test_0192", "query": "在哪看付款倒记时", "faq_id": "FAQ_064", "subset": "typo", "is_ood": false}
+{"id": "test_0193", "query": "如何生成订单的代付款请求", "faq_id": "FAQ_065", "subset": "standard", "is_ood": false}
+{"id": "test_0194", "query": "能发给家里帮我把这笔给了么", "faq_id": "FAQ_065", "subset": "colloquial", "is_ood": false}
+{"id": "test_0195", "query": "怎么发起带付", "faq_id": "FAQ_065", "subset": "typo", "is_ood": false}
+{"id": "test_0196", "query": "如何确认下单可用的分期方案", "faq_id": "FAQ_066", "subset": "standard", "is_ood": false}
+{"id": "test_0197", "query": "一下全给有点贵,能一个月一个月来不", "faq_id": "FAQ_066", "subset": "colloquial", "is_ood": false}
+{"id": "test_0198", "query": "这个能分琪付吗", "faq_id": "FAQ_066", "subset": "typo", "is_ood": false}
+{"id": "test_0199", "query": "如何核实交易渠道的支付限额", "faq_id": "FAQ_067", "subset": "standard", "is_ood": false}
+{"id": "test_0200", "query": "有余额啊,怎么偏不让我付这么多", "faq_id": "FAQ_067", "subset": "colloquial", "is_ood": false}
+{"id": "test_0201", "query": "付款提示超限娥", "faq_id": "FAQ_067", "subset": "typo", "is_ood": false}
+{"id": "test_0202", "query": "礼品卡绑定和核销在哪里操作", "faq_id": "FAQ_068", "subset": "standard", "is_ood": false}
+{"id": "test_0203", "query": "别人送我张卡,这一单能拿来用吗", "faq_id": "FAQ_068", "subset": "colloquial", "is_ood": false}
+{"id": "test_0204", "query": "里品卡怎么抵货款", "faq_id": "FAQ_068", "subset": "typo", "is_ood": false}
+{"id": "test_0205", "query": "怎样查看礼品卡的可用余额", "faq_id": "FAQ_069", "subset": "standard", "is_ood": false}
+{"id": "test_0206", "query": "那张卡还够不够买这玩意儿啊", "faq_id": "FAQ_069", "subset": "colloquial", "is_ood": false}
+{"id": "test_0207", "query": "礼品卡余娥哪儿看", "faq_id": "FAQ_069", "subset": "typo", "is_ood": false}
+{"id": "test_0208", "query": "怎样领取适用于商品的优惠券", "faq_id": "FAQ_070", "subset": "standard", "is_ood": false}
+{"id": "test_0209", "query": "别先付,我记得有张能领在哪儿啊", "faq_id": "FAQ_070", "subset": "colloquial", "is_ood": false}
+{"id": "test_0210", "query": "怎么领优会劵", "faq_id": "FAQ_070", "subset": "typo", "is_ood": false}
+{"id": "test_0211", "query": "结算页怎样切换所用优惠券", "faq_id": "FAQ_071", "subset": "standard", "is_ood": false}
+{"id": "test_0212", "query": "券都领到了,付款页怎么给它加进去呀", "faq_id": "FAQ_071", "subset": "colloquial", "is_ood": false}
+{"id": "test_0213", "query": "结算怎么使用户惠券", "faq_id": "FAQ_071", "subset": "typo", "is_ood": false}
+{"id": "test_0214", "query": "优惠券未通过结算条件怎么排查", "faq_id": "FAQ_072", "subset": "standard", "is_ood": false}
+{"id": "test_0215", "query": "刚领的一转头就用不上,哪儿不对", "faq_id": "FAQ_072", "subset": "colloquial", "is_ood": false}
+{"id": "test_0216", "query": "优惠卷怎么用不撩", "faq_id": "FAQ_072", "subset": "typo", "is_ood": false}
+{"id": "test_0217", "query": "哪些金额计入优惠券门槛", "faq_id": "FAQ_073", "subset": "standard", "is_ood": false}
+{"id": "test_0218", "query": "两样加起来超了啊,怎么还说凑不够", "faq_id": "FAQ_073", "subset": "colloquial", "is_ood": false}
+{"id": "test_0219", "query": "用券门槛金娥怎么计算", "faq_id": "FAQ_073", "subset": "typo", "is_ood": false}
+{"id": "test_0220", "query": "怎样确认不同发放渠道的券可否叠用", "faq_id": "FAQ_074", "subset": "standard", "is_ood": false}
+{"id": "test_0221", "query": "我不想二选一,这俩能都算进去吧", "faq_id": "FAQ_074", "subset": "colloquial", "is_ood": false}
+{"id": "test_0222", "query": "店券和平抬券能叠加不", "faq_id": "FAQ_074", "subset": "typo", "is_ood": false}
+{"id": "test_0223", "query": "过期抵用券如何核对补发资格", "faq_id": "FAQ_075", "subset": "standard", "is_ood": false}
+{"id": "test_0224", "query": "忘了昨儿截止,券能救回来吗", "faq_id": "FAQ_075", "subset": "colloquial", "is_ood": false}
+{"id": "test_0225", "query": "过琪的优惠券能恢复吗", "faq_id": "FAQ_075", "subset": "typo", "is_ood": false}
+{"id": "test_0226", "query": "如何将账户积分用于订单付款", "faq_id": "FAQ_076", "subset": "standard", "is_ood": false}
+{"id": "test_0227", "query": "攒一堆分了,买这个能当钱花吗", "faq_id": "FAQ_076", "subset": "colloquial", "is_ood": false}
+{"id": "test_0228", "query": "付款怎么用积份抵扣", "faq_id": "FAQ_076", "subset": "typo", "is_ood": false}
+{"id": "test_0229", "query": "促销价未计入本单应如何检查", "faq_id": "FAQ_077", "subset": "standard", "is_ood": false}
+{"id": "test_0230", "query": "写的八折,到付款怎么一分没便宜", "faq_id": "FAQ_077", "subset": "colloquial", "is_ood": false}
+{"id": "test_0231", "query": "活东价在收银台没生效", "faq_id": "FAQ_077", "subset": "typo", "is_ood": false}
+{"id": "test_0232", "query": "在哪里选择此次支付的绑定银行卡", "faq_id": "FAQ_078", "subset": "standard", "is_ood": false}
+{"id": "test_0233", "query": "别从那张扣,给我换成我新办的呗", "faq_id": "FAQ_078", "subset": "colloquial", "is_ood": false}
+{"id": "test_0234", "query": "结账怎么换银航卡", "faq_id": "FAQ_078", "subset": "typo", "is_ood": false}
+{"id": "test_0235", "query": "忘记付款验证密码如何重置", "faq_id": "FAQ_079", "subset": "standard", "is_ood": false}
+{"id": "test_0236", "query": "嗯登录我能进,就是付钱那几个数忘啦", "faq_id": "FAQ_079", "subset": "colloquial", "is_ood": false}
+{"id": "test_0237", "query": "忘了支付密马咋找回", "faq_id": "FAQ_079", "subset": "typo", "is_ood": false}
+{"id": "test_0238", "query": "收银台是否支持混合支付渠道", "faq_id": "FAQ_080", "subset": "standard", "is_ood": false}
+{"id": "test_0239", "query": "我里面还有点钱,先花掉再刷卡成吗", "faq_id": "FAQ_080", "subset": "colloquial", "is_ood": false}
+{"id": "test_0240", "query": "余娥加银行卡能一起付吗", "faq_id": "FAQ_080", "subset": "typo", "is_ood": false}
+{"id": "test_0241", "query": "发票申请功能在订单哪里", "faq_id": "FAQ_081", "subset": "standard", "is_ood": false}
+{"id": "test_0242", "query": "我单位等我报账呢,票咋弄出来", "faq_id": "FAQ_081", "subset": "colloquial", "is_ood": false}
+{"id": "test_0243", "query": "怎么开发飘", "faq_id": "FAQ_081", "subset": "typo", "is_ood": false}
+{"id": "test_0244", "query": "电子票据的获取入口在哪里", "faq_id": "FAQ_082", "subset": "standard", "is_ood": false}
+{"id": "test_0245", "query": "说早发了,我翻邮箱没见,能重下吧", "faq_id": "FAQ_082", "subset": "colloquial", "is_ood": false}
+{"id": "test_0246", "query": "发飘文件哪里下载", "faq_id": "FAQ_082", "subset": "typo", "is_ood": false}
+{"id": "test_0247", "query": "发票上的购方抬头如何更正", "faq_id": "FAQ_083", "subset": "standard", "is_ood": false}
+{"id": "test_0248", "query": "我把分公司的名写成总公司的了,给改呗", "faq_id": "FAQ_083", "subset": "colloquial", "is_ood": false}
+{"id": "test_0249", "query": "发票台头填错怎么改", "faq_id": "FAQ_083", "subset": "typo", "is_ood": false}
+{"id": "test_0250", "query": "企业普通电子发票所需字段有哪些", "faq_id": "FAQ_084", "subset": "standard", "is_ood": false}
+{"id": "test_0251", "query": "我只记着单位名,税号也得去问呀", "faq_id": "FAQ_084", "subset": "colloquial", "is_ood": false}
+{"id": "test_0252", "query": "开公司发飘需要填什么", "faq_id": "FAQ_084", "subset": "typo", "is_ood": false}
+{"id": "test_0253", "query": "在哪里核实专用发票的开具资格", "faq_id": "FAQ_085", "subset": "standard", "is_ood": false}
+{"id": "test_0254", "query": "办公室说普票不报,能给弄专用的嘛", "faq_id": "FAQ_085", "subset": "colloquial", "is_ood": false}
+{"id": "test_0255", "query": "能开增直税专票么", "faq_id": "FAQ_085", "subset": "typo", "is_ood": false}
+{"id": "test_0256", "query": "商品有促销时发票金额从哪里算", "faq_id": "FAQ_086", "subset": "standard", "is_ood": false}
+{"id": "test_0257", "query": "我想按牌子上写的报,开出来数咋小了", "faq_id": "FAQ_086", "subset": "colloquial", "is_ood": false}
+{"id": "test_0258", "query": "发票金娥为什么低于标价", "faq_id": "FAQ_086", "subset": "typo", "is_ood": false}
+{"id": "test_0259", "query": "多笔订单的发票如何合并申请", "faq_id": "FAQ_087", "subset": "standard", "is_ood": false}
+{"id": "test_0260", "query": "一张张报太烦了,能不能并成一张呀", "faq_id": "FAQ_087", "subset": "colloquial", "is_ood": false}
+{"id": "test_0261", "query": "多个定单能合开票吗", "faq_id": "FAQ_087", "subset": "typo", "is_ood": false}
+{"id": "test_0262", "query": "单笔订单拆分开票如何办理", "faq_id": "FAQ_088", "subset": "standard", "is_ood": false}
+{"id": "test_0263", "query": "一半我报一半她报,开两份成吗", "faq_id": "FAQ_088", "subset": "colloquial", "is_ood": false}
+{"id": "test_0264", "query": "一单怎么分开开发飘", "faq_id": "FAQ_088", "subset": "typo", "is_ood": false}
+{"id": "test_0265", "query": "退货后已开具的票据怎么调整", "faq_id": "FAQ_089", "subset": "standard", "is_ood": false}
+{"id": "test_0266", "query": "财务都收了票,后来货退了这咋整", "faq_id": "FAQ_089", "subset": "colloquial", "is_ood": false}
+{"id": "test_0267", "query": "退货后原发飘怎么处理", "faq_id": "FAQ_089", "subset": "typo", "is_ood": false}
+{"id": "test_0268", "query": "如何纠正电子票递送的邮箱地址", "faq_id": "FAQ_090", "subset": "standard", "is_ood": false}
+{"id": "test_0269", "query": "刚才邮箱手快输岔了再给我发一次吧", "faq_id": "FAQ_090", "subset": "colloquial", "is_ood": false}
+{"id": "test_0270", "query": "发票邮相填错了", "faq_id": "FAQ_090", "subset": "typo", "is_ood": false}
+{"id": "test_0271", "query": "怎样核实订单发票的办理状态", "faq_id": "FAQ_091", "subset": "standard", "is_ood": false}
+{"id": "test_0272", "query": "点完就没声了,开到哪一步啦", "faq_id": "FAQ_091", "subset": "colloquial", "is_ood": false}
+{"id": "test_0273", "query": "发票近度哪里查", "faq_id": "FAQ_091", "subset": "typo", "is_ood": false}
+{"id": "test_0274", "query": "历史已完成订单如何申请补开凭证", "faq_id": "FAQ_092", "subset": "standard", "is_ood": false}
+{"id": "test_0275", "query": "前阵买的当时没要票,现在得报销呀", "faq_id": "FAQ_092", "subset": "colloquial", "is_ood": false}
+{"id": "test_0276", "query": "旧单还能补开发飘吗", "faq_id": "FAQ_092", "subset": "typo", "is_ood": false}
+{"id": "test_0277", "query": "运费开票主体和办理方式如何核对", "faq_id": "FAQ_093", "subset": "standard", "is_ood": false}
+{"id": "test_0278", "query": "货的票有了,还差那十几块的邮费票啊", "faq_id": "FAQ_093", "subset": "colloquial", "is_ood": false}
+{"id": "test_0279", "query": "油费能开发票嘛", "faq_id": "FAQ_093", "subset": "typo", "is_ood": false}
+{"id": "test_0280", "query": "如何获取本订单的交易明细凭证", "faq_id": "FAQ_094", "subset": "standard", "is_ood": false}
+{"id": "test_0281", "query": "得对账,想看钱每项都扣到哪儿了", "faq_id": "FAQ_094", "subset": "colloquial", "is_ood": false}
+{"id": "test_0282", "query": "在哪下定单账单", "faq_id": "FAQ_094", "subset": "typo", "is_ood": false}
+{"id": "test_0283", "query": "如何核验电子发票信息和状态", "faq_id": "FAQ_095", "subset": "standard", "is_ood": false}
+{"id": "test_0284", "query": "同事说要验下这张票,我在哪弄啊", "faq_id": "FAQ_095", "subset": "colloquial", "is_ood": false}
+{"id": "test_0285", "query": "电子票真委怎么查", "faq_id": "FAQ_095", "subset": "typo", "is_ood": false}
+{"id": "test_0286", "query": "发票货物名称填错该怎么更正", "faq_id": "FAQ_096", "subset": "standard", "is_ood": false}
+{"id": "test_0287", "query": "我拿去报,人家说这票上的东西不对啊", "faq_id": "FAQ_096", "subset": "colloquial", "is_ood": false}
+{"id": "test_0288", "query": "发票品明和商品不一致", "faq_id": "FAQ_096", "subset": "typo", "is_ood": false}
+{"id": "test_0289", "query": "如何申请邮寄纸质发票", "faq_id": "FAQ_097", "subset": "standard", "is_ood": false}
+{"id": "test_0290", "query": "就想拿到一张纸的,能跟货一起吗", "faq_id": "FAQ_097", "subset": "colloquial", "is_ood": false}
+{"id": "test_0291", "query": "能开纸制发票吗", "faq_id": "FAQ_097", "subset": "typo", "is_ood": false}
+{"id": "test_0292", "query": "发票申请是否支持自定义合规备注", "faq_id": "FAQ_098", "subset": "standard", "is_ood": false}
+{"id": "test_0293", "query": "报账人说得加那串项目号,发票上能填不", "faq_id": "FAQ_098", "subset": "colloquial", "is_ood": false}
+{"id": "test_0294", "query": "发票备住怎么加项目号", "faq_id": "FAQ_098", "subset": "typo", "is_ood": false}
+{"id": "test_0295", "query": "如何分别提取支付凭证和发票文件", "faq_id": "FAQ_099", "subset": "standard", "is_ood": false}
+{"id": "test_0296", "query": "财务要我给两份东西,付款那张和票都哪找", "faq_id": "FAQ_099", "subset": "colloquial", "is_ood": false}
+{"id": "test_0297", "query": "在哪查付款凭正和发票", "faq_id": "FAQ_099", "subset": "typo", "is_ood": false}
+{"id": "test_0298", "query": "已开具红字发票的下载入口在哪", "faq_id": "FAQ_100", "subset": "standard", "is_ood": false}
+{"id": "test_0299", "query": "那份冲掉原票的文档没见着啊,上哪找", "faq_id": "FAQ_100", "subset": "colloquial", "is_ood": false}
+{"id": "test_0300", "query": "红子发票怎么下载", "faq_id": "FAQ_100", "subset": "typo", "is_ood": false}
+{"id": "test_0301", "query": "如何确认特定规格的可售库存", "faq_id": "FAQ_101", "subset": "standard", "is_ood": false}
+{"id": "test_0302", "query": "先别给我推别的,这个到底还有没啊", "faq_id": "FAQ_101", "subset": "colloquial", "is_ood": false}
+{"id": "test_0303", "query": "怎么查商平库纯", "faq_id": "FAQ_101", "subset": "typo", "is_ood": false}
+{"id": "test_0304", "query": "怎样查询缺货规格的补货计划", "faq_id": "FAQ_102", "subset": "standard", "is_ood": false}
+{"id": "test_0305", "query": "天天点进来都无货,要等到啥时候啊", "faq_id": "FAQ_102", "subset": "colloquial", "is_ood": false}
+{"id": "test_0306", "query": "补或时间是什么时候", "faq_id": "FAQ_102", "subset": "typo", "is_ood": false}
+{"id": "test_0307", "query": "怎样订阅指定规格的恢复库存通知", "faq_id": "FAQ_103", "subset": "standard", "is_ood": false}
+{"id": "test_0308", "query": "我没空老刷新,一有货喊我一声呗", "faq_id": "FAQ_103", "subset": "colloquial", "is_ood": false}
+{"id": "test_0309", "query": "在哪设到货提形", "faq_id": "FAQ_103", "subset": "typo", "is_ood": false}
+{"id": "test_0310", "query": "根据实际尺寸怎么选商品规格", "faq_id": "FAQ_104", "subset": "standard", "is_ood": false}
+{"id": "test_0311", "query": "我平时穿中号,这款还照着选吗", "faq_id": "FAQ_104", "subset": "colloquial", "is_ood": false}
+{"id": "test_0312", "query": "怎么挑衣服尺马", "faq_id": "FAQ_104", "subset": "typo", "is_ood": false}
+{"id": "test_0313", "query": "商品各版本的详细比较信息在哪", "faq_id": "FAQ_105", "subset": "standard", "is_ood": false}
+{"id": "test_0314", "query": "看着长得一样,贵那几十块多了啥啊", "faq_id": "FAQ_105", "subset": "colloquial", "is_ood": false}
+{"id": "test_0315", "query": "两种形号区别在哪", "faq_id": "FAQ_105", "subset": "typo", "is_ood": false}
+{"id": "test_0316", "query": "预售商品有何下单与交付约定", "faq_id": "FAQ_106", "subset": "standard", "is_ood": false}
+{"id": "test_0317", "query": "点开说先买后发,这单到底怎么买呀", "faq_id": "FAQ_106", "subset": "colloquial", "is_ood": false}
+{"id": "test_0318", "query": "商品页的预受是啥", "faq_id": "FAQ_106", "subset": "typo", "is_ood": false}
+{"id": "test_0319", "query": "商品的有效期限从何处核对", "faq_id": "FAQ_107", "subset": "standard", "is_ood": false}
+{"id": "test_0320", "query": "我打算囤三盒,都不会快到期吧", "faq_id": "FAQ_107", "subset": "colloquial", "is_ood": false}
+{"id": "test_0321", "query": "在哪看商品保只期", "faq_id": "FAQ_107", "subset": "typo", "is_ood": false}
+{"id": "test_0322", "query": "食品原料与过敏原信息怎样查看", "faq_id": "FAQ_108", "subset": "standard", "is_ood": false}
+{"id": "test_0323", "query": "家里不能吃芝麻,给我看眼里头有没呗", "faq_id": "FAQ_108", "subset": "colloquial", "is_ood": false}
+{"id": "test_0324", "query": "配聊表哪里看", "faq_id": "FAQ_108", "subset": "typo", "is_ood": false}
+{"id": "test_0325", "query": "商品规格的几何尺寸及净质量怎么查", "faq_id": "FAQ_109", "subset": "standard", "is_ood": false}
+{"id": "test_0326", "query": "得塞进后备箱,先给我看下多长多重", "faq_id": "FAQ_109", "subset": "colloquial", "is_ood": false}
+{"id": "test_0327", "query": "商品尺吋重量在哪", "faq_id": "FAQ_109", "subset": "typo", "is_ood": false}
+{"id": "test_0328", "query": "哪里可查询商品的随箱物品列表", "faq_id": "FAQ_110", "subset": "standard", "is_ood": false}
+{"id": "test_0329", "query": "别让我另外再买一个头,这里头给吧", "faq_id": "FAQ_110", "subset": "colloquial", "is_ood": false}
+{"id": "test_0330", "query": "包妆里都带啥东西", "faq_id": "FAQ_110", "subset": "typo", "is_ood": false}
+{"id": "test_0331", "query": "实物色彩是否可能与页面展示有偏差", "faq_id": "FAQ_111", "subset": "standard", "is_ood": false}
+{"id": "test_0332", "query": "看图像米黄,评论又偏白,实物到底啥样", "faq_id": "FAQ_111", "subset": "colloquial", "is_ood": false}
+{"id": "test_0333", "query": "图片跟商品有色叉吗", "faq_id": "FAQ_111", "subset": "typo", "is_ood": false}
+{"id": "test_0334", "query": "在哪里核对配件的兼容型号范围", "faq_id": "FAQ_112", "subset": "standard", "is_ood": false}
+{"id": "test_0335", "query": "我那是去年的款,装得上这玩意儿不", "faq_id": "FAQ_112", "subset": "colloquial", "is_ood": false}
+{"id": "test_0336", "query": "这个配件适陪我型号吗", "faq_id": "FAQ_112", "subset": "typo", "is_ood": false}
+{"id": "test_0337", "query": "商品附带的安装服务如何核实", "faq_id": "FAQ_113", "subset": "standard", "is_ood": false}
+{"id": "test_0338", "query": "这么大个我自己弄不起来,有人给安吧", "faq_id": "FAQ_113", "subset": "colloquial", "is_ood": false}
+{"id": "test_0339", "query": "商品可以上门安妆吗", "faq_id": "FAQ_113", "subset": "typo", "is_ood": false}
+{"id": "test_0340", "query": "如何核查所购商品的品牌与防伪信息", "faq_id": "FAQ_114", "subset": "standard", "is_ood": false}
+{"id": "test_0341", "query": "包装跟之前的不一样,怎么验真假啊", "faq_id": "FAQ_114", "subset": "colloquial", "is_ood": false}
+{"id": "test_0342", "query": "怎么确认商品正平", "faq_id": "FAQ_114", "subset": "typo", "is_ood": false}
+{"id": "test_0343", "query": "怎样核实商品产地与生产企业", "faq_id": "FAQ_115", "subset": "standard", "is_ood": false}
+{"id": "test_0344", "query": "店写进口啊,中国贴纸又有厂址,到底哪产的", "faq_id": "FAQ_115", "subset": "colloquial", "is_ood": false}
+{"id": "test_0345", "query": "这商品的产帝哪里看", "faq_id": "FAQ_115", "subset": "typo", "is_ood": false}
+{"id": "test_0346", "query": "下单时在哪里提交个性化刻印要求", "faq_id": "FAQ_116", "subset": "standard", "is_ood": false}
+{"id": "test_0347", "query": "送人的,帮我刻俩名字行不行", "faq_id": "FAQ_116", "subset": "colloquial", "is_ood": false}
+{"id": "test_0348", "query": "可不可以克字定制", "faq_id": "FAQ_116", "subset": "typo", "is_ood": false}
+{"id": "test_0349", "query": "哪里能核对销售规格的数量限制", "faq_id": "FAQ_117", "subset": "standard", "is_ood": false}
+{"id": "test_0350", "query": "家里人多我想多买几个,怎么加不动呀", "faq_id": "FAQ_117", "subset": "colloquial", "is_ood": false}
+{"id": "test_0351", "query": "怎么查限够件数", "faq_id": "FAQ_117", "subset": "typo", "is_ood": false}
+{"id": "test_0352", "query": "如何判断加车商品的库存保留状态", "faq_id": "FAQ_118", "subset": "standard", "is_ood": false}
+{"id": "test_0353", "query": "我先挂那儿吃个饭,回来还能剩下不", "faq_id": "FAQ_118", "subset": "colloquial", "is_ood": false}
+{"id": "test_0354", "query": "加到购物车会琐库存吗", "faq_id": "FAQ_118", "subset": "typo", "is_ood": false}
+{"id": "test_0355", "query": "不同规格如何在同一笔选购中搭配", "faq_id": "FAQ_119", "subset": "standard", "is_ood": false}
+{"id": "test_0356", "query": "我不要全白,两个黑两个白给配不", "faq_id": "FAQ_119", "subset": "colloquial", "is_ood": false}
+{"id": "test_0357", "query": "商品规各可以混搭吗", "faq_id": "FAQ_119", "subset": "typo", "is_ood": false}
+{"id": "test_0358", "query": "所购设备的说明书获取渠道有哪些", "faq_id": "FAQ_120", "subset": "standard", "is_ood": false}
+{"id": "test_0359", "query": "那张指导纸丢了,手机上能再找一份吗", "faq_id": "FAQ_120", "subset": "colloquial", "is_ood": false}
+{"id": "test_0360", "query": "商品说明输哪里看", "faq_id": "FAQ_120", "subset": "typo", "is_ood": false}
+{"id": "test_0361", "query": "待出库订单的取消入口在哪里", "faq_id": "FAQ_121", "subset": "standard", "is_ood": false}
+{"id": "test_0362", "query": "刚拍错了先别给我发,怎么关单", "faq_id": "FAQ_121", "subset": "colloquial", "is_ood": false}
+{"id": "test_0363", "query": "未发货定单怎么取销", "faq_id": "FAQ_121", "subset": "typo", "is_ood": false}
+{"id": "test_0364", "query": "待发货时如何变更收货地址", "faq_id": "FAQ_122", "subset": "standard", "is_ood": false}
+{"id": "test_0365", "query": "别照原来发,我填错楼栋啦,还来得及吗", "faq_id": "FAQ_122", "subset": "colloquial", "is_ood": false}
+{"id": "test_0366", "query": "没寄怎么改收货地止", "faq_id": "FAQ_122", "subset": "typo", "is_ood": false}
+{"id": "test_0367", "query": "订单里配送联系电话如何更新", "faq_id": "FAQ_123", "subset": "standard", "is_ood": false}
+{"id": "test_0368", "query": "司机到时打不通我以前那个,能改下不", "faq_id": "FAQ_123", "subset": "colloquial", "is_ood": false}
+{"id": "test_0369", "query": "订蛋里的收货电话怎么改", "faq_id": "FAQ_123", "subset": "typo", "is_ood": false}
+{"id": "test_0370", "query": "订单提交后在哪里变更商品规格", "faq_id": "FAQ_124", "subset": "standard", "is_ood": false}
+{"id": "test_0371", "query": "发货前给我改成红的吧,当时点错了", "faq_id": "FAQ_124", "subset": "colloquial", "is_ood": false}
+{"id": "test_0372", "query": "能修改颜涩尺码不", "faq_id": "FAQ_124", "subset": "typo", "is_ood": false}
+{"id": "test_0373", "query": "订单详情能否直接调整购买数量", "faq_id": "FAQ_125", "subset": "standard", "is_ood": false}
+{"id": "test_0374", "query": "买多了一个还没寄,能去掉吗", "faq_id": "FAQ_125", "subset": "colloquial", "is_ood": false}
+{"id": "test_0375", "query": "下单后怎么改数亮", "faq_id": "FAQ_125", "subset": "typo", "is_ood": false}
+{"id": "test_0376", "query": "如何随订单说明额外要求", "faq_id": "FAQ_126", "subset": "standard", "is_ood": false}
+{"id": "test_0377", "query": "我想让店里别放价格单,这话填哪呀", "faq_id": "FAQ_126", "subset": "colloquial", "is_ood": false}
+{"id": "test_0378", "query": "在哪里加买家备住", "faq_id": "FAQ_126", "subset": "typo", "is_ood": false}
+{"id": "test_0379", "query": "如何查找本笔购买的订单标识", "faq_id": "FAQ_127", "subset": "standard", "is_ood": false}
+{"id": "test_0380", "query": "要报一串数给客服,那串在啥位置", "faq_id": "FAQ_127", "subset": "colloquial", "is_ood": false}
+{"id": "test_0381", "query": "定单编好在哪里看", "faq_id": "FAQ_127", "subset": "typo", "is_ood": false}
+{"id": "test_0382", "query": "误操作完成收货确认后可以怎样补救", "faq_id": "FAQ_128", "subset": "standard", "is_ood": false}
+{"id": "test_0383", "query": "我按错啦,东西压根还没见着呢", "faq_id": "FAQ_128", "subset": "colloquial", "is_ood": false}
+{"id": "test_0384", "query": "误点确人收货怎么办", "faq_id": "FAQ_128", "subset": "typo", "is_ood": false}
+{"id": "test_0385", "query": "在哪里申请延长期限以便验收", "faq_id": "FAQ_129", "subset": "standard", "is_ood": false}
+{"id": "test_0386", "query": "正好不在家,别这两天替我点收着啊", "faq_id": "FAQ_129", "subset": "colloquial", "is_ood": false}
+{"id": "test_0387", "query": "怎么延长自动确任时间", "faq_id": "FAQ_129", "subset": "typo", "is_ood": false}
+{"id": "test_0388", "query": "如何从个人订单页删除历史条目", "faq_id": "FAQ_130", "subset": "standard", "is_ood": false}
+{"id": "test_0389", "query": "不想让这条老在前面晃,能删吗", "faq_id": "FAQ_130", "subset": "colloquial", "is_ood": false}
+{"id": "test_0390", "query": "如何删掉完成的定蛋", "faq_id": "FAQ_130", "subset": "typo", "is_ood": false}
+{"id": "test_0391", "query": "已删除的购买记录怎样重新查看", "faq_id": "FAQ_131", "subset": "standard", "is_ood": false}
+{"id": "test_0392", "query": "完了,刚手快删了还有没有办法捞回", "faq_id": "FAQ_131", "subset": "colloquial", "is_ood": false}
+{"id": "test_0393", "query": "误删的定单咋恢覆", "faq_id": "FAQ_131", "subset": "typo", "is_ood": false}
+{"id": "test_0394", "query": "如何从已完成订单发起复购", "faq_id": "FAQ_132", "subset": "standard", "is_ood": false}
+{"id": "test_0395", "query": "那个挺好用,别让我重新找了,原单怎么再拍", "faq_id": "FAQ_132", "subset": "colloquial", "is_ood": false}
+{"id": "test_0396", "query": "以前买过的怎么在买一次", "faq_id": "FAQ_132", "subset": "typo", "is_ood": false}
+{"id": "test_0397", "query": "怎么核实订单被动关闭的原因", "faq_id": "FAQ_133", "subset": "standard", "is_ood": false}
+{"id": "test_0398", "query": "我没按取消啊,回来就显示没了", "faq_id": "FAQ_133", "subset": "colloquial", "is_ood": false}
+{"id": "test_0399", "query": "定单为什么被自动取笑", "faq_id": "FAQ_133", "subset": "typo", "is_ood": false}
+{"id": "test_0400", "query": "到店取货需要的电子凭证如何获取", "faq_id": "FAQ_134", "subset": "standard", "is_ood": false}
+{"id": "test_0401", "query": "都站店里了,说给个码,在哪里啊", "faq_id": "FAQ_134", "subset": "colloquial", "is_ood": false}
+{"id": "test_0402", "query": "到店自题凭证怎么查", "faq_id": "FAQ_134", "subset": "typo", "is_ood": false}
+{"id": "test_0403", "query": "已取消订单如何发起新的购买", "faq_id": "FAQ_135", "subset": "standard", "is_ood": false}
+{"id": "test_0404", "query": "刚那单先作废了,怎么从它再弄一单", "faq_id": "FAQ_135", "subset": "colloquial", "is_ood": false}
+{"id": "test_0405", "query": "取销后怎样重新拍", "faq_id": "FAQ_135", "subset": "typo", "is_ood": false}
+{"id": "test_0406", "query": "如何在预售订单页办理尾款支付", "faq_id": "FAQ_136", "subset": "standard", "is_ood": false}
+{"id": "test_0407", "query": "首笔早付了,现在剩的钱按哪付啊", "faq_id": "FAQ_136", "subset": "colloquial", "is_ood": false}
+{"id": "test_0408", "query": "预售伟款在哪付", "faq_id": "FAQ_136", "subset": "typo", "is_ood": false}
+{"id": "test_0409", "query": "地址簿怎样设定首选收件地址", "faq_id": "FAQ_137", "subset": "standard", "is_ood": false}
+{"id": "test_0410", "query": "我不想每次点,家那条帮我放默认嘛", "faq_id": "FAQ_137", "subset": "colloquial", "is_ood": false}
+{"id": "test_0411", "query": "怎么设末认收货地址", "faq_id": "FAQ_137", "subset": "typo", "is_ood": false}
+{"id": "test_0412", "query": "快递订单能改成门店取货的办理入口在哪", "faq_id": "FAQ_138", "subset": "standard", "is_ood": false}
+{"id": "test_0413", "query": "我就在边上顺路拿,不用给我寄了成吗", "faq_id": "FAQ_138", "subset": "colloquial", "is_ood": false}
+{"id": "test_0414", "query": "快递定单能改自题吗", "faq_id": "FAQ_138", "subset": "typo", "is_ood": false}
+{"id": "test_0415", "query": "个人中心怎样检索历史交易", "faq_id": "FAQ_139", "subset": "standard", "is_ood": false}
+{"id": "test_0416", "query": "我记得买过的,就是找不到那条了", "faq_id": "FAQ_139", "subset": "colloquial", "is_ood": false}
+{"id": "test_0417", "query": "在哪搜历使订单", "faq_id": "FAQ_139", "subset": "typo", "is_ood": false}
+{"id": "test_0418", "query": "已评商品的追加评论怎么提交", "faq_id": "FAQ_140", "subset": "standard", "is_ood": false}
+{"id": "test_0419", "query": "当初没写明白,想再接着说两句在哪儿", "faq_id": "FAQ_140", "subset": "colloquial", "is_ood": false}
+{"id": "test_0420", "query": "怎么追加平价", "faq_id": "FAQ_140", "subset": "typo", "is_ood": false}
+{"id": "test_0421", "query": "忘记账号密码以哪种方式恢复登录", "faq_id": "FAQ_141", "subset": "standard", "is_ood": false}
+{"id": "test_0422", "query": "不是付款那个啊,连账号都进不去", "faq_id": "FAQ_141", "subset": "colloquial", "is_ood": false}
+{"id": "test_0423", "query": "忘记登路密码要怎么改", "faq_id": "FAQ_141", "subset": "typo", "is_ood": false}
+{"id": "test_0424", "query": "原绑定号码失效如何通过账号核验更换", "faq_id": "FAQ_142", "subset": "standard", "is_ood": false}
+{"id": "test_0425", "query": "以前那张号早扔了,账号还绑着怎么办呐", "faq_id": "FAQ_142", "subset": "colloquial", "is_ood": false}
+{"id": "test_0426", "query": "怎么换帮手机号", "faq_id": "FAQ_142", "subset": "typo", "is_ood": false}
+{"id": "test_0427", "query": "登录验证码未送达怎么处理", "faq_id": "FAQ_143", "subset": "standard", "is_ood": false}
+{"id": "test_0428", "query": "我都按两次发送了,一条也没来呀", "faq_id": "FAQ_143", "subset": "colloquial", "is_ood": false}
+{"id": "test_0429", "query": "登录验正码没收到", "faq_id": "FAQ_143", "subset": "typo", "is_ood": false}
+{"id": "test_0430", "query": "安全通知显示陌生地点时怎样保护账号", "faq_id": "FAQ_144", "subset": "standard", "is_ood": false}
+{"id": "test_0431", "query": "这提示的城市我压根没去过,要怎么办", "faq_id": "FAQ_144", "subset": "colloquial", "is_ood": false}
+{"id": "test_0432", "query": "帐户显示异地登路怎么办", "faq_id": "FAQ_144", "subset": "typo", "is_ood": false}
+{"id": "test_0433", "query": "在哪里管理和移除已登录设备", "faq_id": "FAQ_145", "subset": "standard", "is_ood": false}
+{"id": "test_0434", "query": "那台手机卖了还能让上面的商城退出吧", "faq_id": "FAQ_145", "subset": "colloquial", "is_ood": false}
+{"id": "test_0435", "query": "如何让其它设被退出", "faq_id": "FAQ_145", "subset": "typo", "is_ood": false}
+{"id": "test_0436", "query": "申请注销购物账户的流程是什么", "faq_id": "FAQ_146", "subset": "standard", "is_ood": false}
+{"id": "test_0437", "query": "以后不用了,个人账户能直接销掉吗", "faq_id": "FAQ_146", "subset": "colloquial", "is_ood": false}
+{"id": "test_0438", "query": "怎么注消购物帐号", "faq_id": "FAQ_146", "subset": "typo", "is_ood": false}
+{"id": "test_0439", "query": "账号冻结的人工复核入口在哪里", "faq_id": "FAQ_147", "subset": "standard", "is_ood": false}
+{"id": "test_0440", "query": "一觉醒来号都进不去了,怎么解回来", "faq_id": "FAQ_147", "subset": "colloquial", "is_ood": false}
+{"id": "test_0441", "query": "帐号冻节了咋申诉", "faq_id": "FAQ_147", "subset": "typo", "is_ood": false}
+{"id": "test_0442", "query": "购物账号昵称头像更新入口在哪", "faq_id": "FAQ_148", "subset": "standard", "is_ood": false}
+{"id": "test_0443", "query": "老照片不想用了,给我换头像在哪点", "faq_id": "FAQ_148", "subset": "colloquial", "is_ood": false}
+{"id": "test_0444", "query": "怎么改昵成和投像", "faq_id": "FAQ_148", "subset": "typo", "is_ood": false}
+{"id": "test_0445", "query": "营销通知订阅如何管理", "faq_id": "FAQ_149", "subset": "standard", "is_ood": false}
+{"id": "test_0446", "query": "天天给我弹领券,我就想关这一类", "faq_id": "FAQ_149", "subset": "colloquial", "is_ood": false}
+{"id": "test_0447", "query": "怎么关闭营销通之", "faq_id": "FAQ_149", "subset": "typo", "is_ood": false}
+{"id": "test_0448", "query": "付费会员服务的购买流程是什么", "faq_id": "FAQ_150", "subset": "standard", "is_ood": false}
+{"id": "test_0449", "query": "那个能领福利的会员怎么加呀", "faq_id": "FAQ_150", "subset": "colloquial", "is_ood": false}
+{"id": "test_0450", "query": "怎么开同会员", "faq_id": "FAQ_150", "subset": "typo", "is_ood": false}
+{"id": "test_0451", "query": "会员续订授权在哪里撤销", "faq_id": "FAQ_151", "subset": "standard", "is_ood": false}
+{"id": "test_0452", "query": "去年忘关又扣了一回,今年咋停啊", "faq_id": "FAQ_151", "subset": "colloquial", "is_ood": false}
+{"id": "test_0453", "query": "怎么关会员自动续废", "faq_id": "FAQ_151", "subset": "typo", "is_ood": false}
+{"id": "test_0454", "query": "在哪里确认当前会员资格到何时结束", "faq_id": "FAQ_152", "subset": "standard", "is_ood": false}
+{"id": "test_0455", "query": "当时哪天开的不记得了,还能用到啥时候", "faq_id": "FAQ_152", "subset": "colloquial", "is_ood": false}
+{"id": "test_0456", "query": "怎么查会圆到期时间", "faq_id": "FAQ_152", "subset": "typo", "is_ood": false}
+{"id": "test_0457", "query": "怎么查看当前会员档位的权益内容", "faq_id": "FAQ_153", "subset": "standard", "is_ood": false}
+{"id": "test_0458", "query": "交费之后能拿点啥,有一整张表看不", "faq_id": "FAQ_153", "subset": "colloquial", "is_ood": false}
+{"id": "test_0459", "query": "会员权易有哪些", "faq_id": "FAQ_153", "subset": "typo", "is_ood": false}
+{"id": "test_0460", "query": "会员优惠券的领用入口在哪里", "faq_id": "FAQ_154", "subset": "standard", "is_ood": false}
+{"id": "test_0461", "query": "我都开好了,送我的券呢,在哪领", "faq_id": "FAQ_154", "subset": "colloquial", "is_ood": false}
+{"id": "test_0462", "query": "会员优惠卷从哪里令", "faq_id": "FAQ_154", "subset": "typo", "is_ood": false}
+{"id": "test_0463", "query": "会员资格未同步时怎样核查订单", "faq_id": "FAQ_155", "subset": "standard", "is_ood": false}
+{"id": "test_0464", "query": "刚交了费啊,怎么还在让我开一遍", "faq_id": "FAQ_155", "subset": "colloquial", "is_ood": false}
+{"id": "test_0465", "query": "会员没生校怎么办", "faq_id": "FAQ_155", "subset": "typo", "is_ood": false}
+{"id": "test_0466", "query": "会员订单的退费资格怎么查", "faq_id": "FAQ_156", "subset": "standard", "is_ood": false}
+{"id": "test_0467", "query": "开错账号了,那笔会员钱给退吧", "faq_id": "FAQ_156", "subset": "colloquial", "is_ood": false}
+{"id": "test_0468", "query": "会员废可以退不", "faq_id": "FAQ_156", "subset": "typo", "is_ood": false}
+{"id": "test_0469", "query": "如何确认付费会员支持家庭共享", "faq_id": "FAQ_157", "subset": "standard", "is_ood": false}
+{"id": "test_0470", "query": "我跟家里人各下各的单,能共用这张年卡么", "faq_id": "FAQ_157", "subset": "colloquial", "is_ood": false}
+{"id": "test_0471", "query": "家人能共想会员吗", "faq_id": "FAQ_157", "subset": "typo", "is_ood": false}
+{"id": "test_0472", "query": "个人中心的积分账本从哪里进", "faq_id": "FAQ_158", "subset": "standard", "is_ood": false}
+{"id": "test_0473", "query": "少了几分也不知道哪天用的,记录在哪", "faq_id": "FAQ_158", "subset": "colloquial", "is_ood": false}
+{"id": "test_0474", "query": "积份明细怎么查", "faq_id": "FAQ_158", "subset": "typo", "is_ood": false}
+{"id": "test_0475", "query": "积分有效期限和失效日在哪里显示", "faq_id": "FAQ_159", "subset": "standard", "is_ood": false}
+{"id": "test_0476", "query": "想赶在过期之前用掉,哪天截止呀", "faq_id": "FAQ_159", "subset": "colloquial", "is_ood": false}
+{"id": "test_0477", "query": "积分快到琪在哪里查", "faq_id": "FAQ_159", "subset": "typo", "is_ood": false}
+{"id": "test_0478", "query": "绑定邮箱的变更入口在哪里", "faq_id": "FAQ_160", "subset": "standard", "is_ood": false}
+{"id": "test_0479", "query": "那个邮箱我用不了了,能给我换现在这个吗", "faq_id": "FAQ_160", "subset": "colloquial", "is_ood": false}
+{"id": "test_0480", "query": "怎么更换绑定邮相", "faq_id": "FAQ_160", "subset": "typo", "is_ood": false}
+{"id": "test_0481", "query": "明天合肥出门是不是得带伞", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "天气"}
+{"id": "test_0482", "query": "下雪之前的云通常是什么样", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "天气"}
+{"id": "test_0483", "query": "预报说七级阵风跟七级风一样吗", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "天气"}
+{"id": "test_0484", "query": "沿海夏天夜里为什么更闷", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "天气"}
+{"id": "test_0485", "query": "上海今天有高温预警吗", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "天气"}
+{"id": "test_0486", "query": "蓝色暴雨预警一般代表什么", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "天气"}
+{"id": "test_0487", "query": "下午去爬山怕雷电怎么查预警", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "天气"}
+{"id": "test_0488", "query": "预报的降雨概率是怎么理解的", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "天气"}
+{"id": "test_0489", "query": "拉萨早晚温差一般大不大", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "天气"}
+{"id": "test_0490", "query": "冬至那几天白天会变长吗", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "天气"}
+{"id": "test_0491", "query": "为什么冬天屋里窗上会结露", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "天气"}
+{"id": "test_0492", "query": "贵州周末适合露营看星星吗", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "天气"}
+{"id": "test_0493", "query": "北风吹来的时候通常是晴还是阴", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "天气"}
+{"id": "test_0494", "query": "天气预报里的能见度是什么", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "天气"}
+{"id": "test_0495", "query": "写个JavaScript例子演示递归", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "编程"}
+{"id": "test_0496", "query": "为什么HTML里的多个空格只显示一个", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "编程"}
+{"id": "test_0497", "query": "Go里slice和array有什么区别", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "编程"}
+{"id": "test_0498", "query": "用正则怎么匹配四位年份", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "编程"}
+{"id": "test_0499", "query": "Linux如何列出当前目录的隐藏文件", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "编程"}
+{"id": "test_0500", "query": "怎么选Python字典的默认值", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "编程"}
+{"id": "test_0501", "query": "C语言指针加一具体移动多少", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "编程"}
+{"id": "test_0502", "query": "怎么在表格查询里按日期聚合", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "编程"}
+{"id": "test_0503", "query": "写点伪代码解释快速排序", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "编程"}
+{"id": "test_0504", "query": "Git暂存区和工作区的区别是什么", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "编程"}
+{"id": "test_0505", "query": "TypeScript怎样声明一个可选属性", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "编程"}
+{"id": "test_0506", "query": "我想做一个计时器函数该怎么拆步骤", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "编程"}
+{"id": "test_0507", "query": "本地脚本路径含空格应该怎样引用", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "编程"}
+{"id": "test_0508", "query": "HTTP的状态码304是什么意思", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "编程"}
+{"id": "test_0509", "query": "怎样证明根号二不是有理数", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "数学"}
+{"id": "test_0510", "query": "十分之三除以十五分之二怎么通分", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "数学"}
+{"id": "test_0511", "query": "圆的周长比直径大几倍", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "数学"}
+{"id": "test_0512", "query": "把一张纸对折十次会有几层", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "数学"}
+{"id": "test_0513", "query": "两个事件独立与互斥有何区别", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "数学"}
+{"id": "test_0514", "query": "一组数的中位数比平均数大说明什么", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "数学"}
+{"id": "test_0515", "query": "有没有边长都是整数的直角三角形例子", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "数学"}
+{"id": "test_0516", "query": "怎么把三十度换成弧度", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "数学"}
+{"id": "test_0517", "query": "函数极限不存在的简单例子是什么", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "数学"}
+{"id": "test_0518", "query": "从十个人里挑三个有多少种组合", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "数学"}
+{"id": "test_0519", "query": "怎么求矩阵的迹", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "数学"}
+{"id": "test_0520", "query": "比去年增长一成然后少一成会回到原数吗", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "数学"}
+{"id": "test_0521", "query": "骰子连续两次点数一样的概率", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "数学"}
+{"id": "test_0522", "query": "如何用配方法找抛物线顶点", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "数学"}
+{"id": "test_0523", "query": "动画里的补帧是什么意思", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "娱乐"}
+{"id": "test_0524", "query": "一部电影的导演剪辑版通常有何变化", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "娱乐"}
+{"id": "test_0525", "query": "为什么舞台剧谢幕要鞠躬", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "娱乐"}
+{"id": "test_0526", "query": "喜剧中的反转笑点怎么写", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "娱乐"}
+{"id": "test_0527", "query": "综艺里现场观众和后期音效怎么区分", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "娱乐"}
+{"id": "test_0528", "query": "为什么乐队现场要用耳返", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "娱乐"}
+{"id": "test_0529", "query": "剧集番外与正片剧情一般是什么关系", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "娱乐"}
+{"id": "test_0530", "query": "翻拍经典电影最难的是什么", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "娱乐"}
+{"id": "test_0531", "query": "小说视角从第一人称切换有什么效果", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "娱乐"}
+{"id": "test_0532", "query": "娱乐新闻所说的番位排名是怎么回事", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "娱乐"}
+{"id": "test_0533", "query": "演员在宣传期说的路演是什么", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "娱乐"}
+{"id": "test_0534", "query": "歌手出道和发行首张专辑是一个概念吗", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "娱乐"}
+{"id": "test_0535", "query": "怎么判断网上的明星合照是不是剧照", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "娱乐"}
+{"id": "test_0536", "query": "为什么电视剧把周一新集叫作加更", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "娱乐"}
+{"id": "test_0537", "query": "就诊时可以请医生用通俗话解释影像报告吗", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "健康"}
+{"id": "test_0538", "query": "成年人量血压通常记录哪两个数字", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "健康"}
+{"id": "test_0539", "query": "没有耳机为什么耳朵有时也会听见嗡嗡声", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "健康"}
+{"id": "test_0540", "query": "怎么整理自己的就医记录方便复诊", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "健康"}
+{"id": "test_0541", "query": "什么叫睡眠周期", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "健康"}
+{"id": "test_0542", "query": "运动后肌肉酸痛一般是怎么发生的", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "健康"}
+{"id": "test_0543", "query": "坐飞机后耳朵闷和气压有什么关系", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "健康"}
+{"id": "test_0544", "query": "打喷嚏的时候为什么眼睛会闭上", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "健康"}
+{"id": "test_0545", "query": "病史和家族史分别是指什么", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "健康"}
+{"id": "test_0546", "query": "晚上刷牙后为什么口腔还是会发干", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "健康"}
+{"id": "test_0547", "query": "听力测试的分贝数怎么理解", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "健康"}
+{"id": "test_0548", "query": "肌肉痉挛和普通肌肉酸痛有何区别", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "健康"}
+{"id": "test_0549", "query": "视力检查表两种方向是怎样设计的", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "健康"}
+{"id": "test_0550", "query": "公共卫生课里流行病学是什么意思", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "健康"}
+{"id": "test_0551", "query": "今天散步看到一只喜鹊停我面前", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "闲聊"}
+{"id": "test_0552", "query": "帮我写两句自然一点的新年祝词", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "闲聊"}
+{"id": "test_0553", "query": "最近总想起小学放学那条路", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "闲聊"}
+{"id": "test_0554", "query": "给邻居的狗起名字用圆圆好听吗", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "闲聊"}
+{"id": "test_0555", "query": "我想入门观鸟应该从什么鸟认起", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "闲聊"}
+{"id": "test_0556", "query": "帮我设计一个适合聚会的猜词玩法", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "闲聊"}
+{"id": "test_0557", "query": "怎样把阳台布置成小小的阅读角", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "闲聊"}
+{"id": "test_0558", "query": "家里猫两点开始跑酷是怎么回事", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "闲聊"}
+{"id": "test_0559", "query": "有什么办法把手写字练得整齐一点", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "闲聊"}
+{"id": "test_0560", "query": "我头一回当主持有点慌怎么办", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "闲聊"}
+{"id": "test_0561", "query": "周末想做一期读书播客怎么开头", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "闲聊"}
+{"id": "test_0562", "query": "朋友搬走了想写张卡片该说点什么", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "闲聊"}
+{"id": "test_0563", "query": "我在地铁站发呆忽然想听儿歌", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "闲聊"}
+{"id": "test_0564", "query": "能不能用三句话描述雨后的小巷", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "闲聊"}

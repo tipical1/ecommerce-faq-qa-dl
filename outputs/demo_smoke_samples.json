@@ -1,0 +1,1616 @@
+{
+  "meta": {
+    "title": "智购通 · 电商客服 FAQ 智能问答系统",
+    "status": "ready",
+    "models": [
+      {
+        "id": "m0_bm25",
+        "label": "M0 · BM25 / TF-IDF",
+        "available": true,
+        "thresholds": {
+          "t_reject": 0.3163433719443119,
+          "t_clarify": 0.32057136948514675
+        }
+      },
+      {
+        "id": "m1_bilstm",
+        "label": "M1 · BiLSTM-Attention",
+        "available": true,
+        "thresholds": {
+          "t_reject": 0.7276225090026855,
+          "t_clarify": 0.8580948114395142
+        }
+      },
+      {
+        "id": "m2_biencoder",
+        "label": "M2 · Bi-Encoder",
+        "available": true,
+        "thresholds": {
+          "t_reject": 0.34295257925987244,
+          "t_clarify": 0.4107149839401245
+        }
+      },
+      {
+        "id": "m3_biencoder_hnm",
+        "label": "M3 · 难负样本双塔",
+        "available": true,
+        "thresholds": {
+          "t_reject": 0.33681052923202515,
+          "t_clarify": 0.3855816721916199
+        }
+      },
+      {
+        "id": "m5_cascade_pt",
+        "label": "M5 · 两阶段级联 PyTorch",
+        "available": true,
+        "thresholds": {
+          "t_reject": 0.29257863759994507,
+          "t_clarify": 0.3299870789051056
+        }
+      },
+      {
+        "id": "m5_cascade_onnx",
+        "label": "M5 · 两阶段级联 ONNX",
+        "available": true,
+        "thresholds": {
+          "t_reject": 0.29257863759994507,
+          "t_clarify": 0.3299870789051056
+        }
+      }
+    ],
+    "default_mode": "m5_cascade_pt",
+    "default_top_k": 5,
+    "device": "cuda:0",
+    "knowledge_base": {
+      "total": 160,
+      "category_counts": {
+        "物流配送": 20,
+        "退换货售后": 20,
+        "退款与价保": 20,
+        "支付与优惠": 20,
+        "发票与账单": 20,
+        "商品与库存": 20,
+        "订单操作": 20,
+        "账号与会员": 20
+      }
+    },
+    "categories": [
+      "物流配送",
+      "退换货售后",
+      "退款与价保",
+      "支付与优惠",
+      "发票与账单",
+      "商品与库存",
+      "订单操作",
+      "账号与会员"
+    ],
+    "quick_questions": {
+      "categories": [
+        {
+          "label": "物流配送",
+          "query": "下单后什么时候发货"
+        },
+        {
+          "label": "退换货售后",
+          "query": "如何申请七天无理由退货"
+        },
+        {
+          "label": "退款与价保",
+          "query": "退款什么时候到账"
+        },
+        {
+          "label": "支付与优惠",
+          "query": "下单时可以用哪些支付方式"
+        },
+        {
+          "label": "发票与账单",
+          "query": "订单付款后怎么申请发票"
+        },
+        {
+          "label": "商品与库存",
+          "query": "怎么查商品还有没有库存"
+        },
+        {
+          "label": "订单操作",
+          "query": "未发货订单怎么取消"
+        },
+        {
+          "label": "账号与会员",
+          "query": "忘记账号登录密码怎么重置"
+        }
+      ],
+      "groups": [
+        {
+          "label": "标准问法",
+          "kind": "standard",
+          "items": [
+            {
+              "label": "查发货时间",
+              "query": "下单后什么时候发货"
+            },
+            {
+              "label": "申请开票",
+              "query": "订单付款后怎么申请发票"
+            }
+          ]
+        },
+        {
+          "label": "口语改写",
+          "kind": "colloquial",
+          "items": [
+            {
+              "label": "口语咨询",
+              "query": "哎帮瞅一眼那个件走到哪儿呗",
+              "case_id": "test_0008"
+            }
+          ]
+        },
+        {
+          "label": "错别字容错",
+          "kind": "typo",
+          "items": [
+            {
+              "label": "错别字咨询",
+              "query": "这个快递几天送搭",
+              "case_id": "test_0006"
+            }
+          ]
+        },
+        {
+          "label": "易混淆对比",
+          "kind": "confusable",
+          "items": [
+            {
+              "label": "查看排序变化",
+              "query": "代收站的超期保管规则在哪里看",
+              "case_id": "test_0028"
+            }
+          ]
+        },
+        {
+          "label": "OOD 拒识测试",
+          "kind": "ood",
+          "items": [
+            {
+              "label": "域外问题",
+              "query": "明天合肥出门是不是得带伞",
+              "case_id": "test_0481"
+            }
+          ]
+        }
+      ]
+    },
+    "compare_modes": [
+      "m0_bm25",
+      "m3_biencoder_hnm",
+      "m5_cascade_onnx"
+    ]
+  },
+  "kb_filtered": {
+    "total": 4,
+    "offset": 0,
+    "limit": 3,
+    "items": [
+      {
+        "faq_id": "FAQ_001",
+        "category": "物流配送",
+        "standard_question": "下单后什么时候发货",
+        "answer": "预计发货时间在商品页和订单详情,预售商品请看约定日期。",
+        "keywords": [
+          "发货",
+          "预计时间"
+        ]
+      },
+      {
+        "faq_id": "FAQ_011",
+        "category": "物流配送",
+        "standard_question": "订单能指定快递公司吗",
+        "answer": "先看结算页是否可选承运方,未提供选项时可发货前联系店铺确认。",
+        "keywords": [
+          "指定",
+          "承运商"
+        ]
+      },
+      {
+        "faq_id": "FAQ_016",
+        "category": "物流配送",
+        "standard_question": "多笔订单可以合并发货吗",
+        "answer": "可在两单拣货前联系同店商家确认能否同箱,已出库时分别追踪。",
+        "keywords": [
+          "合单",
+          "同箱"
+        ]
+      }
+    ]
+  },
+  "chat": {
+    "standard": {
+      "query": "下单后什么时候发货",
+      "mode": "m5_cascade_pt",
+      "decision": "answer",
+      "confidence": 0.800273060798645,
+      "matched_faq_id": "FAQ_001",
+      "matched_question": "下单后什么时候发货",
+      "category": "物流配送",
+      "answer": "预计发货时间在商品页和订单详情,预售商品请看约定日期。",
+      "recall_top5": [
+        {
+          "faq_id": "FAQ_001",
+          "standard_question": "下单后什么时候发货",
+          "category": "物流配送",
+          "score": 0.9999987483024597
+        },
+        {
+          "faq_id": "FAQ_002",
+          "standard_question": "包裹发出后多久送达",
+          "category": "物流配送",
+          "score": 0.6343414783477783
+        },
+        {
+          "faq_id": "FAQ_103",
+          "standard_question": "如何设置到货提醒",
+          "category": "商品与库存",
+          "score": 0.3712240755558014
+        },
+        {
+          "faq_id": "FAQ_064",
+          "standard_question": "订单付款时限在哪里看",
+          "category": "支付与优惠",
+          "score": 0.34070149064064026
+        },
+        {
+          "faq_id": "FAQ_014",
+          "standard_question": "能预约配送时间吗",
+          "category": "物流配送",
+          "score": 0.3390722870826721
+        }
+      ],
+      "rerank_top5": [
+        {
+          "faq_id": "FAQ_001",
+          "standard_question": "下单后什么时候发货",
+          "category": "物流配送",
+          "score": 0.800273060798645
+        },
+        {
+          "faq_id": "FAQ_002",
+          "standard_question": "包裹发出后多久送达",
+          "category": "物流配送",
+          "score": 0.5528989434242249
+        },
+        {
+          "faq_id": "FAQ_014",
+          "standard_question": "能预约配送时间吗",
+          "category": "物流配送",
+          "score": 0.32719236612319946
+        },
+        {
+          "faq_id": "FAQ_064",
+          "standard_question": "订单付款时限在哪里看",
+          "category": "支付与优惠",
+          "score": 0.3078191876411438
+        },
+        {
+          "faq_id": "FAQ_103",
+          "standard_question": "如何设置到货提醒",
+          "category": "商品与库存",
+          "score": 0.2888892590999603
+        }
+      ],
+      "suggestions": [
+        {
+          "faq_id": "FAQ_001",
+          "standard_question": "下单后什么时候发货",
+          "category": "物流配送",
+          "score": 0.800273060798645
+        },
+        {
+          "faq_id": "FAQ_002",
+          "standard_question": "包裹发出后多久送达",
+          "category": "物流配送",
+          "score": 0.5528989434242249
+        },
+        {
+          "faq_id": "FAQ_014",
+          "standard_question": "能预约配送时间吗",
+          "category": "物流配送",
+          "score": 0.32719236612319946
+        }
+      ],
+      "latency_ms": {
+        "total": 80.65010000063921,
+        "recall": 33.87490000022808,
+        "rerank": 46.52509999868926
+      }
+    },
+    "colloquial": {
+      "query": "哎帮瞅一眼那个件走到哪儿呗",
+      "mode": "m5_cascade_pt",
+      "decision": "answer",
+      "confidence": 0.35814204812049866,
+      "matched_faq_id": "FAQ_003",
+      "matched_question": "怎么查包裹到哪了",
+      "category": "物流配送",
+      "answer": "在订单详情点查看物流,可看承运方、单号和各站点更新。",
+      "recall_top5": [
+        {
+          "faq_id": "FAQ_003",
+          "standard_question": "怎么查包裹到哪了",
+          "category": "物流配送",
+          "score": 0.37484419345855713
+        },
+        {
+          "faq_id": "FAQ_013",
+          "standard_question": "支持配送到我所在地区吗",
+          "category": "物流配送",
+          "score": 0.2862061858177185
+        },
+        {
+          "faq_id": "FAQ_037",
+          "standard_question": "换货的新包裹到哪儿了",
+          "category": "退换货售后",
+          "score": 0.28226137161254883
+        },
+        {
+          "faq_id": "FAQ_025",
+          "standard_question": "收到商品少了配件怎么办",
+          "category": "退换货售后",
+          "score": 0.25960397720336914
+        },
+        {
+          "faq_id": "FAQ_029",
+          "standard_question": "退货地址从哪里看",
+          "category": "退换货售后",
+          "score": 0.245701402425766
+        }
+      ],
+      "rerank_top5": [
+        {
+          "faq_id": "FAQ_003",
+          "standard_question": "怎么查包裹到哪了",
+          "category": "物流配送",
+          "score": 0.35814204812049866
+        },
+        {
+          "faq_id": "FAQ_037",
+          "standard_question": "换货的新包裹到哪儿了",
+          "category": "退换货售后",
+          "score": 0.34148985147476196
+        },
+        {
+          "faq_id": "FAQ_013",
+          "standard_question": "支持配送到我所在地区吗",
+          "category": "物流配送",
+          "score": 0.22824275493621826
+        },
+        {
+          "faq_id": "FAQ_025",
+          "standard_question": "收到商品少了配件怎么办",
+          "category": "退换货售后",
+          "score": 0.21468812227249146
+        },
+        {
+          "faq_id": "FAQ_029",
+          "standard_question": "退货地址从哪里看",
+          "category": "退换货售后",
+          "score": 0.19618107378482819
+        }
+      ],
+      "suggestions": [
+        {
+          "faq_id": "FAQ_003",
+          "standard_question": "怎么查包裹到哪了",
+          "category": "物流配送",
+          "score": 0.35814204812049866
+        },
+        {
+          "faq_id": "FAQ_037",
+          "standard_question": "换货的新包裹到哪儿了",
+          "category": "退换货售后",
+          "score": 0.34148985147476196
+        },
+        {
+          "faq_id": "FAQ_013",
+          "standard_question": "支持配送到我所在地区吗",
+          "category": "物流配送",
+          "score": 0.22824275493621826
+        }
+      ],
+      "latency_ms": {
+        "total": 95.70299999904819,
+        "recall": 42.56180000083987,
+        "rerank": 52.98209999818937
+      }
+    },
+    "typo": {
+      "query": "这个快递几天送搭",
+      "mode": "m5_cascade_pt",
+      "decision": "answer",
+      "confidence": 0.4856283664703369,
+      "matched_faq_id": "FAQ_002",
+      "matched_question": "包裹发出后多久送达",
+      "category": "物流配送",
+      "answer": "打开物流详情查看预计送达时间,偏远地区和节假日可能延迟。",
+      "recall_top5": [
+        {
+          "faq_id": "FAQ_002",
+          "standard_question": "包裹发出后多久送达",
+          "category": "物流配送",
+          "score": 0.5160592198371887
+        },
+        {
+          "faq_id": "FAQ_001",
+          "standard_question": "下单后什么时候发货",
+          "category": "物流配送",
+          "score": 0.46617555618286133
+        },
+        {
+          "faq_id": "FAQ_014",
+          "standard_question": "能预约配送时间吗",
+          "category": "物流配送",
+          "score": 0.3163779377937317
+        },
+        {
+          "faq_id": "FAQ_010",
+          "standard_question": "包裹在驿站能放几天",
+          "category": "物流配送",
+          "score": 0.3040769100189209
+        },
+        {
+          "faq_id": "FAQ_041",
+          "standard_question": "退款什么时候到账",
+          "category": "退款与价保",
+          "score": 0.28636109828948975
+        }
+      ],
+      "rerank_top5": [
+        {
+          "faq_id": "FAQ_002",
+          "standard_question": "包裹发出后多久送达",
+          "category": "物流配送",
+          "score": 0.4856283664703369
+        },
+        {
+          "faq_id": "FAQ_001",
+          "standard_question": "下单后什么时候发货",
+          "category": "物流配送",
+          "score": 0.46955472230911255
+        },
+        {
+          "faq_id": "FAQ_010",
+          "standard_question": "包裹在驿站能放几天",
+          "category": "物流配送",
+          "score": 0.3756750822067261
+        },
+        {
+          "faq_id": "FAQ_014",
+          "standard_question": "能预约配送时间吗",
+          "category": "物流配送",
+          "score": 0.34975287318229675
+        },
+        {
+          "faq_id": "FAQ_041",
+          "standard_question": "退款什么时候到账",
+          "category": "退款与价保",
+          "score": 0.22372590005397797
+        }
+      ],
+      "suggestions": [
+        {
+          "faq_id": "FAQ_002",
+          "standard_question": "包裹发出后多久送达",
+          "category": "物流配送",
+          "score": 0.4856283664703369
+        },
+        {
+          "faq_id": "FAQ_001",
+          "standard_question": "下单后什么时候发货",
+          "category": "物流配送",
+          "score": 0.46955472230911255
+        },
+        {
+          "faq_id": "FAQ_010",
+          "standard_question": "包裹在驿站能放几天",
+          "category": "物流配送",
+          "score": 0.3756750822067261
+        }
+      ],
+      "latency_ms": {
+        "total": 92.71680000165361,
+        "recall": 40.624199999001576,
+        "rerank": 51.89720000271336
+      }
+    },
+    "ood": {
+      "query": "明天合肥出门是不是得带伞",
+      "mode": "m5_cascade_pt",
+      "decision": "reject_ood",
+      "confidence": 0.153231680393219,
+      "matched_faq_id": null,
+      "matched_question": null,
+      "category": null,
+      "answer": "这个问题超出购物客服的服务范围。您可以转人工客服，或从下方常见问题中选择。",
+      "recall_top5": [
+        {
+          "faq_id": "FAQ_110",
+          "standard_question": "商品包装里面都附带什么",
+          "category": "商品与库存",
+          "score": 0.1707785278558731
+        },
+        {
+          "faq_id": "FAQ_101",
+          "standard_question": "怎么查商品还有没有库存",
+          "category": "商品与库存",
+          "score": 0.1701025664806366
+        },
+        {
+          "faq_id": "FAQ_119",
+          "standard_question": "商品规格能混搭购买吗",
+          "category": "商品与库存",
+          "score": 0.16167041659355164
+        },
+        {
+          "faq_id": "FAQ_113",
+          "standard_question": "商品有没有安装服务",
+          "category": "商品与库存",
+          "score": 0.16111412644386292
+        },
+        {
+          "faq_id": "FAQ_016",
+          "standard_question": "多笔订单可以合并发货吗",
+          "category": "物流配送",
+          "score": 0.15006405115127563
+        }
+      ],
+      "rerank_top5": [
+        {
+          "faq_id": "FAQ_119",
+          "standard_question": "商品规格能混搭购买吗",
+          "category": "商品与库存",
+          "score": 0.153231680393219
+        },
+        {
+          "faq_id": "FAQ_110",
+          "standard_question": "商品包装里面都附带什么",
+          "category": "商品与库存",
+          "score": 0.1445884108543396
+        },
+        {
+          "faq_id": "FAQ_113",
+          "standard_question": "商品有没有安装服务",
+          "category": "商品与库存",
+          "score": 0.1436217725276947
+        },
+        {
+          "faq_id": "FAQ_101",
+          "standard_question": "怎么查商品还有没有库存",
+          "category": "商品与库存",
+          "score": 0.1385658085346222
+        },
+        {
+          "faq_id": "FAQ_016",
+          "standard_question": "多笔订单可以合并发货吗",
+          "category": "物流配送",
+          "score": 0.12410847842693329
+        }
+      ],
+      "suggestions": [
+        {
+          "faq_id": "FAQ_001",
+          "standard_question": "下单后什么时候发货",
+          "category": "物流配送"
+        },
+        {
+          "faq_id": "FAQ_021",
+          "standard_question": "如何申请七天无理由退货",
+          "category": "退换货售后"
+        },
+        {
+          "faq_id": "FAQ_041",
+          "standard_question": "退款什么时候到账",
+          "category": "退款与价保"
+        }
+      ],
+      "latency_ms": {
+        "total": 99.97919999659644,
+        "recall": 39.008299998386065,
+        "rerank": 58.66819999937434
+      }
+    },
+    "ood_onnx": {
+      "query": "明天合肥出门是不是得带伞",
+      "mode": "m5_cascade_onnx",
+      "decision": "reject_ood",
+      "confidence": 0.15313073992729187,
+      "matched_faq_id": null,
+      "matched_question": null,
+      "category": null,
+      "answer": "这个问题超出购物客服的服务范围。您可以转人工客服，或从下方常见问题中选择。",
+      "recall_top5": [
+        {
+          "faq_id": "FAQ_110",
+          "standard_question": "商品包装里面都附带什么",
+          "category": "商品与库存",
+          "score": 0.17073479294776917
+        },
+        {
+          "faq_id": "FAQ_101",
+          "standard_question": "怎么查商品还有没有库存",
+          "category": "商品与库存",
+          "score": 0.17025220394134521
+        },
+        {
+          "faq_id": "FAQ_119",
+          "standard_question": "商品规格能混搭购买吗",
+          "category": "商品与库存",
+          "score": 0.16158002614974976
+        },
+        {
+          "faq_id": "FAQ_113",
+          "standard_question": "商品有没有安装服务",
+          "category": "商品与库存",
+          "score": 0.1611311435699463
+        },
+        {
+          "faq_id": "FAQ_016",
+          "standard_question": "多笔订单可以合并发货吗",
+          "category": "物流配送",
+          "score": 0.14972925186157227
+        }
+      ],
+      "rerank_top5": [
+        {
+          "faq_id": "FAQ_119",
+          "standard_question": "商品规格能混搭购买吗",
+          "category": "商品与库存",
+          "score": 0.15313073992729187
+        },
+        {
+          "faq_id": "FAQ_110",
+          "standard_question": "商品包装里面都附带什么",
+          "category": "商品与库存",
+          "score": 0.1445723921060562
+        },
+        {
+          "faq_id": "FAQ_113",
+          "standard_question": "商品有没有安装服务",
+          "category": "商品与库存",
+          "score": 0.1436023712158203
+        },
+        {
+          "faq_id": "FAQ_101",
+          "standard_question": "怎么查商品还有没有库存",
+          "category": "商品与库存",
+          "score": 0.138650044798851
+        },
+        {
+          "faq_id": "FAQ_016",
+          "standard_question": "多笔订单可以合并发货吗",
+          "category": "物流配送",
+          "score": 0.12388820946216583
+        }
+      ],
+      "suggestions": [
+        {
+          "faq_id": "FAQ_001",
+          "standard_question": "下单后什么时候发货",
+          "category": "物流配送"
+        },
+        {
+          "faq_id": "FAQ_021",
+          "standard_question": "如何申请七天无理由退货",
+          "category": "退换货售后"
+        },
+        {
+          "faq_id": "FAQ_041",
+          "standard_question": "退款什么时候到账",
+          "category": "退款与价保"
+        }
+      ],
+      "latency_ms": {
+        "total": 764.3639000016265,
+        "recall": 158.0352999990282,
+        "rerank": 606.1160000026575
+      }
+    }
+  },
+  "modes": {
+    "m0_bm25": {
+      "query": "下单后什么时候发货",
+      "mode": "m0_bm25",
+      "decision": "answer",
+      "confidence": 0.9999999999999999,
+      "matched_faq_id": "FAQ_001",
+      "matched_question": "下单后什么时候发货",
+      "category": "物流配送",
+      "answer": "预计发货时间在商品页和订单详情,预售商品请看约定日期。",
+      "recall_top5": [
+        {
+          "faq_id": "FAQ_001",
+          "standard_question": "下单后什么时候发货",
+          "category": "物流配送",
+          "score": 0.9999999999999999
+        },
+        {
+          "faq_id": "FAQ_057",
+          "standard_question": "差价补偿什么时候发放",
+          "category": "退款与价保",
+          "score": 0.4037075852496327
+        },
+        {
+          "faq_id": "FAQ_041",
+          "standard_question": "退款什么时候到账",
+          "category": "退款与价保",
+          "score": 0.3905981781185355
+        },
+        {
+          "faq_id": "FAQ_102",
+          "standard_question": "缺货商品什么时候补货",
+          "category": "商品与库存",
+          "score": 0.374417437469596
+        },
+        {
+          "faq_id": "FAQ_135",
+          "standard_question": "下错单取消后怎么重新下单",
+          "category": "订单操作",
+          "score": 0.23454921411873494
+        }
+      ],
+      "rerank_top5": [
+        {
+          "faq_id": "FAQ_001",
+          "standard_question": "下单后什么时候发货",
+          "category": "物流配送",
+          "score": 0.9999999999999999
+        },
+        {
+          "faq_id": "FAQ_057",
+          "standard_question": "差价补偿什么时候发放",
+          "category": "退款与价保",
+          "score": 0.4037075852496327
+        },
+        {
+          "faq_id": "FAQ_041",
+          "standard_question": "退款什么时候到账",
+          "category": "退款与价保",
+          "score": 0.3905981781185355
+        },
+        {
+          "faq_id": "FAQ_102",
+          "standard_question": "缺货商品什么时候补货",
+          "category": "商品与库存",
+          "score": 0.374417437469596
+        },
+        {
+          "faq_id": "FAQ_135",
+          "standard_question": "下错单取消后怎么重新下单",
+          "category": "订单操作",
+          "score": 0.23454921411873494
+        }
+      ],
+      "suggestions": [
+        {
+          "faq_id": "FAQ_001",
+          "standard_question": "下单后什么时候发货",
+          "category": "物流配送",
+          "score": 0.9999999999999999
+        },
+        {
+          "faq_id": "FAQ_057",
+          "standard_question": "差价补偿什么时候发放",
+          "category": "退款与价保",
+          "score": 0.4037075852496327
+        },
+        {
+          "faq_id": "FAQ_041",
+          "standard_question": "退款什么时候到账",
+          "category": "退款与价保",
+          "score": 0.3905981781185355
+        }
+      ],
+      "latency_ms": {
+        "total": 2.953499999421183,
+        "recall": 2.865799997380236,
+        "rerank": 0.0
+      }
+    },
+    "m1_bilstm": {
+      "query": "下单后什么时候发货",
+      "mode": "m1_bilstm",
+      "decision": "answer",
+      "confidence": 1.0,
+      "matched_faq_id": "FAQ_001",
+      "matched_question": "下单后什么时候发货",
+      "category": "物流配送",
+      "answer": "预计发货时间在商品页和订单详情,预售商品请看约定日期。",
+      "recall_top5": [
+        {
+          "faq_id": "FAQ_001",
+          "standard_question": "下单后什么时候发货",
+          "category": "物流配送",
+          "score": 1.0
+        },
+        {
+          "faq_id": "FAQ_102",
+          "standard_question": "缺货商品什么时候补货",
+          "category": "商品与库存",
+          "score": 0.7442256808280945
+        },
+        {
+          "faq_id": "FAQ_117",
+          "standard_question": "商品单次最多可以买几件",
+          "category": "商品与库存",
+          "score": 0.7112175822257996
+        },
+        {
+          "faq_id": "FAQ_064",
+          "standard_question": "订单付款时限在哪里看",
+          "category": "支付与优惠",
+          "score": 0.6531636714935303
+        },
+        {
+          "faq_id": "FAQ_010",
+          "standard_question": "包裹在驿站能放几天",
+          "category": "物流配送",
+          "score": 0.6317451000213623
+        }
+      ],
+      "rerank_top5": [
+        {
+          "faq_id": "FAQ_001",
+          "standard_question": "下单后什么时候发货",
+          "category": "物流配送",
+          "score": 1.0
+        },
+        {
+          "faq_id": "FAQ_102",
+          "standard_question": "缺货商品什么时候补货",
+          "category": "商品与库存",
+          "score": 0.7442256808280945
+        },
+        {
+          "faq_id": "FAQ_117",
+          "standard_question": "商品单次最多可以买几件",
+          "category": "商品与库存",
+          "score": 0.7112175822257996
+        },
+        {
+          "faq_id": "FAQ_064",
+          "standard_question": "订单付款时限在哪里看",
+          "category": "支付与优惠",
+          "score": 0.6531636714935303
+        },
+        {
+          "faq_id": "FAQ_010",
+          "standard_question": "包裹在驿站能放几天",
+          "category": "物流配送",
+          "score": 0.6317451000213623
+        }
+      ],
+      "suggestions": [
+        {
+          "faq_id": "FAQ_001",
+          "standard_question": "下单后什么时候发货",
+          "category": "物流配送",
+          "score": 1.0
+        },
+        {
+          "faq_id": "FAQ_102",
+          "standard_question": "缺货商品什么时候补货",
+          "category": "商品与库存",
+          "score": 0.7442256808280945
+        },
+        {
+          "faq_id": "FAQ_117",
+          "standard_question": "商品单次最多可以买几件",
+          "category": "商品与库存",
+          "score": 0.7112175822257996
+        }
+      ],
+      "latency_ms": {
+        "total": 14.764000003196998,
+        "recall": 14.622599999711383,
+        "rerank": 0.0
+      }
+    },
+    "m2_biencoder": {
+      "query": "下单后什么时候发货",
+      "mode": "m2_biencoder",
+      "decision": "answer",
+      "confidence": 0.9999985694885254,
+      "matched_faq_id": "FAQ_001",
+      "matched_question": "下单后什么时候发货",
+      "category": "物流配送",
+      "answer": "预计发货时间在商品页和订单详情,预售商品请看约定日期。",
+      "recall_top5": [
+        {
+          "faq_id": "FAQ_001",
+          "standard_question": "下单后什么时候发货",
+          "category": "物流配送",
+          "score": 0.9999985694885254
+        },
+        {
+          "faq_id": "FAQ_002",
+          "standard_question": "包裹发出后多久送达",
+          "category": "物流配送",
+          "score": 0.5298874378204346
+        },
+        {
+          "faq_id": "FAQ_102",
+          "standard_question": "缺货商品什么时候补货",
+          "category": "商品与库存",
+          "score": 0.35995423793792725
+        },
+        {
+          "faq_id": "FAQ_081",
+          "standard_question": "订单付款后怎么申请发票",
+          "category": "发票与账单",
+          "score": 0.35296720266342163
+        },
+        {
+          "faq_id": "FAQ_136",
+          "standard_question": "预售订单在哪里支付尾款",
+          "category": "订单操作",
+          "score": 0.3495928943157196
+        }
+      ],
+      "rerank_top5": [
+        {
+          "faq_id": "FAQ_001",
+          "standard_question": "下单后什么时候发货",
+          "category": "物流配送",
+          "score": 0.9999985694885254
+        },
+        {
+          "faq_id": "FAQ_002",
+          "standard_question": "包裹发出后多久送达",
+          "category": "物流配送",
+          "score": 0.5298874378204346
+        },
+        {
+          "faq_id": "FAQ_102",
+          "standard_question": "缺货商品什么时候补货",
+          "category": "商品与库存",
+          "score": 0.35995423793792725
+        },
+        {
+          "faq_id": "FAQ_081",
+          "standard_question": "订单付款后怎么申请发票",
+          "category": "发票与账单",
+          "score": 0.35296720266342163
+        },
+        {
+          "faq_id": "FAQ_136",
+          "standard_question": "预售订单在哪里支付尾款",
+          "category": "订单操作",
+          "score": 0.3495928943157196
+        }
+      ],
+      "suggestions": [
+        {
+          "faq_id": "FAQ_001",
+          "standard_question": "下单后什么时候发货",
+          "category": "物流配送",
+          "score": 0.9999985694885254
+        },
+        {
+          "faq_id": "FAQ_002",
+          "standard_question": "包裹发出后多久送达",
+          "category": "物流配送",
+          "score": 0.5298874378204346
+        },
+        {
+          "faq_id": "FAQ_102",
+          "standard_question": "缺货商品什么时候补货",
+          "category": "商品与库存",
+          "score": 0.35995423793792725
+        }
+      ],
+      "latency_ms": {
+        "total": 33.133899996755645,
+        "recall": 33.01199999987148,
+        "rerank": 0.0
+      }
+    },
+    "m3_biencoder_hnm": {
+      "query": "下单后什么时候发货",
+      "mode": "m3_biencoder_hnm",
+      "decision": "answer",
+      "confidence": 0.9999987483024597,
+      "matched_faq_id": "FAQ_001",
+      "matched_question": "下单后什么时候发货",
+      "category": "物流配送",
+      "answer": "预计发货时间在商品页和订单详情,预售商品请看约定日期。",
+      "recall_top5": [
+        {
+          "faq_id": "FAQ_001",
+          "standard_question": "下单后什么时候发货",
+          "category": "物流配送",
+          "score": 0.9999987483024597
+        },
+        {
+          "faq_id": "FAQ_002",
+          "standard_question": "包裹发出后多久送达",
+          "category": "物流配送",
+          "score": 0.6343414783477783
+        },
+        {
+          "faq_id": "FAQ_103",
+          "standard_question": "如何设置到货提醒",
+          "category": "商品与库存",
+          "score": 0.3712240755558014
+        },
+        {
+          "faq_id": "FAQ_064",
+          "standard_question": "订单付款时限在哪里看",
+          "category": "支付与优惠",
+          "score": 0.34070149064064026
+        },
+        {
+          "faq_id": "FAQ_014",
+          "standard_question": "能预约配送时间吗",
+          "category": "物流配送",
+          "score": 0.3390722870826721
+        }
+      ],
+      "rerank_top5": [
+        {
+          "faq_id": "FAQ_001",
+          "standard_question": "下单后什么时候发货",
+          "category": "物流配送",
+          "score": 0.9999987483024597
+        },
+        {
+          "faq_id": "FAQ_002",
+          "standard_question": "包裹发出后多久送达",
+          "category": "物流配送",
+          "score": 0.6343414783477783
+        },
+        {
+          "faq_id": "FAQ_103",
+          "standard_question": "如何设置到货提醒",
+          "category": "商品与库存",
+          "score": 0.3712240755558014
+        },
+        {
+          "faq_id": "FAQ_064",
+          "standard_question": "订单付款时限在哪里看",
+          "category": "支付与优惠",
+          "score": 0.34070149064064026
+        },
+        {
+          "faq_id": "FAQ_014",
+          "standard_question": "能预约配送时间吗",
+          "category": "物流配送",
+          "score": 0.3390722870826721
+        }
+      ],
+      "suggestions": [
+        {
+          "faq_id": "FAQ_001",
+          "standard_question": "下单后什么时候发货",
+          "category": "物流配送",
+          "score": 0.9999987483024597
+        },
+        {
+          "faq_id": "FAQ_002",
+          "standard_question": "包裹发出后多久送达",
+          "category": "物流配送",
+          "score": 0.6343414783477783
+        },
+        {
+          "faq_id": "FAQ_103",
+          "standard_question": "如何设置到货提醒",
+          "category": "商品与库存",
+          "score": 0.3712240755558014
+        }
+      ],
+      "latency_ms": {
+        "total": 33.72699999817996,
+        "recall": 33.60249999968801,
+        "rerank": 0.0
+      }
+    },
+    "m5_cascade_pt": {
+      "query": "下单后什么时候发货",
+      "mode": "m5_cascade_pt",
+      "decision": "answer",
+      "confidence": 0.800273060798645,
+      "matched_faq_id": "FAQ_001",
+      "matched_question": "下单后什么时候发货",
+      "category": "物流配送",
+      "answer": "预计发货时间在商品页和订单详情,预售商品请看约定日期。",
+      "recall_top5": [
+        {
+          "faq_id": "FAQ_001",
+          "standard_question": "下单后什么时候发货",
+          "category": "物流配送",
+          "score": 0.9999987483024597
+        },
+        {
+          "faq_id": "FAQ_002",
+          "standard_question": "包裹发出后多久送达",
+          "category": "物流配送",
+          "score": 0.6343414783477783
+        },
+        {
+          "faq_id": "FAQ_103",
+          "standard_question": "如何设置到货提醒",
+          "category": "商品与库存",
+          "score": 0.3712240755558014
+        },
+        {
+          "faq_id": "FAQ_064",
+          "standard_question": "订单付款时限在哪里看",
+          "category": "支付与优惠",
+          "score": 0.34070149064064026
+        },
+        {
+          "faq_id": "FAQ_014",
+          "standard_question": "能预约配送时间吗",
+          "category": "物流配送",
+          "score": 0.3390722870826721
+        }
+      ],
+      "rerank_top5": [
+        {
+          "faq_id": "FAQ_001",
+          "standard_question": "下单后什么时候发货",
+          "category": "物流配送",
+          "score": 0.800273060798645
+        },
+        {
+          "faq_id": "FAQ_002",
+          "standard_question": "包裹发出后多久送达",
+          "category": "物流配送",
+          "score": 0.5528989434242249
+        },
+        {
+          "faq_id": "FAQ_014",
+          "standard_question": "能预约配送时间吗",
+          "category": "物流配送",
+          "score": 0.32719236612319946
+        },
+        {
+          "faq_id": "FAQ_064",
+          "standard_question": "订单付款时限在哪里看",
+          "category": "支付与优惠",
+          "score": 0.3078191876411438
+        },
+        {
+          "faq_id": "FAQ_103",
+          "standard_question": "如何设置到货提醒",
+          "category": "商品与库存",
+          "score": 0.2888892590999603
+        }
+      ],
+      "suggestions": [
+        {
+          "faq_id": "FAQ_001",
+          "standard_question": "下单后什么时候发货",
+          "category": "物流配送",
+          "score": 0.800273060798645
+        },
+        {
+          "faq_id": "FAQ_002",
+          "standard_question": "包裹发出后多久送达",
+          "category": "物流配送",
+          "score": 0.5528989434242249
+        },
+        {
+          "faq_id": "FAQ_014",
+          "standard_question": "能预约配送时间吗",
+          "category": "物流配送",
+          "score": 0.32719236612319946
+        }
+      ],
+      "latency_ms": {
+        "total": 80.65010000063921,
+        "recall": 33.87490000022808,
+        "rerank": 46.52509999868926
+      }
+    },
+    "m5_cascade_onnx": {
+      "query": "下单后什么时候发货",
+      "mode": "m5_cascade_onnx",
+      "decision": "answer",
+      "confidence": 0.8003047704696655,
+      "matched_faq_id": "FAQ_001",
+      "matched_question": "下单后什么时候发货",
+      "category": "物流配送",
+      "answer": "预计发货时间在商品页和订单详情,预售商品请看约定日期。",
+      "recall_top5": [
+        {
+          "faq_id": "FAQ_001",
+          "standard_question": "下单后什么时候发货",
+          "category": "物流配送",
+          "score": 0.9999997615814209
+        },
+        {
+          "faq_id": "FAQ_002",
+          "standard_question": "包裹发出后多久送达",
+          "category": "物流配送",
+          "score": 0.6346246004104614
+        },
+        {
+          "faq_id": "FAQ_103",
+          "standard_question": "如何设置到货提醒",
+          "category": "商品与库存",
+          "score": 0.3711305558681488
+        },
+        {
+          "faq_id": "FAQ_064",
+          "standard_question": "订单付款时限在哪里看",
+          "category": "支付与优惠",
+          "score": 0.34067264199256897
+        },
+        {
+          "faq_id": "FAQ_014",
+          "standard_question": "能预约配送时间吗",
+          "category": "物流配送",
+          "score": 0.33910900354385376
+        }
+      ],
+      "rerank_top5": [
+        {
+          "faq_id": "FAQ_001",
+          "standard_question": "下单后什么时候发货",
+          "category": "物流配送",
+          "score": 0.8003047704696655
+        },
+        {
+          "faq_id": "FAQ_002",
+          "standard_question": "包裹发出后多久送达",
+          "category": "物流配送",
+          "score": 0.5531488060951233
+        },
+        {
+          "faq_id": "FAQ_014",
+          "standard_question": "能预约配送时间吗",
+          "category": "物流配送",
+          "score": 0.3270527720451355
+        },
+        {
+          "faq_id": "FAQ_064",
+          "standard_question": "订单付款时限在哪里看",
+          "category": "支付与优惠",
+          "score": 0.30782830715179443
+        },
+        {
+          "faq_id": "FAQ_103",
+          "standard_question": "如何设置到货提醒",
+          "category": "商品与库存",
+          "score": 0.288813054561615
+        }
+      ],
+      "suggestions": [
+        {
+          "faq_id": "FAQ_001",
+          "standard_question": "下单后什么时候发货",
+          "category": "物流配送",
+          "score": 0.8003047704696655
+        },
+        {
+          "faq_id": "FAQ_002",
+          "standard_question": "包裹发出后多久送达",
+          "category": "物流配送",
+          "score": 0.5531488060951233
+        },
+        {
+          "faq_id": "FAQ_014",
+          "standard_question": "能预约配送时间吗",
+          "category": "物流配送",
+          "score": 0.3270527720451355
+        }
+      ],
+      "latency_ms": {
+        "total": 552.4459000007482,
+        "recall": 34.67910000108532,
+        "rerank": 515.4595999993035
+      }
+    }
+  },
+  "compare": {
+    "query": "代收站的超期保管规则在哪里看",
+    "results": [
+      {
+        "query": "代收站的超期保管规则在哪里看",
+        "mode": "m0_bm25",
+        "decision": "answer",
+        "confidence": 0.3258037751995099,
+        "matched_faq_id": "FAQ_028",
+        "matched_question": "在哪里查看商品保修期限",
+        "category": "退换货售后",
+        "answer": "查看商品详情售后说明、电子保卡或订单发票日期,并按品牌条款核对。",
+        "recall_top5": [
+          {
+            "faq_id": "FAQ_028",
+            "standard_question": "在哪里查看商品保修期限",
+            "category": "退换货售后",
+            "score": 0.3258037751995099
+          },
+          {
+            "faq_id": "FAQ_064",
+            "standard_question": "订单付款时限在哪里看",
+            "category": "支付与优惠",
+            "score": 0.3237810302075313
+          },
+          {
+            "faq_id": "FAQ_109",
+            "standard_question": "商品的尺寸和重量在哪里看",
+            "category": "商品与库存",
+            "score": 0.285773876136558
+          },
+          {
+            "faq_id": "FAQ_105",
+            "standard_question": "两个型号的区别在哪里看",
+            "category": "商品与库存",
+            "score": 0.28073966057758676
+          },
+          {
+            "faq_id": "FAQ_029",
+            "standard_question": "退货地址从哪里看",
+            "category": "退换货售后",
+            "score": 0.2512642101515602
+          }
+        ],
+        "rerank_top5": [
+          {
+            "faq_id": "FAQ_028",
+            "standard_question": "在哪里查看商品保修期限",
+            "category": "退换货售后",
+            "score": 0.3258037751995099
+          },
+          {
+            "faq_id": "FAQ_064",
+            "standard_question": "订单付款时限在哪里看",
+            "category": "支付与优惠",
+            "score": 0.3237810302075313
+          },
+          {
+            "faq_id": "FAQ_109",
+            "standard_question": "商品的尺寸和重量在哪里看",
+            "category": "商品与库存",
+            "score": 0.285773876136558
+          },
+          {
+            "faq_id": "FAQ_105",
+            "standard_question": "两个型号的区别在哪里看",
+            "category": "商品与库存",
+            "score": 0.28073966057758676
+          },
+          {
+            "faq_id": "FAQ_029",
+            "standard_question": "退货地址从哪里看",
+            "category": "退换货售后",
+            "score": 0.2512642101515602
+          }
+        ],
+        "suggestions": [
+          {
+            "faq_id": "FAQ_028",
+            "standard_question": "在哪里查看商品保修期限",
+            "category": "退换货售后",
+            "score": 0.3258037751995099
+          },
+          {
+            "faq_id": "FAQ_064",
+            "standard_question": "订单付款时限在哪里看",
+            "category": "支付与优惠",
+            "score": 0.3237810302075313
+          },
+          {
+            "faq_id": "FAQ_109",
+            "standard_question": "商品的尺寸和重量在哪里看",
+            "category": "商品与库存",
+            "score": 0.285773876136558
+          }
+        ],
+        "latency_ms": {
+          "total": 7.000000001426088,
+          "recall": 6.890100001328392,
+          "rerank": 0.0
+        }
+      },
+      {
+        "query": "代收站的超期保管规则在哪里看",
+        "mode": "m3_biencoder_hnm",
+        "decision": "clarify",
+        "confidence": 0.3609675168991089,
+        "matched_faq_id": "FAQ_028",
+        "matched_question": "在哪里查看商品保修期限",
+        "category": "退换货售后",
+        "answer": "您想问的是「在哪里查看商品保修期限」吗？查看商品详情售后说明、电子保卡或订单发票日期,并按品牌条款核对。",
+        "recall_top5": [
+          {
+            "faq_id": "FAQ_028",
+            "standard_question": "在哪里查看商品保修期限",
+            "category": "退换货售后",
+            "score": 0.3609675168991089
+          },
+          {
+            "faq_id": "FAQ_010",
+            "standard_question": "包裹在驿站能放几天",
+            "category": "物流配送",
+            "score": 0.34405049681663513
+          },
+          {
+            "faq_id": "FAQ_038",
+            "standard_question": "退货超过期限还能申请吗",
+            "category": "退换货售后",
+            "score": 0.3018096089363098
+          },
+          {
+            "faq_id": "FAQ_030",
+            "standard_question": "如何预约上门取退货件",
+            "category": "退换货售后",
+            "score": 0.286318302154541
+          },
+          {
+            "faq_id": "FAQ_055",
+            "standard_question": "怎么看价保还有几天",
+            "category": "退款与价保",
+            "score": 0.28288114070892334
+          }
+        ],
+        "rerank_top5": [
+          {
+            "faq_id": "FAQ_028",
+            "standard_question": "在哪里查看商品保修期限",
+            "category": "退换货售后",
+            "score": 0.3609675168991089
+          },
+          {
+            "faq_id": "FAQ_010",
+            "standard_question": "包裹在驿站能放几天",
+            "category": "物流配送",
+            "score": 0.34405049681663513
+          },
+          {
+            "faq_id": "FAQ_038",
+            "standard_question": "退货超过期限还能申请吗",
+            "category": "退换货售后",
+            "score": 0.3018096089363098
+          },
+          {
+            "faq_id": "FAQ_030",
+            "standard_question": "如何预约上门取退货件",
+            "category": "退换货售后",
+            "score": 0.286318302154541
+          },
+          {
+            "faq_id": "FAQ_055",
+            "standard_question": "怎么看价保还有几天",
+            "category": "退款与价保",
+            "score": 0.28288114070892334
+          }
+        ],
+        "suggestions": [
+          {
+            "faq_id": "FAQ_028",
+            "standard_question": "在哪里查看商品保修期限",
+            "category": "退换货售后",
+            "score": 0.3609675168991089
+          },
+          {
+            "faq_id": "FAQ_010",
+            "standard_question": "包裹在驿站能放几天",
+            "category": "物流配送",
+            "score": 0.34405049681663513
+          },
+          {
+            "faq_id": "FAQ_038",
+            "standard_question": "退货超过期限还能申请吗",
+            "category": "退换货售后",
+            "score": 0.3018096089363098
+          }
+        ],
+        "latency_ms": {
+          "total": 56.275800001458265,
+          "recall": 56.14599999898928,
+          "rerank": 0.0
+        }
+      },
+      {
+        "query": "代收站的超期保管规则在哪里看",
+        "mode": "m5_cascade_onnx",
+        "decision": "clarify",
+        "confidence": 0.32267358899116516,
+        "matched_faq_id": "FAQ_010",
+        "matched_question": "包裹在驿站能放几天",
+        "category": "物流配送",
+        "answer": "您想问的是「包裹在驿站能放几天」吗？以驿站通知的保留时间为准,无法按时取件时请联系站点确认能否延期。",
+        "recall_top5": [
+          {
+            "faq_id": "FAQ_028",
+            "standard_question": "在哪里查看商品保修期限",
+            "category": "退换货售后",
+            "score": 0.3611535429954529
+          },
+          {
+            "faq_id": "FAQ_010",
+            "standard_question": "包裹在驿站能放几天",
+            "category": "物流配送",
+            "score": 0.34395313262939453
+          },
+          {
+            "faq_id": "FAQ_038",
+            "standard_question": "退货超过期限还能申请吗",
+            "category": "退换货售后",
+            "score": 0.30179721117019653
+          },
+          {
+            "faq_id": "FAQ_030",
+            "standard_question": "如何预约上门取退货件",
+            "category": "退换货售后",
+            "score": 0.28635942935943604
+          },
+          {
+            "faq_id": "FAQ_055",
+            "standard_question": "怎么看价保还有几天",
+            "category": "退款与价保",
+            "score": 0.2827708125114441
+          }
+        ],
+        "rerank_top5": [
+          {
+            "faq_id": "FAQ_010",
+            "standard_question": "包裹在驿站能放几天",
+            "category": "物流配送",
+            "score": 0.32267358899116516
+          },
+          {
+            "faq_id": "FAQ_028",
+            "standard_question": "在哪里查看商品保修期限",
+            "category": "退换货售后",
+            "score": 0.2711867392063141
+          },
+          {
+            "faq_id": "FAQ_030",
+            "standard_question": "如何预约上门取退货件",
+            "category": "退换货售后",
+            "score": 0.269689679145813
+          },
+          {
+            "faq_id": "FAQ_038",
+            "standard_question": "退货超过期限还能申请吗",
+            "category": "退换货售后",
+            "score": 0.25485876202583313
+          },
+          {
+            "faq_id": "FAQ_055",
+            "standard_question": "怎么看价保还有几天",
+            "category": "退款与价保",
+            "score": 0.24279439449310303
+          }
+        ],
+        "suggestions": [
+          {
+            "faq_id": "FAQ_010",
+            "standard_question": "包裹在驿站能放几天",
+            "category": "物流配送",
+            "score": 0.32267358899116516
+          },
+          {
+            "faq_id": "FAQ_028",
+            "standard_question": "在哪里查看商品保修期限",
+            "category": "退换货售后",
+            "score": 0.2711867392063141
+          },
+          {
+            "faq_id": "FAQ_030",
+            "standard_question": "如何预约上门取退货件",
+            "category": "退换货售后",
+            "score": 0.269689679145813
+          }
+        ],
+        "latency_ms": {
+          "total": 769.1858999969554,
+          "recall": 141.91290000235313,
+          "rerank": 627.0985999981349
+        }
+      }
+    ],
+    "errors": []
+  }
+}

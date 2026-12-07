@@ -1,0 +1,687 @@
+{
+  "source": "data/ecom_faq/test_queries.jsonl",
+  "rerank_corrections": [
+    {
+      "id": "test_0028",
+      "query": "代收站的超期保管规则在哪里看",
+      "subset": "standard",
+      "expected_faq_id": "FAQ_010",
+      "expected_question": "包裹在驿站能放几天",
+      "m0_top1": "FAQ_028",
+      "m1_top1": "FAQ_015",
+      "m3_top5": [
+        "FAQ_028",
+        "FAQ_010",
+        "FAQ_038",
+        "FAQ_030",
+        "FAQ_055"
+      ],
+      "m4b_top5_within_m3_candidates": [
+        "FAQ_010",
+        "FAQ_030",
+        "FAQ_055",
+        "FAQ_038",
+        "FAQ_028"
+      ],
+      "m5_top5": [
+        "FAQ_010",
+        "FAQ_028",
+        "FAQ_030",
+        "FAQ_038",
+        "FAQ_055"
+      ],
+      "m5_matched_faq_id": "FAQ_010",
+      "m5_matched_question": "包裹在驿站能放几天",
+      "m5_decision": "clarify",
+      "m5_confidence": 0.3231172561645508,
+      "m5_answer": "您想问的是「包裹在驿站能放几天」吗？以驿站通知的保留时间为准,无法按时取件时请联系站点确认能否延期。"
+    },
+    {
+      "id": "test_0052",
+      "query": "在途快件如何申请改址",
+      "subset": "standard",
+      "expected_faq_id": "FAQ_018",
+      "expected_question": "寄出后还能改配送地址吗",
+      "m0_top1": "FAQ_021",
+      "m1_top1": "FAQ_141",
+      "m3_top5": [
+        "FAQ_122",
+        "FAQ_018",
+        "FAQ_137",
+        "FAQ_123",
+        "FAQ_011"
+      ],
+      "m4b_top5_within_m3_candidates": [
+        "FAQ_018",
+        "FAQ_137",
+        "FAQ_011",
+        "FAQ_122",
+        "FAQ_123"
+      ],
+      "m5_top5": [
+        "FAQ_018",
+        "FAQ_137",
+        "FAQ_122",
+        "FAQ_011",
+        "FAQ_123"
+      ],
+      "m5_matched_faq_id": "FAQ_018",
+      "m5_matched_question": "寄出后还能改配送地址吗",
+      "m5_decision": "clarify",
+      "m5_confidence": 0.3050777316093445,
+      "m5_answer": "您想问的是「寄出后还能改配送地址吗」吗？请先联系店铺或承运方确认能否拦截改派,跨区域改派以承运方答复为准。"
+    },
+    {
+      "id": "test_0101",
+      "query": "店家就回两个字不给,能找官方看看吗",
+      "subset": "colloquial",
+      "expected_faq_id": "FAQ_034",
+      "expected_question": "卖家拒绝售后如何申请平台介入",
+      "m0_top1": "FAQ_105",
+      "m1_top1": "FAQ_129",
+      "m3_top5": [
+        "FAQ_114",
+        "FAQ_034",
+        "FAQ_120",
+        "FAQ_056",
+        "FAQ_113"
+      ],
+      "m4b_top5_within_m3_candidates": [
+        "FAQ_034",
+        "FAQ_113",
+        "FAQ_056",
+        "FAQ_120",
+        "FAQ_114"
+      ],
+      "m5_top5": [
+        "FAQ_034",
+        "FAQ_114",
+        "FAQ_120",
+        "FAQ_113",
+        "FAQ_056"
+      ],
+      "m5_matched_faq_id": "FAQ_034",
+      "m5_matched_question": "卖家拒绝售后如何申请平台介入",
+      "m5_decision": "clarify",
+      "m5_confidence": 0.3106674253940582,
+      "m5_answer": "您想问的是「卖家拒绝售后如何申请平台介入」吗？阅读拒绝理由并补齐对话、照片或物流凭证,在售后详情选择申请平台介入。"
+    },
+    {
+      "id": "test_0115",
+      "query": "购买组合装可以按子商品退回吗",
+      "subset": "standard",
+      "expected_faq_id": "FAQ_039",
+      "expected_question": "支持只退套装中的一件吗",
+      "m0_top1": "FAQ_080",
+      "m1_top1": "FAQ_036",
+      "m3_top5": [
+        "FAQ_036",
+        "FAQ_039",
+        "FAQ_035",
+        "FAQ_119",
+        "FAQ_047"
+      ],
+      "m4b_top5_within_m3_candidates": [
+        "FAQ_039",
+        "FAQ_035",
+        "FAQ_036",
+        "FAQ_047",
+        "FAQ_119"
+      ],
+      "m5_top5": [
+        "FAQ_039",
+        "FAQ_035",
+        "FAQ_036",
+        "FAQ_047",
+        "FAQ_119"
+      ],
+      "m5_matched_faq_id": "FAQ_039",
+      "m5_matched_question": "支持只退套装中的一件吗",
+      "m5_decision": "answer",
+      "m5_confidence": 0.43766093254089355,
+      "m5_answer": "在售后页检查是否可选择套装子件,组合销售通常按整套退回规则办理。"
+    },
+    {
+      "id": "test_0202",
+      "query": "礼品卡绑定和核销在哪里操作",
+      "subset": "standard",
+      "expected_faq_id": "FAQ_068",
+      "expected_question": "怎么使用礼品卡抵扣订单",
+      "m0_top1": "FAQ_069",
+      "m1_top1": "FAQ_069",
+      "m3_top5": [
+        "FAQ_069",
+        "FAQ_068",
+        "FAQ_050",
+        "FAQ_078",
+        "FAQ_159"
+      ],
+      "m4b_top5_within_m3_candidates": [
+        "FAQ_068",
+        "FAQ_078",
+        "FAQ_069",
+        "FAQ_159",
+        "FAQ_050"
+      ],
+      "m5_top5": [
+        "FAQ_068",
+        "FAQ_069",
+        "FAQ_078",
+        "FAQ_050",
+        "FAQ_159"
+      ],
+      "m5_matched_faq_id": "FAQ_068",
+      "m5_matched_question": "怎么使用礼品卡抵扣订单",
+      "m5_decision": "answer",
+      "m5_confidence": 0.39293164014816284,
+      "m5_answer": "先在账户卡券页绑定卡片,再在结算页勾选适用的礼品卡并核对抵扣金额。"
+    }
+  ],
+  "noise_hits": [
+    {
+      "id": "test_0006",
+      "query": "这个快递几天送搭",
+      "subset": "typo",
+      "expected_faq_id": "FAQ_002",
+      "expected_question": "包裹发出后多久送达",
+      "m0_top1": "FAQ_055",
+      "m1_top1": "FAQ_010",
+      "m3_top5": [
+        "FAQ_002",
+        "FAQ_001",
+        "FAQ_014",
+        "FAQ_010",
+        "FAQ_041"
+      ],
+      "m4b_top5_within_m3_candidates": [
+        "FAQ_010",
+        "FAQ_001",
+        "FAQ_002",
+        "FAQ_014",
+        "FAQ_041"
+      ],
+      "m5_top5": [
+        "FAQ_002",
+        "FAQ_001",
+        "FAQ_010",
+        "FAQ_014",
+        "FAQ_041"
+      ],
+      "m5_matched_faq_id": "FAQ_002",
+      "m5_matched_question": "包裹发出后多久送达",
+      "m5_decision": "answer",
+      "m5_confidence": 0.4856283664703369,
+      "m5_answer": "打开物流详情查看预计送达时间,偏远地区和节假日可能延迟。"
+    },
+    {
+      "id": "test_0012",
+      "query": "物流好久没更心",
+      "subset": "typo",
+      "expected_faq_id": "FAQ_004",
+      "expected_question": "物流长期没有更新怎么办",
+      "m0_top1": "FAQ_004",
+      "m1_top1": "FAQ_132",
+      "m3_top5": [
+        "FAQ_004",
+        "FAQ_017",
+        "FAQ_103",
+        "FAQ_102",
+        "FAQ_121"
+      ],
+      "m4b_top5_within_m3_candidates": [
+        "FAQ_004",
+        "FAQ_102",
+        "FAQ_017",
+        "FAQ_103",
+        "FAQ_121"
+      ],
+      "m5_top5": [
+        "FAQ_004",
+        "FAQ_017",
+        "FAQ_103",
+        "FAQ_102",
+        "FAQ_121"
+      ],
+      "m5_matched_faq_id": "FAQ_004",
+      "m5_matched_question": "物流长期没有更新怎么办",
+      "m5_decision": "answer",
+      "m5_confidence": 0.5297490358352661,
+      "m5_answer": "先看最后一条轨迹的时间,超过承运方预计时效可在订单页发起物流异常核查。"
+    },
+    {
+      "id": "test_0008",
+      "query": "哎帮瞅一眼那个件走到哪儿呗",
+      "subset": "colloquial",
+      "expected_faq_id": "FAQ_003",
+      "expected_question": "怎么查包裹到哪了",
+      "m0_top1": "FAQ_037",
+      "m1_top1": "FAQ_105",
+      "m3_top5": [
+        "FAQ_003",
+        "FAQ_013",
+        "FAQ_037",
+        "FAQ_025",
+        "FAQ_029"
+      ],
+      "m4b_top5_within_m3_candidates": [
+        "FAQ_037",
+        "FAQ_003",
+        "FAQ_025",
+        "FAQ_013",
+        "FAQ_029"
+      ],
+      "m5_top5": [
+        "FAQ_003",
+        "FAQ_037",
+        "FAQ_013",
+        "FAQ_025",
+        "FAQ_029"
+      ],
+      "m5_matched_faq_id": "FAQ_003",
+      "m5_matched_question": "怎么查包裹到哪了",
+      "m5_decision": "answer",
+      "m5_confidence": 0.35814204812049866,
+      "m5_answer": "在订单详情点查看物流,可看承运方、单号和各站点更新。"
+    },
+    {
+      "id": "test_0020",
+      "query": "这箱子给压成这样我还能接吗",
+      "subset": "colloquial",
+      "expected_faq_id": "FAQ_007",
+      "expected_question": "收到的快递外箱破损怎么办",
+      "m0_top1": "FAQ_092",
+      "m1_top1": "FAQ_062",
+      "m3_top5": [
+        "FAQ_007",
+        "FAQ_022",
+        "FAQ_040",
+        "FAQ_006",
+        "FAQ_036"
+      ],
+      "m4b_top5_within_m3_candidates": [
+        "FAQ_007",
+        "FAQ_036",
+        "FAQ_006",
+        "FAQ_022",
+        "FAQ_040"
+      ],
+      "m5_top5": [
+        "FAQ_007",
+        "FAQ_036",
+        "FAQ_022",
+        "FAQ_040",
+        "FAQ_006"
+      ],
+      "m5_matched_faq_id": "FAQ_007",
+      "m5_matched_question": "收到的快递外箱破损怎么办",
+      "m5_decision": "answer",
+      "m5_confidence": 0.3391295075416565,
+      "m5_answer": "派件时可拍照后拒收。已收下时保留外箱、面单及商品照片并联系订单售后。"
+    }
+  ],
+  "ood_rejections": [
+    {
+      "id": "test_0481",
+      "query": "明天合肥出门是不是得带伞",
+      "subset": "ood",
+      "expected_faq_id": null,
+      "expected_question": null,
+      "m0_top1": "FAQ_115",
+      "m1_top1": "FAQ_116",
+      "m3_top5": [
+        "FAQ_110",
+        "FAQ_101",
+        "FAQ_119",
+        "FAQ_113",
+        "FAQ_016"
+      ],
+      "m4b_top5_within_m3_candidates": [
+        "FAQ_119",
+        "FAQ_113",
+        "FAQ_110",
+        "FAQ_101",
+        "FAQ_016"
+      ],
+      "m5_top5": [
+        "FAQ_119",
+        "FAQ_110",
+        "FAQ_113",
+        "FAQ_101",
+        "FAQ_016"
+      ],
+      "m5_matched_faq_id": null,
+      "m5_matched_question": null,
+      "m5_decision": "reject_ood",
+      "m5_confidence": 0.153231680393219,
+      "m5_answer": "这个问题超出购物客服的服务范围。您可以转人工客服，或从下方常见问题中选择。"
+    },
+    {
+      "id": "test_0482",
+      "query": "下雪之前的云通常是什么样",
+      "subset": "ood",
+      "expected_faq_id": null,
+      "expected_question": null,
+      "m0_top1": "FAQ_106",
+      "m1_top1": "FAQ_006",
+      "m3_top5": [
+        "FAQ_120",
+        "FAQ_111",
+        "FAQ_108",
+        "FAQ_153",
+        "FAQ_104"
+      ],
+      "m4b_top5_within_m3_candidates": [
+        "FAQ_153",
+        "FAQ_104",
+        "FAQ_111",
+        "FAQ_108",
+        "FAQ_120"
+      ],
+      "m5_top5": [
+        "FAQ_111",
+        "FAQ_120",
+        "FAQ_108",
+        "FAQ_153",
+        "FAQ_104"
+      ],
+      "m5_matched_faq_id": null,
+      "m5_matched_question": null,
+      "m5_decision": "reject_ood",
+      "m5_confidence": 0.18332594633102417,
+      "m5_answer": "这个问题超出购物客服的服务范围。您可以转人工客服，或从下方常见问题中选择。"
+    },
+    {
+      "id": "test_0483",
+      "query": "预报说七级阵风跟七级风一样吗",
+      "subset": "ood",
+      "expected_faq_id": null,
+      "expected_question": null,
+      "m0_top1": "FAQ_021",
+      "m1_top1": "FAQ_118",
+      "m3_top5": [
+        "FAQ_037",
+        "FAQ_004",
+        "FAQ_020",
+        "FAQ_023",
+        "FAQ_153"
+      ],
+      "m4b_top5_within_m3_candidates": [
+        "FAQ_153",
+        "FAQ_023",
+        "FAQ_037",
+        "FAQ_004",
+        "FAQ_020"
+      ],
+      "m5_top5": [
+        "FAQ_037",
+        "FAQ_004",
+        "FAQ_023",
+        "FAQ_153",
+        "FAQ_020"
+      ],
+      "m5_matched_faq_id": null,
+      "m5_matched_question": null,
+      "m5_decision": "reject_ood",
+      "m5_confidence": 0.1608368158340454,
+      "m5_answer": "这个问题超出购物客服的服务范围。您可以转人工客服，或从下方常见问题中选择。"
+    },
+    {
+      "id": "test_0484",
+      "query": "沿海夏天夜里为什么更闷",
+      "subset": "ood",
+      "expected_faq_id": null,
+      "expected_question": null,
+      "m0_top1": "FAQ_056",
+      "m1_top1": "FAQ_126",
+      "m3_top5": [
+        "FAQ_111",
+        "FAQ_010",
+        "FAQ_144",
+        "FAQ_137",
+        "FAQ_019"
+      ],
+      "m4b_top5_within_m3_candidates": [
+        "FAQ_010",
+        "FAQ_144",
+        "FAQ_111",
+        "FAQ_019",
+        "FAQ_137"
+      ],
+      "m5_top5": [
+        "FAQ_111",
+        "FAQ_010",
+        "FAQ_144",
+        "FAQ_019",
+        "FAQ_137"
+      ],
+      "m5_matched_faq_id": null,
+      "m5_matched_question": null,
+      "m5_decision": "reject_ood",
+      "m5_confidence": 0.1734180897474289,
+      "m5_answer": "这个问题超出购物客服的服务范围。您可以转人工客服，或从下方常见问题中选择。"
+    },
+    {
+      "id": "test_0485",
+      "query": "上海今天有高温预警吗",
+      "subset": "ood",
+      "expected_faq_id": null,
+      "expected_question": null,
+      "m0_top1": "FAQ_030",
+      "m1_top1": "FAQ_096",
+      "m3_top5": [
+        "FAQ_111",
+        "FAQ_153",
+        "FAQ_001",
+        "FAQ_104",
+        "FAQ_002"
+      ],
+      "m4b_top5_within_m3_candidates": [
+        "FAQ_153",
+        "FAQ_104",
+        "FAQ_111",
+        "FAQ_001",
+        "FAQ_002"
+      ],
+      "m5_top5": [
+        "FAQ_153",
+        "FAQ_111",
+        "FAQ_104",
+        "FAQ_001",
+        "FAQ_002"
+      ],
+      "m5_matched_faq_id": null,
+      "m5_matched_question": null,
+      "m5_decision": "reject_ood",
+      "m5_confidence": 0.16705967485904694,
+      "m5_answer": "这个问题超出购物客服的服务范围。您可以转人工客服，或从下方常见问题中选择。"
+    }
+  ],
+  "m5_failures": [
+    {
+      "id": "test_0001",
+      "query": "在哪里查看预计出库日期",
+      "subset": "standard",
+      "expected_faq_id": "FAQ_001",
+      "expected_question": "下单后什么时候发货",
+      "m0_top1": "FAQ_028",
+      "m1_top1": "FAQ_158",
+      "m3_top5": [
+        "FAQ_101",
+        "FAQ_103",
+        "FAQ_107",
+        "FAQ_129",
+        "FAQ_001"
+      ],
+      "m4b_top5_within_m3_candidates": [
+        "FAQ_101",
+        "FAQ_103",
+        "FAQ_107",
+        "FAQ_001",
+        "FAQ_129"
+      ],
+      "m5_top5": [
+        "FAQ_101",
+        "FAQ_103",
+        "FAQ_107",
+        "FAQ_129",
+        "FAQ_001"
+      ],
+      "m5_matched_faq_id": "FAQ_101",
+      "m5_matched_question": "怎么查商品还有没有库存",
+      "m5_decision": "answer",
+      "m5_confidence": 0.3704863488674164,
+      "m5_answer": "选定规格和收货地区后看商品页的可购状态,库存可能随下单而变化。",
+      "failure_type": "misranked"
+    },
+    {
+      "id": "test_0002",
+      "query": "等半天了,仓库到底动没动啊",
+      "subset": "colloquial",
+      "expected_faq_id": "FAQ_001",
+      "expected_question": "下单后什么时候发货",
+      "m0_top1": "FAQ_077",
+      "m1_top1": "FAQ_133",
+      "m3_top5": [
+        "FAQ_101",
+        "FAQ_128",
+        "FAQ_134",
+        "FAQ_114",
+        "FAQ_009"
+      ],
+      "m4b_top5_within_m3_candidates": [
+        "FAQ_128",
+        "FAQ_101",
+        "FAQ_009",
+        "FAQ_114",
+        "FAQ_134"
+      ],
+      "m5_top5": [
+        "FAQ_101",
+        "FAQ_128",
+        "FAQ_134",
+        "FAQ_114",
+        "FAQ_009"
+      ],
+      "m5_matched_faq_id": "FAQ_101",
+      "m5_matched_question": "怎么查商品还有没有库存",
+      "m5_decision": "clarify",
+      "m5_confidence": 0.30109280347824097,
+      "m5_answer": "您想问的是「怎么查商品还有没有库存」吗？选定规格和收货地区后看商品页的可购状态,库存可能随下单而变化。",
+      "failure_type": "candidate_missed"
+    },
+    {
+      "id": "test_0003",
+      "query": "怎么还没发或",
+      "subset": "typo",
+      "expected_faq_id": "FAQ_001",
+      "expected_question": "下单后什么时候发货",
+      "m0_top1": "FAQ_032",
+      "m1_top1": "FAQ_101",
+      "m3_top5": [
+        "FAQ_091",
+        "FAQ_101",
+        "FAQ_102",
+        "FAQ_103",
+        "FAQ_001"
+      ],
+      "m4b_top5_within_m3_candidates": [
+        "FAQ_001",
+        "FAQ_101",
+        "FAQ_102",
+        "FAQ_091",
+        "FAQ_103"
+      ],
+      "m5_top5": [
+        "FAQ_101",
+        "FAQ_091",
+        "FAQ_102",
+        "FAQ_001",
+        "FAQ_103"
+      ],
+      "m5_matched_faq_id": null,
+      "m5_matched_question": null,
+      "m5_decision": "reject_ood",
+      "m5_confidence": 0.204790398478508,
+      "m5_answer": "这个问题超出购物客服的服务范围。您可以转人工客服，或从下方常见问题中选择。",
+      "failure_type": "misranked"
+    },
+    {
+      "id": "test_0005",
+      "query": "我周五出差,这货赶得及到吗",
+      "subset": "colloquial",
+      "expected_faq_id": "FAQ_002",
+      "expected_question": "包裹发出后多久送达",
+      "m0_top1": "FAQ_013",
+      "m1_top1": "FAQ_134",
+      "m3_top5": [
+        "FAQ_014",
+        "FAQ_017",
+        "FAQ_129",
+        "FAQ_103",
+        "FAQ_008"
+      ],
+      "m4b_top5_within_m3_candidates": [
+        "FAQ_014",
+        "FAQ_129",
+        "FAQ_008",
+        "FAQ_017",
+        "FAQ_103"
+      ],
+      "m5_top5": [
+        "FAQ_014",
+        "FAQ_017",
+        "FAQ_129",
+        "FAQ_008",
+        "FAQ_103"
+      ],
+      "m5_matched_faq_id": "FAQ_014",
+      "m5_matched_question": "能预约配送时间吗",
+      "m5_decision": "answer",
+      "m5_confidence": 0.3431641161441803,
+      "m5_answer": "支持预约的商品会在结算页显示可选时段,已派件可向配送员询问调整。",
+      "failure_type": "candidate_missed"
+    },
+    {
+      "id": "test_0007",
+      "query": "如何打开配送轨迹",
+      "subset": "standard",
+      "expected_faq_id": "FAQ_003",
+      "expected_question": "怎么查包裹到哪了",
+      "m0_top1": "FAQ_093",
+      "m1_top1": "FAQ_016",
+      "m3_top5": [
+        "FAQ_137",
+        "FAQ_122",
+        "FAQ_121",
+        "FAQ_130",
+        "FAQ_103"
+      ],
+      "m4b_top5_within_m3_candidates": [
+        "FAQ_103",
+        "FAQ_137",
+        "FAQ_122",
+        "FAQ_130",
+        "FAQ_121"
+      ],
+      "m5_top5": [
+        "FAQ_137",
+        "FAQ_122",
+        "FAQ_103",
+        "FAQ_130",
+        "FAQ_121"
+      ],
+      "m5_matched_faq_id": null,
+      "m5_matched_question": null,
+      "m5_decision": "reject_ood",
+      "m5_confidence": 0.2853986620903015,
+      "m5_answer": "这个问题超出购物客服的服务范围。您可以转人工客服，或从下方常见问题中选择。",
+      "failure_type": "candidate_missed"
+    }
+  ],
+  "eligible_counts": {
+    "rerank_corrections": 38,
+    "noise_hits": 189,
+    "ood_rejections": 80,
+    "m5_failures": 170
+  }
+}

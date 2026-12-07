@@ -1,0 +1,1602 @@
+[
+  {
+    "faq_id": "FAQ_001",
+    "category": "物流配送",
+    "standard_question": "下单后什么时候发货",
+    "answer": "预计发货时间在商品页和订单详情,预售商品请看约定日期。",
+    "keywords": [
+      "发货",
+      "预计时间"
+    ]
+  },
+  {
+    "faq_id": "FAQ_002",
+    "category": "物流配送",
+    "standard_question": "包裹发出后多久送达",
+    "answer": "打开物流详情查看预计送达时间,偏远地区和节假日可能延迟。",
+    "keywords": [
+      "到货",
+      "时效"
+    ]
+  },
+  {
+    "faq_id": "FAQ_003",
+    "category": "物流配送",
+    "standard_question": "怎么查包裹到哪了",
+    "answer": "在订单详情点查看物流,可看承运方、单号和各站点更新。",
+    "keywords": [
+      "物流",
+      "轨迹"
+    ]
+  },
+  {
+    "faq_id": "FAQ_004",
+    "category": "物流配送",
+    "standard_question": "物流长期没有更新怎么办",
+    "answer": "先看最后一条轨迹的时间,超过承运方预计时效可在订单页发起物流异常核查。",
+    "keywords": [
+      "停更",
+      "核查"
+    ]
+  },
+  {
+    "faq_id": "FAQ_005",
+    "category": "物流配送",
+    "standard_question": "显示已签收但我没收到",
+    "answer": "先核对代收点和签收信息,仍找不到就从订单提交未收到货并联系配送员。",
+    "keywords": [
+      "签收",
+      "未收"
+    ]
+  },
+  {
+    "faq_id": "FAQ_006",
+    "category": "物流配送",
+    "standard_question": "包裹在运输中丢失怎么办",
+    "answer": "向承运方索取遗失核查记录,通过订单物流异常入口申请补发或退款。",
+    "keywords": [
+      "丢件",
+      "运输"
+    ]
+  },
+  {
+    "faq_id": "FAQ_007",
+    "category": "物流配送",
+    "standard_question": "收到的快递外箱破损怎么办",
+    "answer": "派件时可拍照后拒收。已收下时保留外箱、面单及商品照片并联系订单售后。",
+    "keywords": [
+      "外箱",
+      "破损"
+    ]
+  },
+  {
+    "faq_id": "FAQ_008",
+    "category": "物流配送",
+    "standard_question": "能要求送货上门吗",
+    "answer": "可在下单时查看是否有送货上门选项,派件阶段也可联系配送员约定交付位置。",
+    "keywords": [
+      "上门",
+      "派件"
+    ]
+  },
+  {
+    "faq_id": "FAQ_009",
+    "category": "物流配送",
+    "standard_question": "快递柜取件码没收到怎么办",
+    "answer": "先查承运方短信及小程序,确认预留号码正确后联系柜机客服补发取件码。",
+    "keywords": [
+      "快递柜",
+      "取件码"
+    ]
+  },
+  {
+    "faq_id": "FAQ_010",
+    "category": "物流配送",
+    "standard_question": "包裹在驿站能放几天",
+    "answer": "以驿站通知的保留时间为准,无法按时取件时请联系站点确认能否延期。",
+    "keywords": [
+      "驿站",
+      "保管"
+    ]
+  },
+  {
+    "faq_id": "FAQ_011",
+    "category": "物流配送",
+    "standard_question": "订单能指定快递公司吗",
+    "answer": "先看结算页是否可选承运方,未提供选项时可发货前联系店铺确认。",
+    "keywords": [
+      "指定",
+      "承运商"
+    ]
+  },
+  {
+    "faq_id": "FAQ_012",
+    "category": "物流配送",
+    "standard_question": "购买商品需要付多少运费",
+    "answer": "将商品及地址填入结算页,可看到配送费和包邮条件。",
+    "keywords": [
+      "运费",
+      "包邮"
+    ]
+  },
+  {
+    "faq_id": "FAQ_013",
+    "category": "物流配送",
+    "standard_question": "支持配送到我所在地区吗",
+    "answer": "在商品页切换至实际收货地区,查看可配送提示或可选服务。",
+    "keywords": [
+      "地区",
+      "配送范围"
+    ]
+  },
+  {
+    "faq_id": "FAQ_014",
+    "category": "物流配送",
+    "standard_question": "能预约配送时间吗",
+    "answer": "支持预约的商品会在结算页显示可选时段,已派件可向配送员询问调整。",
+    "keywords": [
+      "预约",
+      "时段"
+    ]
+  },
+  {
+    "faq_id": "FAQ_015",
+    "category": "物流配送",
+    "standard_question": "订单为什么被分成多个包裹",
+    "answer": "不同仓库出库或部分商品需单独运输时会拆包,订单页可逐一查看单号。",
+    "keywords": [
+      "拆包",
+      "多件"
+    ]
+  },
+  {
+    "faq_id": "FAQ_016",
+    "category": "物流配送",
+    "standard_question": "多笔订单可以合并发货吗",
+    "answer": "可在两单拣货前联系同店商家确认能否同箱,已出库时分别追踪。",
+    "keywords": [
+      "合单",
+      "同箱"
+    ]
+  },
+  {
+    "faq_id": "FAQ_017",
+    "category": "物流配送",
+    "standard_question": "快递因无人收件会再次派送吗",
+    "answer": "联系配送员确认二次派送时间,如物流已转退回则联系店铺处理。",
+    "keywords": [
+      "二次派送",
+      "无人收件"
+    ]
+  },
+  {
+    "faq_id": "FAQ_018",
+    "category": "物流配送",
+    "standard_question": "寄出后还能改配送地址吗",
+    "answer": "请先联系店铺或承运方确认能否拦截改派,跨区域改派以承运方答复为准。",
+    "keywords": [
+      "改派",
+      "已发货"
+    ]
+  },
+  {
+    "faq_id": "FAQ_019",
+    "category": "物流配送",
+    "standard_question": "生鲜商品会走冷链配送吗",
+    "answer": "查看商品页的配送说明,收货时请及时验货并冷藏,异常可拍照报售后。",
+    "keywords": [
+      "生鲜",
+      "冷链"
+    ]
+  },
+  {
+    "faq_id": "FAQ_020",
+    "category": "物流配送",
+    "standard_question": "快递被原路退回怎么办",
+    "answer": "查看退回原因并联系商家确认退款或重发,重发前核对收货信息。",
+    "keywords": [
+      "拒收退回",
+      "重发"
+    ]
+  },
+  {
+    "faq_id": "FAQ_021",
+    "category": "退换货售后",
+    "standard_question": "如何申请七天无理由退货",
+    "answer": "在订单售后选择退货退款并确认商品适用条件,按页面指引寄回。",
+    "keywords": [
+      "无理由",
+      "退货"
+    ]
+  },
+  {
+    "faq_id": "FAQ_022",
+    "category": "退换货售后",
+    "standard_question": "退货寄回去运费谁承担",
+    "answer": "按售后审核的退货原因及订单保障判定,可在退货详情查看承担方。",
+    "keywords": [
+      "运费",
+      "责任"
+    ]
+  },
+  {
+    "faq_id": "FAQ_023",
+    "category": "退换货售后",
+    "standard_question": "怎么换同款的尺码",
+    "answer": "在可换货的订单发起换货并选择目标尺码,确认库存和寄回要求后提交。",
+    "keywords": [
+      "换货",
+      "尺码"
+    ]
+  },
+  {
+    "faq_id": "FAQ_024",
+    "category": "退换货售后",
+    "standard_question": "收到的颜色和订单不一致怎么办",
+    "answer": "在售后选发错货,上传订单规格与实物照片,按审核结果退换。",
+    "keywords": [
+      "错发",
+      "颜色"
+    ]
+  },
+  {
+    "faq_id": "FAQ_025",
+    "category": "退换货售后",
+    "standard_question": "收到商品少了配件怎么办",
+    "answer": "核对商品清单和全部包装,选择缺件售后并提供开箱和已收物品照片。",
+    "keywords": [
+      "缺配件",
+      "补寄"
+    ]
+  },
+  {
+    "faq_id": "FAQ_026",
+    "category": "退换货售后",
+    "standard_question": "商品收到时已经损坏怎么办",
+    "answer": "保留商品及包装照片和开箱记录,通过订单申请破损售后。",
+    "keywords": [
+      "商品损坏",
+      "开箱"
+    ]
+  },
+  {
+    "faq_id": "FAQ_027",
+    "category": "退换货售后",
+    "standard_question": "使用中故障怎样申请保修",
+    "answer": "在订单售后选维修,填写故障和凭证,按品牌网点或寄修指引办理。",
+    "keywords": [
+      "故障",
+      "保修"
+    ]
+  },
+  {
+    "faq_id": "FAQ_028",
+    "category": "退换货售后",
+    "standard_question": "在哪里查看商品保修期限",
+    "answer": "查看商品详情售后说明、电子保卡或订单发票日期,并按品牌条款核对。",
+    "keywords": [
+      "保修期限",
+      "保卡"
+    ]
+  },
+  {
+    "faq_id": "FAQ_029",
+    "category": "退换货售后",
+    "standard_question": "退货地址从哪里看",
+    "answer": "售后审核通过后,在退货详情复制收件地址及联系人,再按提示寄回。",
+    "keywords": [
+      "退货地址",
+      "收件人"
+    ]
+  },
+  {
+    "faq_id": "FAQ_030",
+    "category": "退换货售后",
+    "standard_question": "如何预约上门取退货件",
+    "answer": "在退货详情选上门取件,填写地址和时段,页面会显示支持范围和费用。",
+    "keywords": [
+      "退货上门",
+      "取件"
+    ]
+  },
+  {
+    "faq_id": "FAQ_031",
+    "category": "退换货售后",
+    "standard_question": "退货自行寄出后怎么填单号",
+    "answer": "在售后详情选择自行寄回并录入承运商与物流单号,核对后提交。",
+    "keywords": [
+      "退货单号",
+      "回填"
+    ]
+  },
+  {
+    "faq_id": "FAQ_032",
+    "category": "退换货售后",
+    "standard_question": "卖家收了退货为什么还没处理",
+    "answer": "检查售后进度和签收时间,超过验货期限可从售后页面催处理。",
+    "keywords": [
+      "验货",
+      "退回签收"
+    ]
+  },
+  {
+    "faq_id": "FAQ_033",
+    "category": "退换货售后",
+    "standard_question": "怎样撤销退换货申请",
+    "answer": "在售后详情查看撤销入口,已寄回或已进入处理阶段应先联系商家核实。",
+    "keywords": [
+      "撤销",
+      "售后单"
+    ]
+  },
+  {
+    "faq_id": "FAQ_034",
+    "category": "退换货售后",
+    "standard_question": "卖家拒绝售后如何申请平台介入",
+    "answer": "阅读拒绝理由并补齐对话、照片或物流凭证,在售后详情选择申请平台介入。",
+    "keywords": [
+      "拒绝",
+      "平台介入"
+    ]
+  },
+  {
+    "faq_id": "FAQ_035",
+    "category": "退换货售后",
+    "standard_question": "赠品需要一起退回吗",
+    "answer": "查看售后详情的退回清单,订单附赠品通常需要随商品退回,以审核规则为准。",
+    "keywords": [
+      "赠品",
+      "同退"
+    ]
+  },
+  {
+    "faq_id": "FAQ_036",
+    "category": "退换货售后",
+    "standard_question": "商品包装拆掉后能退吗",
+    "answer": "查看商品的完好要求,保留配件与包装,密封商品拆封的处理按页面售后规则。",
+    "keywords": [
+      "拆封",
+      "完好"
+    ]
+  },
+  {
+    "faq_id": "FAQ_037",
+    "category": "退换货售后",
+    "standard_question": "换货的新包裹到哪儿了",
+    "answer": "在原订单的换货售后详情查看新件单号与物流记录,未出库可联系店铺确认。",
+    "keywords": [
+      "换出",
+      "新单号"
+    ]
+  },
+  {
+    "faq_id": "FAQ_038",
+    "category": "退换货售后",
+    "standard_question": "退货超过期限还能申请吗",
+    "answer": "先核对商品签收日和对应售后期限,超期可向店铺说明情况,质量故障可查看保修。",
+    "keywords": [
+      "退货期限",
+      "超期"
+    ]
+  },
+  {
+    "faq_id": "FAQ_039",
+    "category": "退换货售后",
+    "standard_question": "支持只退套装中的一件吗",
+    "answer": "在售后页检查是否可选择套装子件,组合销售通常按整套退回规则办理。",
+    "keywords": [
+      "套装",
+      "部分退"
+    ]
+  },
+  {
+    "faq_id": "FAQ_040",
+    "category": "退换货售后",
+    "standard_question": "运费险退货后怎么理赔",
+    "answer": "从运费险保障详情查看理赔进度,按要求提交真实退货单号及退款凭证。",
+    "keywords": [
+      "运费险",
+      "理赔"
+    ]
+  },
+  {
+    "faq_id": "FAQ_041",
+    "category": "退款与价保",
+    "standard_question": "退款什么时候到账",
+    "answer": "在退款详情查看状态和预计到账时间,平台完成后仍需等待支付机构入账。",
+    "keywords": [
+      "退款",
+      "到账"
+    ]
+  },
+  {
+    "faq_id": "FAQ_042",
+    "category": "退款与价保",
+    "standard_question": "退款会退到哪里",
+    "answer": "打开退款详情查看退回路径,通常按实际支付方式原路返回。",
+    "keywords": [
+      "原路",
+      "渠道"
+    ]
+  },
+  {
+    "faq_id": "FAQ_043",
+    "category": "退款与价保",
+    "standard_question": "显示退款成功但没有收到钱怎么办",
+    "answer": "核对退款渠道、退款流水和账单的入账日,超过预计时间可凭流水号查询。",
+    "keywords": [
+      "成功未收",
+      "流水"
+    ]
+  },
+  {
+    "faq_id": "FAQ_044",
+    "category": "退款与价保",
+    "standard_question": "退款金额为什么比付款少",
+    "answer": "按退款明细核对优惠分摊、仅退部分商品或配送费扣除等条目,有异议可联系售后。",
+    "keywords": [
+      "少退",
+      "明细"
+    ]
+  },
+  {
+    "faq_id": "FAQ_045",
+    "category": "退款与价保",
+    "standard_question": "如何只退一件商品的钱",
+    "answer": "在订单售后选择对应商品及数量,确认仅退款或退货退款方式后按可退金额提交。",
+    "keywords": [
+      "部分退款",
+      "数量"
+    ]
+  },
+  {
+    "faq_id": "FAQ_046",
+    "category": "退款与价保",
+    "standard_question": "没发货可以直接退款吗",
+    "answer": "在待发货订单中选择取消或申请退款,是否自动同意以订单状态为准。",
+    "keywords": [
+      "未发货",
+      "退款"
+    ]
+  },
+  {
+    "faq_id": "FAQ_047",
+    "category": "退款与价保",
+    "standard_question": "已经发货能申请仅退款吗",
+    "answer": "物流在途可提交退款申请或联系商家拦截,是否需要拒收或寄回请按审核指引。",
+    "keywords": [
+      "已发货",
+      "仅退款"
+    ]
+  },
+  {
+    "faq_id": "FAQ_048",
+    "category": "退款与价保",
+    "standard_question": "怎么查询退款进度",
+    "answer": "从订单售后列表进入退款详情,查看商家审核、平台处理及渠道入账状态。",
+    "keywords": [
+      "退款进度",
+      "售后详情"
+    ]
+  },
+  {
+    "faq_id": "FAQ_049",
+    "category": "退款与价保",
+    "standard_question": "退款申请被关闭了还能重开吗",
+    "answer": "在订单页核对关闭原因和当前申请资格,符合规则时重新提交。",
+    "keywords": [
+      "关闭",
+      "重开"
+    ]
+  },
+  {
+    "faq_id": "FAQ_050",
+    "category": "退款与价保",
+    "standard_question": "银行卡注销了退款怎么收",
+    "answer": "先查退款流水,联系发卡行确认款项处理方式,并按平台支付客服指引核对。",
+    "keywords": [
+      "注销",
+      "银行卡"
+    ]
+  },
+  {
+    "faq_id": "FAQ_051",
+    "category": "退款与价保",
+    "standard_question": "订单用分期付的退款怎么处理",
+    "answer": "退款原路提交后,由分期机构更新剩余账单,已收费用以分期协议和账单为准。",
+    "keywords": [
+      "分期退款",
+      "账单"
+    ]
+  },
+  {
+    "faq_id": "FAQ_052",
+    "category": "退款与价保",
+    "standard_question": "用礼品卡付款的部分会退回来吗",
+    "answer": "礼品卡支付部分一般按原支付渠道退回,请在卡账户和退款明细核对。",
+    "keywords": [
+      "礼品卡",
+      "返还"
+    ]
+  },
+  {
+    "faq_id": "FAQ_053",
+    "category": "退款与价保",
+    "standard_question": "退单后优惠券会退回吗",
+    "answer": "查看退款详情和券规则,整单退款且满足退券条件时可在卡券页核对返还。",
+    "keywords": [
+      "退券",
+      "退款"
+    ]
+  },
+  {
+    "faq_id": "FAQ_054",
+    "category": "退款与价保",
+    "standard_question": "商品降价后怎么申请价保",
+    "answer": "从订单详情进入价保,核实商品与规格、活动条件和保障期后提交。",
+    "keywords": [
+      "价保",
+      "降价"
+    ]
+  },
+  {
+    "faq_id": "FAQ_055",
+    "category": "退款与价保",
+    "standard_question": "怎么看价保还有几天",
+    "answer": "查看订单的价保服务详情,确认开始时间、截止时间及适用商品。",
+    "keywords": [
+      "价保期",
+      "截止"
+    ]
+  },
+  {
+    "faq_id": "FAQ_056",
+    "category": "退款与价保",
+    "standard_question": "价保为什么申请失败",
+    "answer": "查看价保结果提示,核对规格、可比到手价、库存、保障期限及促销例外。",
+    "keywords": [
+      "价保拒绝",
+      "失败"
+    ]
+  },
+  {
+    "faq_id": "FAQ_057",
+    "category": "退款与价保",
+    "standard_question": "差价补偿什么时候发放",
+    "answer": "审批后在价保详情查看预计发放时间与渠道,支付账单可能稍后更新。",
+    "keywords": [
+      "价保到账",
+      "补差"
+    ]
+  },
+  {
+    "faq_id": "FAQ_058",
+    "category": "退款与价保",
+    "standard_question": "优惠券导致的降价能价保吗",
+    "answer": "价保按服务条款核算可比价格,定向券或限量券可能排除,以申请结果为准。",
+    "keywords": [
+      "优惠券",
+      "价保口径"
+    ]
+  },
+  {
+    "faq_id": "FAQ_059",
+    "category": "退款与价保",
+    "standard_question": "多次降价能重复申请价保吗",
+    "answer": "保障期内可查看是否还有申请入口,新补差通常需扣除已经获得的补偿。",
+    "keywords": [
+      "重复价保",
+      "二次"
+    ]
+  },
+  {
+    "faq_id": "FAQ_060",
+    "category": "退款与价保",
+    "standard_question": "支付扣了两笔怎样退回重复款",
+    "answer": "核对两笔支付流水与订单状态,保存账单凭证并向支付客服申请核查。",
+    "keywords": [
+      "重复扣款",
+      "退款"
+    ]
+  },
+  {
+    "faq_id": "FAQ_061",
+    "category": "支付与优惠",
+    "standard_question": "下单时可以用哪些支付方式",
+    "answer": "在收银台查看当前订单支持的支付渠道,部分渠道受商品或账户条件限制。",
+    "keywords": [
+      "收银台",
+      "支付渠道"
+    ]
+  },
+  {
+    "faq_id": "FAQ_062",
+    "category": "支付与优惠",
+    "standard_question": "付款时提示交易失败怎么办",
+    "answer": "核对限额、余额和页面错误码,先查账单确认未扣款再按提示重试。",
+    "keywords": [
+      "支付失败",
+      "错误码"
+    ]
+  },
+  {
+    "faq_id": "FAQ_063",
+    "category": "支付与优惠",
+    "standard_question": "扣款了但订单还是待支付怎么办",
+    "answer": "刷新订单并核对支付流水,未同步时通过订单或支付客服提交扣款凭证。",
+    "keywords": [
+      "已扣款",
+      "待支付"
+    ]
+  },
+  {
+    "faq_id": "FAQ_064",
+    "category": "支付与优惠",
+    "standard_question": "订单付款时限在哪里看",
+    "answer": "待付款订单显示倒计时,超时可能取消订单并释放锁定库存。",
+    "keywords": [
+      "支付时限",
+      "倒计时"
+    ]
+  },
+  {
+    "faq_id": "FAQ_065",
+    "category": "支付与优惠",
+    "standard_question": "怎么申请他人代付",
+    "answer": "若收银台显示代付入口,可按提示生成请求并发给付款人,由对方确认订单金额后支付。",
+    "keywords": [
+      "代付",
+      "分享"
+    ]
+  },
+  {
+    "faq_id": "FAQ_066",
+    "category": "支付与优惠",
+    "standard_question": "订单可用分期支付吗",
+    "answer": "在收银台选择支持的分期渠道,确认可选期数、费用、额度后再支付。",
+    "keywords": [
+      "分期",
+      "期数"
+    ]
+  },
+  {
+    "faq_id": "FAQ_067",
+    "category": "支付与优惠",
+    "standard_question": "为什么付款提示超过限额",
+    "answer": "查看渠道提示的单笔、单日限额,必要时在银行应用核对或更换支持的支付方式。",
+    "keywords": [
+      "限额",
+      "银行"
+    ]
+  },
+  {
+    "faq_id": "FAQ_068",
+    "category": "支付与优惠",
+    "standard_question": "怎么使用礼品卡抵扣订单",
+    "answer": "先在账户卡券页绑定卡片,再在结算页勾选适用的礼品卡并核对抵扣金额。",
+    "keywords": [
+      "绑礼品卡",
+      "抵扣"
+    ]
+  },
+  {
+    "faq_id": "FAQ_069",
+    "category": "支付与优惠",
+    "standard_question": "礼品卡余额在哪里查询",
+    "answer": "打开账户的礼品卡列表,选择对应卡查看余额、有效期和使用记录。",
+    "keywords": [
+      "卡余额",
+      "查询"
+    ]
+  },
+  {
+    "faq_id": "FAQ_070",
+    "category": "支付与优惠",
+    "standard_question": "优惠券从哪里领取",
+    "answer": "查看商品详情、店铺主页和活动页,领取后在卡券中确认适用范围和有效期。",
+    "keywords": [
+      "领券",
+      "活动入口"
+    ]
+  },
+  {
+    "faq_id": "FAQ_071",
+    "category": "支付与优惠",
+    "standard_question": "优惠券怎么在结算时使用",
+    "answer": "在结算页展开优惠明细,选择适用券,并核对最终应付金额。",
+    "keywords": [
+      "用券",
+      "结算"
+    ]
+  },
+  {
+    "faq_id": "FAQ_072",
+    "category": "支付与优惠",
+    "standard_question": "为什么有优惠券却用不了",
+    "answer": "查看不可用原因,核对适用品、最低金额、有效期和排斥条件。",
+    "keywords": [
+      "券不可用",
+      "限制"
+    ]
+  },
+  {
+    "faq_id": "FAQ_073",
+    "category": "支付与优惠",
+    "standard_question": "优惠券最低消费金额怎么算",
+    "answer": "按券详情口径核对参与商品与前序优惠,运费或不参加活动的商品可能不计入。",
+    "keywords": [
+      "用券门槛",
+      "满减基数"
+    ]
+  },
+  {
+    "faq_id": "FAQ_074",
+    "category": "支付与优惠",
+    "standard_question": "店铺券和平台券可以叠加吗",
+    "answer": "在结算优惠明细核对组合,能否同时选取取决于两张券及活动互斥规则。",
+    "keywords": [
+      "叠券",
+      "互斥"
+    ]
+  },
+  {
+    "faq_id": "FAQ_075",
+    "category": "支付与优惠",
+    "standard_question": "过期优惠券还能恢复吗",
+    "answer": "查看卡券过期记录和活动条款,如系统故障导致无法使用可提供凭证联系客服核对。",
+    "keywords": [
+      "券过期",
+      "恢复"
+    ]
+  },
+  {
+    "faq_id": "FAQ_076",
+    "category": "支付与优惠",
+    "standard_question": "怎样在付款前使用账户积分",
+    "answer": "若商品支持积分抵扣,结算页会提供积分选项并显示抵扣额度上限。",
+    "keywords": [
+      "积分抵扣",
+      "结算"
+    ]
+  },
+  {
+    "faq_id": "FAQ_077",
+    "category": "支付与优惠",
+    "standard_question": "付款前发现订单没享受活动价怎么办",
+    "answer": "返回活动页核对时段、SKU 与数量条件,再查看结算优惠明细后付款。",
+    "keywords": [
+      "活动未生效",
+      "价格"
+    ]
+  },
+  {
+    "faq_id": "FAQ_078",
+    "category": "支付与优惠",
+    "standard_question": "结算时怎么切换付款银行卡",
+    "answer": "在收银台展开支付方式列表,选择其他已绑定卡或按支付渠道指引添加。",
+    "keywords": [
+      "切换银行卡",
+      "收银台"
+    ]
+  },
+  {
+    "faq_id": "FAQ_079",
+    "category": "支付与优惠",
+    "standard_question": "忘记支付密码怎么找回",
+    "answer": "进入所用支付渠道的安全设置,通过官方身份核验重置支付密码。",
+    "keywords": [
+      "支付密码",
+      "重置"
+    ]
+  },
+  {
+    "faq_id": "FAQ_080",
+    "category": "支付与优惠",
+    "standard_question": "用余额和银行卡可以组合支付吗",
+    "answer": "查看收银台是否有组合支付选项,先核对余额抵扣后银行卡需要补足的金额。",
+    "keywords": [
+      "组合支付",
+      "余额"
+    ]
+  },
+  {
+    "faq_id": "FAQ_081",
+    "category": "发票与账单",
+    "standard_question": "订单付款后怎么申请发票",
+    "answer": "进入订单开票入口,选择抬头和类型并提交开票信息。",
+    "keywords": [
+      "开票入口",
+      "申请"
+    ]
+  },
+  {
+    "faq_id": "FAQ_082",
+    "category": "发票与账单",
+    "standard_question": "电子发票在哪里下载",
+    "answer": "在订单发票详情下载电子文件,也可检查开票时预留邮箱。",
+    "keywords": [
+      "电子发票",
+      "下载"
+    ]
+  },
+  {
+    "faq_id": "FAQ_083",
+    "category": "发票与账单",
+    "standard_question": "发票抬头写错怎么修改",
+    "answer": "未开具可修改申请信息,已开具时按开票方指引冲红或重开。",
+    "keywords": [
+      "抬头错误",
+      "重开"
+    ]
+  },
+  {
+    "faq_id": "FAQ_084",
+    "category": "发票与账单",
+    "standard_question": "公司发票要填哪些资料",
+    "answer": "开具企业普通发票通常需单位名称和税号,其他字段以开票表单要求为准。",
+    "keywords": [
+      "企业发票",
+      "税号"
+    ]
+  },
+  {
+    "faq_id": "FAQ_085",
+    "category": "发票与账单",
+    "standard_question": "能开增值税专用发票吗",
+    "answer": "在订单开票页查看专票选项,按要求提交购方信息及相关资质。",
+    "keywords": [
+      "专票",
+      "资质"
+    ]
+  },
+  {
+    "faq_id": "FAQ_086",
+    "category": "发票与账单",
+    "standard_question": "发票金额为什么不等于商品原价",
+    "answer": "在发票和订单金额明细核对实付、折扣分摊及同单其他开票项目。",
+    "keywords": [
+      "开票金额",
+      "实付"
+    ]
+  },
+  {
+    "faq_id": "FAQ_087",
+    "category": "发票与账单",
+    "standard_question": "多个订单能合开一张发票吗",
+    "answer": "在开票页查看是否支持合并同一开票方的订单,确认抬头、类型等条件一致。",
+    "keywords": [
+      "合并开票",
+      "多单"
+    ]
+  },
+  {
+    "faq_id": "FAQ_088",
+    "category": "发票与账单",
+    "standard_question": "一个订单能分开开多张发票吗",
+    "answer": "查看开票页能否勾选子商品分别申请,已开单据联系开票方确认处理方式。",
+    "keywords": [
+      "拆分发票",
+      "子项"
+    ]
+  },
+  {
+    "faq_id": "FAQ_089",
+    "category": "发票与账单",
+    "standard_question": "退货以后原发票如何处理",
+    "answer": "退货引起实付金额变化时,查看订单开票状态并按开票方要求办理冲红或部分重开。",
+    "keywords": [
+      "退货",
+      "红冲"
+    ]
+  },
+  {
+    "faq_id": "FAQ_090",
+    "category": "发票与账单",
+    "standard_question": "发票邮箱写错了怎么办",
+    "answer": "在发票详情重新下载,支持重发时更换收件地址或联系开票方。",
+    "keywords": [
+      "邮箱",
+      "重发"
+    ]
+  },
+  {
+    "faq_id": "FAQ_091",
+    "category": "发票与账单",
+    "standard_question": "如何查看发票开具进度",
+    "answer": "打开订单发票详情查看申请、开具或失败状态及相应时间。",
+    "keywords": [
+      "开具进度",
+      "状态"
+    ]
+  },
+  {
+    "faq_id": "FAQ_092",
+    "category": "发票与账单",
+    "standard_question": "订单完成很久了还能补开发票吗",
+    "answer": "从历史订单查看补开入口,过了页面申请期可凭订单号联系开票方。",
+    "keywords": [
+      "补开发票",
+      "历史订单"
+    ]
+  },
+  {
+    "faq_id": "FAQ_093",
+    "category": "发票与账单",
+    "standard_question": "配送费可以另开发票吗",
+    "answer": "先在开票明细核实配送费是否纳入商品发票,独立收费时按实际收费方指引办理。",
+    "keywords": [
+      "配送费",
+      "运费发票"
+    ]
+  },
+  {
+    "faq_id": "FAQ_094",
+    "category": "发票与账单",
+    "standard_question": "哪里能下载订单账单明细",
+    "answer": "在订单详情查看金额明细或下载交易账单,批量账单可查账户账单管理。",
+    "keywords": [
+      "交易账单",
+      "订单明细"
+    ]
+  },
+  {
+    "faq_id": "FAQ_095",
+    "category": "发票与账单",
+    "standard_question": "怎么核验电子发票的真伪",
+    "answer": "可通过国家税务总局发票查验服务,按票面提示录入号码和日期等字段核对。",
+    "keywords": [
+      "发票查验",
+      "真伪"
+    ]
+  },
+  {
+    "faq_id": "FAQ_096",
+    "category": "发票与账单",
+    "standard_question": "发票商品名称和买的商品不一样怎么办",
+    "answer": "核对票面项目及订单商品,涉及品名错误时将票号与订单明细提交开票方。",
+    "keywords": [
+      "票面品名",
+      "更正"
+    ]
+  },
+  {
+    "faq_id": "FAQ_097",
+    "category": "发票与账单",
+    "standard_question": "可以开纸质发票寄给我吗",
+    "answer": "在开票页查看是否支持纸票,支持时填写地址并保存寄送信息。",
+    "keywords": [
+      "纸质发票",
+      "邮寄"
+    ]
+  },
+  {
+    "faq_id": "FAQ_098",
+    "category": "发票与账单",
+    "standard_question": "发票备注栏可以加项目编号吗",
+    "answer": "提交开票前查看是否有备注字段,特殊内容请先与开票方确认。",
+    "keywords": [
+      "备注",
+      "项目编号"
+    ]
+  },
+  {
+    "faq_id": "FAQ_099",
+    "category": "发票与账单",
+    "standard_question": "付款凭证和发票分别从哪获取",
+    "answer": "订单或支付账单提供收付款记录,发票从订单开票入口申请或下载。",
+    "keywords": [
+      "付款凭证",
+      "发票"
+    ]
+  },
+  {
+    "faq_id": "FAQ_100",
+    "category": "发票与账单",
+    "standard_question": "红字发票在哪里查看下载",
+    "answer": "在订单发票记录查看冲红状态并下载红字文件,也可联系开票方补发。",
+    "keywords": [
+      "红字发票",
+      "下载"
+    ]
+  },
+  {
+    "faq_id": "FAQ_101",
+    "category": "商品与库存",
+    "standard_question": "怎么查商品还有没有库存",
+    "answer": "选定规格和收货地区后看商品页的可购状态,库存可能随下单而变化。",
+    "keywords": [
+      "库存",
+      "可售"
+    ]
+  },
+  {
+    "faq_id": "FAQ_102",
+    "category": "商品与库存",
+    "standard_question": "缺货商品什么时候补货",
+    "answer": "关注商品页补货说明,暂无日期时可订阅到货提醒。",
+    "keywords": [
+      "补货",
+      "日期"
+    ]
+  },
+  {
+    "faq_id": "FAQ_103",
+    "category": "商品与库存",
+    "standard_question": "如何设置到货提醒",
+    "answer": "选中缺货规格后点到货提醒,根据页面提示确认可接收的通知渠道。",
+    "keywords": [
+      "到货提醒",
+      "订阅"
+    ]
+  },
+  {
+    "faq_id": "FAQ_104",
+    "category": "商品与库存",
+    "standard_question": "怎样挑合适的商品尺码",
+    "answer": "查看商品规格中的尺码表,用实测身体或物品尺寸比对,并留出相应余量。",
+    "keywords": [
+      "尺码",
+      "测量"
+    ]
+  },
+  {
+    "faq_id": "FAQ_105",
+    "category": "商品与库存",
+    "standard_question": "两个型号的区别在哪里看",
+    "answer": "打开商品规格和参数说明,对照型号的尺寸、功能和包装清单。",
+    "keywords": [
+      "型号",
+      "对比"
+    ]
+  },
+  {
+    "faq_id": "FAQ_106",
+    "category": "商品与库存",
+    "standard_question": "商品页面的预售是什么意思",
+    "answer": "预售订单通常有预计发货时间或定金尾款安排,下单前查看商品预售说明。",
+    "keywords": [
+      "预售",
+      "规则"
+    ]
+  },
+  {
+    "faq_id": "FAQ_107",
+    "category": "商品与库存",
+    "standard_question": "怎么查商品的生产日期和保质期",
+    "answer": "检查商品页批次说明与实物标签,购买前可询问店铺当前可供批次。",
+    "keywords": [
+      "生产日期",
+      "保质期"
+    ]
+  },
+  {
+    "faq_id": "FAQ_108",
+    "category": "商品与库存",
+    "standard_question": "产品里含有哪些配料",
+    "answer": "查看配料表或包装营养标签,有过敏顾虑时核对生产方公布的完整成分。",
+    "keywords": [
+      "配料",
+      "过敏原"
+    ]
+  },
+  {
+    "faq_id": "FAQ_109",
+    "category": "商品与库存",
+    "standard_question": "商品的尺寸和重量在哪里看",
+    "answer": "在参数或规格区查净重、外形尺寸;快递打包尺寸可向店铺另行确认。",
+    "keywords": [
+      "尺寸",
+      "重量"
+    ]
+  },
+  {
+    "faq_id": "FAQ_110",
+    "category": "商品与库存",
+    "standard_question": "商品包装里面都附带什么",
+    "answer": "看详情的包装清单,按所选型号核对主机、附件及可能单独选购的配件。",
+    "keywords": [
+      "包装清单",
+      "随箱"
+    ]
+  },
+  {
+    "faq_id": "FAQ_111",
+    "category": "商品与库存",
+    "standard_question": "商品照片和实物颜色会有色差吗",
+    "answer": "查看详情的颜色说明和实拍图,屏幕设置、光线和批次会影响观感。",
+    "keywords": [
+      "色差",
+      "实拍"
+    ]
+  },
+  {
+    "faq_id": "FAQ_112",
+    "category": "商品与库存",
+    "standard_question": "怎么判断配件适配我的设备",
+    "answer": "使用完整设备型号及接口规格对照商品适配表,必要时让店铺确认。",
+    "keywords": [
+      "兼容",
+      "适配"
+    ]
+  },
+  {
+    "faq_id": "FAQ_113",
+    "category": "商品与库存",
+    "standard_question": "商品有没有安装服务",
+    "answer": "查看商品页和结算页的安装选项,确认覆盖地区、标准项目与额外费用。",
+    "keywords": [
+      "安装",
+      "服务范围"
+    ]
+  },
+  {
+    "faq_id": "FAQ_114",
+    "category": "商品与库存",
+    "standard_question": "商品如何确认是否正品",
+    "answer": "核对卖家资质与品牌授权,可按品牌官方指引用防伪信息或购买凭证查验。",
+    "keywords": [
+      "正品",
+      "防伪"
+    ]
+  },
+  {
+    "faq_id": "FAQ_115",
+    "category": "商品与库存",
+    "standard_question": "商品是哪儿生产的",
+    "answer": "在详情页和实物标签查产地与制造商,进口商品可核对中文标签。",
+    "keywords": [
+      "产地",
+      "制造商"
+    ]
+  },
+  {
+    "faq_id": "FAQ_116",
+    "category": "商品与库存",
+    "standard_question": "商品支持刻字定制吗",
+    "answer": "查看商品页是否有定制选项,提交前核对文字、制作时长和售后约定。",
+    "keywords": [
+      "定制",
+      "刻字"
+    ]
+  },
+  {
+    "faq_id": "FAQ_117",
+    "category": "商品与库存",
+    "standard_question": "商品单次最多可以买几件",
+    "answer": "在商品详情或购物车看限购提示,活动可能按账户、订单或收货信息累计。",
+    "keywords": [
+      "限购",
+      "数量"
+    ]
+  },
+  {
+    "faq_id": "FAQ_118",
+    "category": "商品与库存",
+    "standard_question": "购物车里的商品会锁库存吗",
+    "answer": "购物车通常用于暂存选购项,锁定以提交订单后的页面提示为准。",
+    "keywords": [
+      "购物车",
+      "锁库存"
+    ]
+  },
+  {
+    "faq_id": "FAQ_119",
+    "category": "商品与库存",
+    "standard_question": "商品规格能混搭购买吗",
+    "answer": "查看组合选项是否允许自选规格,也可分别把所需规格加入同一购物车。",
+    "keywords": [
+      "混搭",
+      "规格"
+    ]
+  },
+  {
+    "faq_id": "FAQ_120",
+    "category": "商品与库存",
+    "standard_question": "商品说明书在哪里查看",
+    "answer": "在详情的资料下载处查对应型号说明书,缺少时凭型号联系品牌客服。",
+    "keywords": [
+      "说明书",
+      "手册"
+    ]
+  },
+  {
+    "faq_id": "FAQ_121",
+    "category": "订单操作",
+    "standard_question": "未发货订单怎么取消",
+    "answer": "在待发货订单详情选择取消订单,确认原因并查看取消结果。",
+    "keywords": [
+      "取消",
+      "待发货"
+    ]
+  },
+  {
+    "faq_id": "FAQ_122",
+    "category": "订单操作",
+    "standard_question": "怎么修改未发货订单的收货地址",
+    "answer": "在拣货或出库前打开订单的修改地址入口,核对修改结果和服务范围。",
+    "keywords": [
+      "地址",
+      "未发货"
+    ]
+  },
+  {
+    "faq_id": "FAQ_123",
+    "category": "订单操作",
+    "standard_question": "如何修改订单的收货电话",
+    "answer": "在未发货订单详情修改收件信息,发货后需联系商家或承运方确认能否更新。",
+    "keywords": [
+      "收件号码",
+      "修改"
+    ]
+  },
+  {
+    "faq_id": "FAQ_124",
+    "category": "订单操作",
+    "standard_question": "提交后还能改订单的颜色尺码吗",
+    "answer": "在出库前检查订单的修改规格入口,无入口时可联系店铺或取消后重下。",
+    "keywords": [
+      "改规格",
+      "订单"
+    ]
+  },
+  {
+    "faq_id": "FAQ_125",
+    "category": "订单操作",
+    "standard_question": "提交后怎么增减订单里的商品数量",
+    "answer": "检查订单是否支持调整数量,通常需要取消重下或另下补购单。",
+    "keywords": [
+      "改数量",
+      "下单后"
+    ]
+  },
+  {
+    "faq_id": "FAQ_126",
+    "category": "订单操作",
+    "standard_question": "订单里的买家备注怎么添加",
+    "answer": "下单前在结算页填写留言,已下单可联系商家确认能否补充备注。",
+    "keywords": [
+      "买家留言",
+      "备注"
+    ]
+  },
+  {
+    "faq_id": "FAQ_127",
+    "category": "订单操作",
+    "standard_question": "在哪看订单编号",
+    "answer": "在订单详情的订单信息区复制平台订单编号,可用于反馈订单问题。",
+    "keywords": [
+      "订单号",
+      "查询"
+    ]
+  },
+  {
+    "faq_id": "FAQ_128",
+    "category": "订单操作",
+    "standard_question": "物流还没到却误点确认收货怎么办",
+    "answer": "先核对物流状态,仍可在订单有效售后期内按未收到情况联系商家或提交售后。",
+    "keywords": [
+      "确认收货",
+      "误点"
+    ]
+  },
+  {
+    "faq_id": "FAQ_129",
+    "category": "订单操作",
+    "standard_question": "怎么延长订单的自动确认收货时间",
+    "answer": "待收货订单支持时可点延长收货,次数和延长天数以页面说明为准。",
+    "keywords": [
+      "延长收货",
+      "自动确认"
+    ]
+  },
+  {
+    "faq_id": "FAQ_130",
+    "category": "订单操作",
+    "standard_question": "怎样删除已完成的订单记录",
+    "answer": "在订单列表的更多操作查看删除或归档入口,状态及恢复规则以页面提示为准。",
+    "keywords": [
+      "删除",
+      "归档"
+    ]
+  },
+  {
+    "faq_id": "FAQ_131",
+    "category": "订单操作",
+    "standard_question": "删掉的订单还能找回来吗",
+    "answer": "查看账户订单回收站或归档列表,已永久删除时可凭支付凭证联系平台核对。",
+    "keywords": [
+      "恢复订单",
+      "回收站"
+    ]
+  },
+  {
+    "faq_id": "FAQ_132",
+    "category": "订单操作",
+    "standard_question": "怎么再买一单以前买过的东西",
+    "answer": "打开历史订单点再次购买,确认当前价格、可售规格和收货信息后提交。",
+    "keywords": [
+      "再次购买",
+      "复购"
+    ]
+  },
+  {
+    "faq_id": "FAQ_133",
+    "category": "订单操作",
+    "standard_question": "为什么订单被系统自动取消",
+    "answer": "查看取消原因和时间,常见原因包括超时未付、活动校验失败或供货异常。",
+    "keywords": [
+      "系统取消",
+      "原因"
+    ]
+  },
+  {
+    "faq_id": "FAQ_134",
+    "category": "订单操作",
+    "standard_question": "如何查询自提订单的提货凭证",
+    "answer": "订单详情选择查看自提码或提货凭证,到店前核对自提门店与时间。",
+    "keywords": [
+      "自提",
+      "提货码"
+    ]
+  },
+  {
+    "faq_id": "FAQ_135",
+    "category": "订单操作",
+    "standard_question": "下错单取消后怎么重新下单",
+    "answer": "在已取消订单选择再次购买或返回商品页,更新原先选错的信息再提交。",
+    "keywords": [
+      "重下",
+      "取消订单"
+    ]
+  },
+  {
+    "faq_id": "FAQ_136",
+    "category": "订单操作",
+    "standard_question": "预售订单在哪里支付尾款",
+    "answer": "进入已付定金的预售订单,按约定时段从支付尾款入口完成结算。",
+    "keywords": [
+      "预售尾款",
+      "定金"
+    ]
+  },
+  {
+    "faq_id": "FAQ_137",
+    "category": "订单操作",
+    "standard_question": "如何设置默认收货地址",
+    "answer": "在账户地址簿选中地址并设为默认,结算仍需确认本单所用地址。",
+    "keywords": [
+      "默认地址",
+      "地址簿"
+    ]
+  },
+  {
+    "faq_id": "FAQ_138",
+    "category": "订单操作",
+    "standard_question": "已提交订单可以改为门店自提吗",
+    "answer": "在订单详情看有无更改履约方式的入口,配送单已出库时请联系商家确认。",
+    "keywords": [
+      "配送改自提",
+      "订单"
+    ]
+  },
+  {
+    "faq_id": "FAQ_139",
+    "category": "订单操作",
+    "standard_question": "如何看同一个账号以前的订单",
+    "answer": "在个人中心所有订单切换时间和状态,必要时用商品名或订单号搜索。",
+    "keywords": [
+      "历史订单",
+      "搜索"
+    ]
+  },
+  {
+    "faq_id": "FAQ_140",
+    "category": "订单操作",
+    "standard_question": "如何给已经收到的商品追加评价",
+    "answer": "进入原订单评价详情,查看追评入口及可追加时限,提交实际使用反馈。",
+    "keywords": [
+      "追评",
+      "评价"
+    ]
+  },
+  {
+    "faq_id": "FAQ_141",
+    "category": "账号与会员",
+    "standard_question": "忘记账号登录密码怎么重置",
+    "answer": "在登录页点忘记密码,通过已绑定手机或平台要求的身份核验重置。",
+    "keywords": [
+      "登录密码",
+      "找回"
+    ]
+  },
+  {
+    "faq_id": "FAQ_142",
+    "category": "账号与会员",
+    "standard_question": "原手机号不用了怎么换绑",
+    "answer": "仍能登录时在安全设置提交换绑,无法接收旧号验证时走账户申诉。",
+    "keywords": [
+      "手机换绑",
+      "旧号码"
+    ]
+  },
+  {
+    "faq_id": "FAQ_143",
+    "category": "账号与会员",
+    "standard_question": "为什么收不到登录验证码",
+    "answer": "确认号码、信号和短信拦截记录,稍后再试或改用其他登录方式。",
+    "keywords": [
+      "登录验证码",
+      "短信"
+    ]
+  },
+  {
+    "faq_id": "FAQ_144",
+    "category": "账号与会员",
+    "standard_question": "账号提示异地登录怎么办",
+    "answer": "先查看安全记录,确认陌生设备时修改登录密码并通过安全设置撤销相关设备。",
+    "keywords": [
+      "异地登录",
+      "安全记录"
+    ]
+  },
+  {
+    "faq_id": "FAQ_145",
+    "category": "账号与会员",
+    "standard_question": "如何让其他设备退出登录",
+    "answer": "在账户安全的设备列表移除陌生或旧设备,必要时修改密码再重新登录本机。",
+    "keywords": [
+      "设备管理",
+      "下线"
+    ]
+  },
+  {
+    "faq_id": "FAQ_146",
+    "category": "账号与会员",
+    "standard_question": "怎么注销购物账号",
+    "answer": "在账户设置查找注销入口,按页面要求处理余额、活动权益和未结束订单后提交。",
+    "keywords": [
+      "注销",
+      "账号"
+    ]
+  },
+  {
+    "faq_id": "FAQ_147",
+    "category": "账号与会员",
+    "standard_question": "账号被冻结了怎么申诉",
+    "answer": "查看冻结通知中的申诉渠道,按平台要求完成身份核验和材料提交。",
+    "keywords": [
+      "冻结",
+      "申诉"
+    ]
+  },
+  {
+    "faq_id": "FAQ_148",
+    "category": "账号与会员",
+    "standard_question": "怎样修改账号的昵称和头像",
+    "answer": "在个人资料页面编辑昵称或上传头像,保存后等待审核或同步。",
+    "keywords": [
+      "个人资料",
+      "头像"
+    ]
+  },
+  {
+    "faq_id": "FAQ_149",
+    "category": "账号与会员",
+    "standard_question": "如何关闭购物应用的营销通知",
+    "answer": "在账户通知设置关掉促销分类,也可通过系统通知设置调整应用权限。",
+    "keywords": [
+      "促销通知",
+      "推送"
+    ]
+  },
+  {
+    "faq_id": "FAQ_150",
+    "category": "账号与会员",
+    "standard_question": "会员怎么开通",
+    "answer": "在会员中心查看套餐、适用权益与续费方式,确认条款后选择开通。",
+    "keywords": [
+      "开通会员",
+      "套餐"
+    ]
+  },
+  {
+    "faq_id": "FAQ_151",
+    "category": "账号与会员",
+    "standard_question": "怎么关闭会员自动续费",
+    "answer": "在会员中心找到续费管理,同时检查原支付渠道的免密扣款签约是否已取消。",
+    "keywords": [
+      "自动续费",
+      "关闭"
+    ]
+  },
+  {
+    "faq_id": "FAQ_152",
+    "category": "账号与会员",
+    "standard_question": "如何查看会员到期日期",
+    "answer": "在会员中心查看当前套餐有效期与下次续费日,按实际页面记录核对。",
+    "keywords": [
+      "会员到期",
+      "有效期"
+    ]
+  },
+  {
+    "faq_id": "FAQ_153",
+    "category": "账号与会员",
+    "standard_question": "会员有哪些权益",
+    "answer": "进入会员中心的权益列表查看优惠、运费或售后权益,以及使用范围和次数。",
+    "keywords": [
+      "会员权益",
+      "规则"
+    ]
+  },
+  {
+    "faq_id": "FAQ_154",
+    "category": "账号与会员",
+    "standard_question": "会员专属优惠在哪里领取",
+    "answer": "从会员中心的可领权益进入,按页面规则领取并到卡券页查看。",
+    "keywords": [
+      "会员领券",
+      "权益"
+    ]
+  },
+  {
+    "faq_id": "FAQ_155",
+    "category": "账号与会员",
+    "standard_question": "会员开通了却显示未生效怎么办",
+    "answer": "核对付款账户和会员订单状态,刷新会员页后仍异常可提交支付凭证。",
+    "keywords": [
+      "会员未生效",
+      "到账"
+    ]
+  },
+  {
+    "faq_id": "FAQ_156",
+    "category": "账号与会员",
+    "standard_question": "会员费可以退款吗",
+    "answer": "从会员订单查看退款入口,对照已用权益和服务条款提交申请。",
+    "keywords": [
+      "会员退款",
+      "服务条款"
+    ]
+  },
+  {
+    "faq_id": "FAQ_157",
+    "category": "账号与会员",
+    "standard_question": "会员可以给家人一起使用吗",
+    "answer": "查看会员规则中是否有家庭共享或亲友权限,按允许的方式添加成员。",
+    "keywords": [
+      "会员共享",
+      "家庭"
+    ]
+  },
+  {
+    "faq_id": "FAQ_158",
+    "category": "账号与会员",
+    "standard_question": "怎么查询账户积分明细",
+    "answer": "在账户积分页查看余额及累计、抵扣、扣回记录,每条记录通常标有时间。",
+    "keywords": [
+      "积分明细",
+      "账户"
+    ]
+  },
+  {
+    "faq_id": "FAQ_159",
+    "category": "账号与会员",
+    "standard_question": "积分快到期了在哪里查",
+    "answer": "打开积分明细或有效期提醒,按批次核对最近将到期的数量和日期。",
+    "keywords": [
+      "积分到期",
+      "有效期"
+    ]
+  },
+  {
+    "faq_id": "FAQ_160",
+    "category": "账号与会员",
+    "standard_question": "怎么修改账号绑定的电子邮箱",
+    "answer": "到账户安全设置选择邮箱变更,按提示验证身份和新邮箱后保存。",
+    "keywords": [
+      "换绑邮箱",
+      "账号安全"
+    ]
+  }
+]

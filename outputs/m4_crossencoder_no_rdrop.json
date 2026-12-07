@@ -1,0 +1,162 @@
+{
+  "model": "m4_crossencoder_no_rdrop",
+  "backbone": "bert-base-chinese",
+  "backbone_revision": "8f23c25b06e129b6c986331a13d8d025a92cf0ea",
+  "fallback_failures": [
+    {
+      "backbone": "hfl/chinese-macbert-base",
+      "reason": "repository has no model.safetensors for the fixed Torch 2.5.1 environment"
+    }
+  ],
+  "seed": 42,
+  "device": "cuda:0",
+  "gpu_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "torch_version": "2.5.1+cu121",
+  "amp_dtype": "float16",
+  "epochs": 4,
+  "best_epoch": 4,
+  "train_time_sec": 223.4484115999985,
+  "batch_size": 64,
+  "lr": 2.5e-05,
+  "trainable_transformer_layers": 4,
+  "num_params": 101683202,
+  "trainable_params": 28357634,
+  "selection": "mean(AFQMC val Macro-F1 at 0.5, FAQ M3 Top-10 rerank val Recall@1)",
+  "model_options": {
+    "dropout": 0.1
+  },
+  "max_length": 96,
+  "rdrop_alpha": 0.0,
+  "training_counts": {
+    "afqmc": 30898,
+    "faq": 2400,
+    "mined": 2400
+  },
+  "objective": "cross entropy",
+  "afqmc": {
+    "count": 4316,
+    "loss": 0.5667540431022644,
+    "threshold": 0.4,
+    "val_macro_f1": 0.688488922239992,
+    "accuracy": 0.7013438368860055,
+    "precision": 0.5138183869148336,
+    "recall": 0.6808669656203289,
+    "macro_f1": 0.6760957883202274,
+    "roc_auc": 0.7720771958989742
+  },
+  "faq": {
+    "overall": {
+      "count": 480,
+      "recall_at_1": 0.5270833333333333,
+      "recall_at_3": 0.70625,
+      "recall_at_5": 0.75,
+      "mrr_at_5": 0.6153125,
+      "ndcg_at_5": 0.6492351971919118
+    },
+    "standard": {
+      "count": 160,
+      "recall_at_1": 0.6,
+      "recall_at_3": 0.84375,
+      "recall_at_5": 0.89375,
+      "mrr_at_5": 0.718125,
+      "ndcg_at_5": 0.7625004940539026
+    },
+    "colloquial": {
+      "count": 160,
+      "recall_at_1": 0.225,
+      "recall_at_3": 0.35625,
+      "recall_at_5": 0.41875,
+      "mrr_at_5": 0.29427083333333337,
+      "ndcg_at_5": 0.3251742132239107
+    },
+    "typo": {
+      "count": 160,
+      "recall_at_1": 0.75625,
+      "recall_at_3": 0.91875,
+      "recall_at_5": 0.9375,
+      "mrr_at_5": 0.8335416666666667,
+      "ndcg_at_5": 0.8600308842979223
+    }
+  },
+  "faq_m3_top10_rerank": {
+    "overall": {
+      "count": 480,
+      "recall_at_1": 0.5729166666666666,
+      "recall_at_3": 0.7875,
+      "recall_at_5": 0.8541666666666666,
+      "mrr_at_5": 0.6851041666666667,
+      "ndcg_at_5": 0.7276454439753333
+    },
+    "standard": {
+      "count": 160,
+      "recall_at_1": 0.64375,
+      "recall_at_3": 0.875,
+      "recall_at_5": 0.94375,
+      "mrr_at_5": 0.7645833333333332,
+      "ndcg_at_5": 0.809708917069015
+    },
+    "colloquial": {
+      "count": 160,
+      "recall_at_1": 0.31875,
+      "recall_at_3": 0.55625,
+      "recall_at_5": 0.6625,
+      "mrr_at_5": 0.44656250000000003,
+      "ndcg_at_5": 0.5004371457147382
+    },
+    "typo": {
+      "count": 160,
+      "recall_at_1": 0.75625,
+      "recall_at_3": 0.93125,
+      "recall_at_5": 0.95625,
+      "mrr_at_5": 0.8441666666666666,
+      "ndcg_at_5": 0.8727902691422461
+    }
+  },
+  "faq_m3_before_rerank": {
+    "overall": {
+      "count": 480,
+      "recall_at_1": 0.6604166666666667,
+      "recall_at_3": 0.8354166666666667,
+      "recall_at_5": 0.8791666666666667,
+      "mrr_at_5": 0.7480902777777776,
+      "ndcg_at_5": 0.781120909189905
+    },
+    "standard": {
+      "count": 160,
+      "recall_at_1": 0.74375,
+      "recall_at_3": 0.91875,
+      "recall_at_5": 0.9375,
+      "mrr_at_5": 0.8248958333333334,
+      "ndcg_at_5": 0.8535069858551794
+    },
+    "colloquial": {
+      "count": 160,
+      "recall_at_1": 0.41875,
+      "recall_at_3": 0.675,
+      "recall_at_5": 0.7625,
+      "mrr_at_5": 0.5522916666666666,
+      "ndcg_at_5": 0.6050102040901484
+    },
+    "typo": {
+      "count": 160,
+      "recall_at_1": 0.81875,
+      "recall_at_3": 0.9125,
+      "recall_at_5": 0.9375,
+      "mrr_at_5": 0.8670833333333334,
+      "ndcg_at_5": 0.8848455376243869
+    }
+  },
+  "latency_ms": {
+    "mean_ms": 88.27222125007665,
+    "p50_ms": 88.79365000029793,
+    "p95_ms": 110.76240000020333,
+    "qps": 11.328592232509745
+  },
+  "latency_protocol": {
+    "device": "cuda:0",
+    "query_count": 480,
+    "warmup": 10,
+    "scored_candidates_per_query": 160,
+    "tokenization_included": true
+  }
+}

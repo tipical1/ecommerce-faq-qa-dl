@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>智购通 · 电商客服 FAQ 智能问答系统</title>
+<style>
+  :root{color-scheme:light;--ink:#172e37;--muted:#586e76;--deep:#102c33;--teal:#16756b;--mint:#117c70;--mint-bg:#e5f4ef;--line:#dbe5e1;--paper:#fff;--canvas:#eef3f0;--blue:#3c617a;--blue-bg:#e9f0f6;--amber:#8a570b;--amber-bg:#fff1d7;--red:#a33835;--red-bg:#fbe9e6}
+  *{box-sizing:border-box}body{margin:0;background:var(--canvas);color:var(--ink);font:14px/1.52 "Microsoft YaHei","PingFang SC",system-ui,sans-serif}button,input,select,textarea{font:inherit;color:inherit}
+  button,select{cursor:pointer}button:disabled,select:disabled{cursor:wait;opacity:.62}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid #1b8b7e;outline-offset:3px}
+  .mast{padding:17px clamp(18px,3vw,46px);background:var(--deep);color:#f3faf8;border-bottom:3px solid #3ba093;display:flex;align-items:center;justify-content:space-between;gap:18px}
+  .brand,.top-actions,.status,.heading,.panel-heading,.compose-actions,.response-head,.detail-row{display:flex;align-items:center}
+  .brand{gap:12px;min-width:0}.brand-mark{width:40px;height:40px;border-radius:12px;background:#d1f2e5;color:#133c3d;display:grid;place-items:center;font-size:19px;font-weight:800;flex:none}
+  h1,h2,h3,p{margin:0}h1{font-size:clamp(16px,1.7vw,22px);letter-spacing:.015em;line-height:1.25}
+  .brand p{margin-top:5px;color:#b7cecc;font-size:11px;letter-spacing:.12em}
+  .top-actions{gap:10px;flex-wrap:wrap;justify-content:flex-end}.status{gap:7px;font-size:12px;color:#dfefea;white-space:nowrap;padding:.2rem .1rem}
+  .dot{width:7px;height:7px;border-radius:50%;background:#ecc481;display:block;box-shadow:0 0 0 4px #ffffff13}.status.ready .dot{background:#66d6a2}.status.error .dot{background:#f49188}
+  .select-wrap{display:flex;align-items:center;gap:7px}.select-wrap label{font-size:11px;color:#b9d1cd}
+  .mast select,.mast button{border:1px solid #52706e;background:#203f45;color:white;padding:8px 10px;border-radius:8px;min-height:38px}
+  .mast button{background:#d4eee4;border-color:#d4eee4;color:#163e40;font-weight:700}.mast button:hover{background:white}
+  .workspace{max-width:1680px;margin:0 auto;padding:20px clamp(18px,3vw,46px) 24px}
+  .heading{justify-content:space-between;gap:12px;margin:0 1px 15px}.heading h2{font-size:21px}.summary-line{color:var(--muted);font-size:12px;text-align:right}
+  .grid{display:grid;grid-template-columns:minmax(190px,224px) minmax(350px,1fr) minmax(290px,384px);gap:15px;align-items:start}
+  .pane{border:1px solid var(--line);border-radius:15px;background:var(--paper);box-shadow:0 2px 8px #14352b08;min-width:0}
+  .panel-heading{justify-content:space-between;gap:8px;padding:15px 16px;border-bottom:1px solid var(--line)}
+  .panel-heading h2{font-size:15px}.panel-heading small,.subtle{color:var(--muted);font-size:11px}
+  .catalogue{padding:15px 13px}.chip-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin-top:8px}
+  .micro-title{font-size:11px;letter-spacing:.04em;font-weight:750;color:#496368}
+  .chip,.scenario,.secondary,.suggestion{padding:7px 8px;border:1px solid #d8e4de;border-radius:7px;background:#f7faf8;font-size:12px;text-align:left}
+  .chip{white-space:nowrap;text-align:center}.chip:hover,.scenario:hover,.secondary:hover,.suggestion:hover{border-color:#6eac9e;background:var(--mint-bg)}
+  .catalogue section+section{margin-top:17px}.sample-group{margin-top:10px}.sample-group .micro-title{display:block;margin-bottom:4px}
+  .sample-options{display:flex;gap:5px;flex-wrap:wrap}.scenario{background:white}.scenario.ood{border-color:#f0ceca;color:var(--red);background:#fff7f5}
+  .drawer-button{display:block;width:100%;margin-top:15px;text-align:center;color:var(--teal);font-weight:730}
+  .chat{min-height:606px;height:calc(100svh - 154px);max-height:920px;display:flex;flex-direction:column;overflow:hidden}
+  .active-model{background:var(--mint-bg);color:var(--teal);border-radius:20px;padding:3px 8px;font-weight:700;font-size:10px;white-space:nowrap}
+  .messages{flex:1;min-height:0;overflow:auto;padding:17px 16px;scrollbar-width:thin;background:#f9fbfa;display:flex;flex-direction:column;gap:12px}
+  .welcome{border:1px solid #ccdfd6;background:linear-gradient(115deg,#ecf7ef,#fff 78%);border-radius:11px;padding:13px 14px;color:#315952;font-size:12px}
+  .welcome strong{display:block;color:var(--ink);font-size:14px;margin-bottom:3px}
+  .message-user{background:#d9ede5;align-self:flex-end;max-width:92%;border-radius:12px 12px 3px 12px;padding:10px 13px;white-space:pre-wrap;overflow-wrap:anywhere}
+  .reply{background:white;border:1px solid #dae6e0;border-radius:4px 13px 13px 13px;padding:13px;max-width:95%;align-self:flex-start;display:grid;gap:9px}
+  .reply.is-selected{border-color:#8cbaae;box-shadow:0 0 0 1px #c6e4db60}.response-head{gap:6px;flex-wrap:wrap}
+  .tag,.decision{border-radius:5px;font-weight:700;font-size:11px;padding:2px 7px;white-space:nowrap;background:var(--blue-bg);color:var(--blue)}
+  .decision.answer{background:var(--mint-bg);color:#176343}.decision.clarify{background:var(--amber-bg);color:var(--amber)}.decision.reject_ood{background:var(--red-bg);color:var(--red)}
+  .confidence-label{font-size:11px;color:var(--muted);font-variant-numeric:tabular-nums}.answer-text{font-size:14px;white-space:pre-wrap;overflow-wrap:anywhere}
+  .suggest-list{display:flex;flex-wrap:wrap;align-items:center;gap:6px}.suggest-list b{font-size:11px;color:var(--teal)}
+  .suggestion{font-size:11px;color:var(--teal);padding:5px 7px}.inspect-link{background:none;border:0;padding:0;text-align:left;color:var(--teal);font-size:11px;font-weight:680;width:max-content}
+  .pending,.error-text{color:var(--muted);font-size:12px;padding:10px 0}.error-text{color:var(--red)}
+  .composer{flex:none;padding:11px 13px;border-top:1px solid var(--line);display:grid;gap:7px}
+  .composer textarea{resize:vertical;min-height:53px;max-height:130px;width:100%;padding:9px 10px;border:1px solid #cbdcd4;border-radius:8px;background:white;line-height:1.4}
+  .compose-actions{justify-content:space-between;gap:7px;color:var(--muted);font-size:11px}
+  .primary{padding:7px 15px;border:0;border-radius:7px;background:var(--teal);color:white;font-weight:720;font-size:13px}.primary:hover{background:#105e54}
+  .inspector{min-width:0}.inspection{padding:13px}.timings{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+  .time{padding:8px 6px;border-radius:8px;background:#f0f5f4;font-size:11px;color:var(--muted);text-align:center}
+  .time strong{font-variant-numeric:tabular-nums;display:block;color:var(--ink);font-size:clamp(13px,1.22vw,19px);line-height:1.25;white-space:nowrap}.time span{white-space:nowrap}
+  .confidence-section{margin-top:14px;padding:10px;border:1px solid var(--line);border-radius:8px;min-height:89px}
+  .detail-row{justify-content:space-between;gap:8px}.meter{height:7px;position:relative;margin:11px 0 7px;border-radius:10px;background:#e6eeeb}
+  .meter-fill{height:100%;border-radius:10px;background:var(--mint);width:0%;transition:width .25s}.meter-fill.clarify{background:#ce8a23}.meter-fill.reject_ood{background:#cc625c}
+  .threshold{position:absolute;top:-3px;width:0;height:13px;border-left:2px dashed #315551}.threshold-keys{display:flex;justify-content:space-between;gap:4px;font-size:10px;color:var(--muted);flex-wrap:wrap}
+  .rank-title{margin:14px 0 7px;font-weight:750;font-size:13px}.ranks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+  .rank-column{min-width:0}.rank-column h3{font-size:11px;color:var(--muted);margin:0 2px 4px}.rank-entry{border:1px solid #e0e9e6;border-radius:6px;margin:0 0 5px;padding:5px 5px 4px;background:white;display:block;width:100%;text-align:left;cursor:pointer}.rank-entry:hover{background:#edf7f3}
+  .rank-entry .detail-row{gap:3px;font-size:10px;line-height:1.2}.rank-index{font-weight:750;color:var(--blue)}
+  .rank-question{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:11px;margin:3px 0}.bar-track{height:3px;background:#e6efeb;border-radius:5px;overflow:hidden}
+  .bar-track i{height:100%;display:block;background:#6192ae;border-radius:5px}.rank-column.final .bar-track i{background:var(--teal)}
+  .shift{font-weight:750;color:#506c77}.shift.up{color:var(--teal)}.shift.down{color:var(--red)}.rank-legend{font-size:10px;color:var(--muted);margin-top:5px}
+  dialog{color:var(--ink);border:1px solid var(--line);border-radius:14px;padding:0;box-shadow:0 18px 70px #122c383d;background:white;max-height:85svh}
+  dialog::backdrop{background:#142e36a6}.dialog-wide{width:min(950px,94vw)}.kb-dialog{width:min(640px,94vw)}
+  .dialog-heading{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:14px 18px;border-bottom:1px solid var(--line)}
+  .dialog-heading h2{font-size:17px}.close{border:1px solid var(--line);border-radius:7px;background:#f2f6f3;padding:4px 10px}
+  .dialog-body{padding:15px 18px}.compare-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:12px}
+  .compare-card,.kb-hit{border:1px solid var(--line);border-radius:9px;padding:10px;background:#f9fbfa;min-width:0}.compare-card h3{font-size:14px;margin-bottom:8px}
+  .compare-card p,.kb-hit p{margin-top:7px;overflow-wrap:anywhere}.search{display:flex;gap:8px}.search input,.search select{padding:7px 8px;border:1px solid var(--line);border-radius:7px;background:white;min-width:0}
+  .search input{flex:1}.kb-list{display:grid;gap:7px;margin-top:7px;max-height:54svh;overflow:auto}.kb-hit button{font-weight:700}.kb-count{margin-top:9px}
+  [hidden]{display:none!important}
+  @media(max-width:1140px){.workspace{padding-inline:18px}.grid{grid-template-columns:184px minmax(300px,1fr) minmax(270px,325px);gap:10px}.inspection{padding:9px}.mast{padding-inline:18px}.catalogue{padding-inline:9px}}
+  @media(max-width:900px){.mast{flex-direction:column;align-items:flex-start}.top-actions{justify-content:flex-start}.grid{grid-template-columns:minmax(185px,240px) minmax(0,1fr)}.inspector{grid-column:2}.chat{height:610px;min-height:500px}.summary-line{text-align:left}}
+  @media(max-width:600px){.grid{display:flex;flex-direction:column;align-items:stretch}.chat{height:560px;min-height:450px;order:-1}.heading{align-items:flex-start;flex-direction:column}.workspace{padding:12px}.catalogue .chip-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.catalogue{padding:10px}.catalogue section+section{margin-top:10px}.compare-list{grid-template-columns:1fr}.rank-question{font-size:12px}}
+  @media(prefers-reduced-motion:reduce){.meter-fill{transition:none}}
+</style>
+</head>
+<body>
+<header class="mast">
+  <div class="brand"><div class="brand-mark" aria-hidden="true">智</div>
+    <div><h1>智购通 · 电商客服 FAQ 智能问答系统</h1><p>本地问答工作台</p></div>
+  </div>
+  <div class="top-actions">
+    <div class="select-wrap"><label for="model">推理模型</label><select id="model" disabled></select></div>
+    <button id="compare-button" type="button" disabled>同句多模型对比</button>
+    <div id="status" class="status" role="status"><span class="dot"></span><span>连接中</span></div>
+  </div>
+</header>
+<main class="workspace">
+  <div class="heading"><h2>客服调试台</h2><p class="summary-line" id="summary"></p></div>
+  <div class="grid">
+    <aside class="pane">
+      <div class="panel-heading"><h2>快捷测试</h2></div>
+      <div class="catalogue">
+        <section><h3 class="micro-title">电商意图</h3><div id="category-chips" class="chip-grid"></div></section>
+        <section aria-label="问题类型" id="sample-groups"></section>
+        <button id="open-kb" class="secondary drawer-button" type="button" disabled>检索知识库</button>
+      </div>
+    </aside>
+    <section class="pane chat" aria-labelledby="chat-title">
+      <div class="panel-heading"><h2 id="chat-title">客服会话</h2><span class="active-model" id="active-model">等待模型</span></div>
+      <div id="messages" class="messages" role="log" aria-live="polite">
+        <div class="welcome"><strong>你想咨询哪类购物问题？</strong>输入问题，或选一个快捷测试。点击回复下方的「查看检索过程」可以回看这条回答的排序与耗时。</div>
+      </div>
+      <form id="chat-form" class="composer">
+        <textarea id="question" rows="1" maxlength="512" aria-label="客服问题" placeholder="例如：下单后什么时候发货？" required></textarea>
+        <div class="compose-actions"><span>Enter 发送 · Shift + Enter 换行</span><button id="send" class="primary" type="submit" disabled>发送</button></div>
+      </form>
+    </section>
+    <aside class="pane inspector" aria-labelledby="inspect-title">
+      <div class="panel-heading"><h2 id="inspect-title">检索透视</h2><small id="inspection-model">等待推理</small></div>
+      <div class="inspection">
+        <div class="timings">
+          <div class="time"><strong id="latency-total">—</strong><span>总耗时 · ms</span></div>
+          <div class="time"><strong id="latency-recall">—</strong><span>召回 · ms</span></div>
+          <div class="time"><strong id="latency-rerank">—</strong><span>精排 · ms</span></div>
+        </div>
+        <section class="confidence-section">
+          <div class="detail-row"><h3 class="micro-title">置信度与阈值</h3><b id="inspection-confidence">—</b></div>
+          <div class="meter" role="meter" aria-label="置信度" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+            <div class="meter-fill" id="meter-fill"></div>
+            <span class="threshold" id="mark-reject" hidden></span><span class="threshold" id="mark-clarify" hidden></span>
+          </div>
+          <div class="threshold-keys"><span id="reject-key">拒识 —</span><span id="clarify-key">澄清 —</span></div>
+        </section>
+        <h3 class="rank-title">候选 Top-5</h3>
+        <div class="ranks">
+          <section class="rank-column"><h3>召回排序</h3><div id="recall-ranks"></div></section>
+          <section class="rank-column final"><h3 id="final-rank-title">精排排序</h3><div id="rerank-ranks"></div></section>
+        </div>
+        <p class="rank-legend" id="rank-legend">提问后显示候选分数和名次变化。</p>
+      </div>
+    </aside>
+  </div>
+</main>
+<dialog id="kb-dialog" class="kb-dialog" aria-labelledby="kb-title">
+  <div class="dialog-heading"><h2 id="kb-title">知识库检索</h2><form method="dialog"><button class="close">关闭</button></form></div>
+  <div class="dialog-body">
+    <form id="kb-form" class="search"><input id="kb-query" aria-label="搜索关键词" placeholder="输入关键词，例如运费"><select id="kb-category" aria-label="过滤意图"><option value="">所有意图</option></select><button class="primary" type="submit">搜索</button></form>
+    <p class="subtle kb-count" id="kb-count" role="status"></p><div class="kb-list" id="kb-list"></div>
+    <button id="kb-more" class="secondary" type="button" hidden>加载更多</button>
+  </div>
+</dialog>
+<dialog id="compare-dialog" class="dialog-wide" aria-labelledby="compare-title">
+  <div class="dialog-heading"><h2 id="compare-title">同句多模型对比</h2><form method="dialog"><button class="close">关闭</button></form></div>
+  <div class="dialog-body"><p id="compare-question"></p><div class="compare-list" id="compare-list" aria-live="polite"></div></div>
+</dialog>
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+const nodes = {
+  model: $("model"), status: $("status"), messages: $("messages"), question: $("question"),
+  send: $("send"), compare: $("compare-button"), kb: $("kb-dialog"), comparisons: $("compare-dialog")
+};
+const captions = {answer: "高置信直答", clarify: "待确认澄清", reject_ood: "OOD 拒识 · 转人工"};
+const state = {meta: null, busy: false, comparing: false, lastQuery: "", selected: null, kbOffset: 0, kbKey: "", kbSerial: 0};
+
+function element(tag, className, text) {
+  const node = document.createElement(tag);
+  if (className) node.className = className;
+  if (text !== undefined) node.textContent = text;
+  return node;
+}
+function button(text, className, action, title) {
+  const node = element("button", className, text);
+  node.type = "button";
+  if (title) node.title = title;
+  node.addEventListener("click", action);
+  return node;
+}
+function modelInfo(mode) {
+  return state.meta.models.find(model => model.id === mode);
+}
+function percent(value, digits = 1) {
+  return (value * 100).toFixed(digits) + "%";
+}
+function status(text, style) {
+  nodes.status.className = "status " + style;
+  nodes.status.lastElementChild.textContent = text;
+}
+async function api(path, payload) {
+  const options = payload === undefined ? {} : {
+    method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify(payload)
+  };
+  const response = await fetch(path, options);
+  if (!response.ok) {
+    const body = await response.json().catch(() => ({}));
+    throw new Error(typeof body.detail === "string" ? body.detail : "请求未完成，请检查问题或模型状态。");
+  }
+  return response.json();
+}
+function syncControls() {
+  const online = state.meta && state.meta.default_mode;
+  nodes.model.disabled = !online || state.busy;
+  nodes.send.disabled = !online || state.busy;
+  nodes.compare.disabled = !online || state.comparing;
+}
+function scrollChat() {
+  nodes.messages.scrollTop = nodes.messages.scrollHeight;
+}
+function requestBody(query) {
+  return {query, mode: nodes.model.value, top_k: state.meta.default_top_k};
+}
+function pushReply(result) {
+  const reply = element("article", "reply");
+  const head = element("div", "response-head");
+  if (result.category) head.append(element("span", "tag", result.category));
+  head.append(element("span", "decision " + result.decision, captions[result.decision]),
+              element("span", "confidence-label", "置信度 " + percent(result.confidence)));
+  const suggestions = element("div", "suggest-list");
+  suggestions.append(element("b", "", result.decision === "reject_ood" ? "常见问题" : "猜你想问"));
+  for (const item of result.suggestions) {
+    suggestions.append(button(item.standard_question, "suggestion", () => ask(item.standard_question)));
+  }
+  reply.append(head, element("p", "answer-text", result.answer), suggestions,
+               button("查看检索过程", "inspect-link", () => inspect(result, reply)));
+  nodes.messages.append(reply);
+  inspect(result, reply);
+}
+async function ask(text) {
+  if (!state.meta || !state.meta.default_mode || state.busy) return;
+  const query = String(text).trim().slice(0, 512);
+  if (!query) { nodes.question.focus(); return; }
+  state.busy = true;
+  state.lastQuery = query;
+  nodes.question.value = "";
+  const payload = requestBody(query);
+  nodes.messages.append(element("div", "message-user", query));
+  const pending = element("p", "pending", modelInfo(payload.mode).label + " 正在推理…");
+  nodes.messages.append(pending);
+  syncControls();
+  scrollChat();
+  try {
+    pushReply(await api("/api/chat", payload));
+  } catch (error) {
+    nodes.messages.append(element("p", "error-text", error.message));
+  } finally {
+    pending.remove();
+    state.busy = false;
+    syncControls();
+    scrollChat();
+  }
+}
+function useRankItem(target, item, index, oldIndex) {
+  const row = button("", "rank-entry", () => ask(item.standard_question), item.standard_question);
+  const head = element("span", "detail-row");
+  head.append(element("span", "rank-index", "#" + (index + 1)));
+  if (oldIndex !== undefined) {
+    const change = oldIndex - index;
+    const label = change > 0 ? "↑" + change : change < 0 ? "↓" + Math.abs(change) : "—";
+    head.append(element("span", "shift " + (change > 0 ? "up" : change < 0 ? "down" : ""), label));
+  }
+  head.append(element("span", "", Number(item.score).toFixed(3)));
+  const track = element("span", "bar-track");
+  track.style.display = "block";
+  const fill = element("i");
+  fill.style.width = percent(Math.max(0, Math.min(1, item.score)));
+  track.append(fill);
+  row.append(head, element("span", "rank-question", item.standard_question), track);
+  target.append(row);
+}
+function inspect(result, reply) {
+  if (state.selected) state.selected.classList.remove("is-selected");
+  state.selected = reply;
+  reply.classList.add("is-selected");
+  const info = modelInfo(result.mode);
+  const cascade = result.mode.startsWith("m5_");
+  $("inspection-model").textContent = info.label;
+  for (const part of ["total", "recall", "rerank"]) $("latency-" + part).textContent = result.latency_ms[part].toFixed(1);
+  $("inspection-confidence").textContent = percent(result.confidence);
+  $("meter-fill").style.width = percent(result.confidence);
+  $("meter-fill").className = "meter-fill " + result.decision;
+  $("meter-fill").parentElement.setAttribute("aria-valuenow", (result.confidence * 100).toFixed(1));
+  for (const key of ["reject", "clarify"]) {
+    const value = info.thresholds["t_" + key];
+    const mark = $("mark-" + key);
+    mark.hidden = false;
+    mark.style.left = percent(value);
+    $(key + "-key").textContent = (key === "reject" ? "拒识 " : "澄清 ") + percent(value);
+  }
+  $("final-rank-title").textContent = cascade ? "融合精排" : "最终排序";
+  $("recall-ranks").replaceChildren();
+  $("rerank-ranks").replaceChildren();
+  const before = new Map(result.recall_top5.map((item, index) => [item.faq_id, index]));
+  result.recall_top5.forEach((item, index) => useRankItem($("recall-ranks"), item, index));
+  result.rerank_top5.forEach((item, index) => useRankItem($("rerank-ranks"), item, index, before.get(item.faq_id)));
+  $("rank-legend").textContent = cascade ? "↑ 名次上升　↓ 名次下降　｜　点击候选继续提问" : "词法或单塔模式直接输出召回顺序。";
+}
+async function compare() {
+  if (!state.meta || state.comparing) return;
+  const query = nodes.question.value.trim() || state.lastQuery;
+  if (!query) { nodes.question.focus(); return; }
+  state.comparing = true;
+  syncControls();
+  const list = $("compare-list");
+  list.replaceChildren(element("p", "pending", "正在并发查询 3 个模型…"));
+  $("compare-question").textContent = query;
+  nodes.comparisons.showModal();
+  try {
+    const data = await api("/api/compare", requestBody(query));
+    list.replaceChildren();
+    for (const result of data.results) {
+      const card = element("article", "compare-card");
+      card.append(element("h3", "", modelInfo(result.mode).label),
+                  element("span", "decision " + result.decision, captions[result.decision]),
+                  element("p", "", result.matched_question || "无匹配 FAQ"),
+                  element("p", "subtle", "置信度 " + percent(result.confidence) + " · " + result.latency_ms.total.toFixed(1) + " ms"),
+                  element("p", "", result.answer));
+      list.append(card);
+    }
+    for (const failure of data.errors) list.append(element("p", "error-text", failure.detail));
+  } catch (error) {
+    list.replaceChildren(element("p", "error-text", error.message));
+  } finally {
+    state.comparing = false;
+    syncControls();
+  }
+}
+async function searchKB(more = false) {
+  const key = JSON.stringify([$("kb-query").value.trim(), $("kb-category").value]);
+  if (!more || key !== state.kbKey) { state.kbOffset = 0; state.kbKey = key; $("kb-list").replaceChildren(); }
+  const serial = ++state.kbSerial;
+  const terms = new URLSearchParams({q: $("kb-query").value.trim(), category: $("kb-category").value, offset: state.kbOffset});
+  $("kb-more").hidden = true;
+  try {
+    const result = await api("/api/kb?" + terms.toString());
+    if (serial !== state.kbSerial) return;
+    for (const item of result.items) {
+      const row = element("div", "kb-hit");
+      row.append(button(item.standard_question, "secondary", () => { nodes.kb.close(); ask(item.standard_question); }),
+                 element("p", "", item.answer), element("p", "subtle", item.category + " · " + item.faq_id));
+      $("kb-list").append(row);
+    }
+    state.kbOffset += result.items.length;
+    $("kb-count").textContent = result.total ? "已显示 " + state.kbOffset + " / " + result.total + " 条 FAQ" : "未找到匹配的 FAQ";
+    $("kb-more").hidden = state.kbOffset >= result.total;
+  } catch (error) {
+    if (serial === state.kbSerial) $("kb-count").textContent = error.message;
+  }
+}
+function updateModel() {
+  const info = modelInfo(nodes.model.value);
+  $("active-model").textContent = info ? info.label : "等待模型";
+}
+async function boot() {
+  try {
+    const data = await api("/api/meta");
+    state.meta = data;
+    for (const model of data.models) {
+      const option = element("option", "", model.label);
+      option.value = model.id;
+      option.disabled = !model.available;
+      nodes.model.append(option);
+    }
+    if (data.default_mode) nodes.model.value = data.default_mode;
+    updateModel();
+    $("summary").textContent = data.knowledge_base.total + " 条标准 FAQ · " + data.categories.length + " 类电商意图 · " + data.device.toUpperCase();
+    for (const item of data.quick_questions.categories) {
+      $("category-chips").append(button(item.label, "chip", () => ask(item.query), item.query));
+      const option = element("option", "", item.label);
+      option.value = item.label;
+      $("kb-category").append(option);
+    }
+    for (const group of data.quick_questions.groups) {
+      const wrapper = element("div", "sample-group");
+      wrapper.append(element("h3", "micro-title", group.label));
+      const options = element("div", "sample-options");
+      for (const item of group.items) {
+        options.append(button(item.label, "scenario " + group.kind, () => ask(item.query), item.query));
+      }
+      wrapper.append(options);
+      $("sample-groups").append(wrapper);
+    }
+    $("open-kb").disabled = false;
+    status(data.status === "ready" ? "系统在线" : "部分模型可用", data.status === "ready" ? "ready" : "");
+    syncControls();
+    const featured = data.quick_questions.groups.find(group => group.kind === "confusable");
+    if (data.default_mode && featured && featured.items.length) ask(featured.items[0].query);
+  } catch (error) {
+    status("连接失败", "error");
+    nodes.messages.append(element("p", "error-text", error.message));
+  }
+}
+$("chat-form").addEventListener("submit", event => { event.preventDefault(); ask(nodes.question.value); });
+nodes.question.addEventListener("keydown", event => {
+  if (event.key === "Enter" && !event.shiftKey && !event.isComposing && event.keyCode !== 229) {
+    event.preventDefault();
+    ask(nodes.question.value);
+  }
+});
+nodes.model.addEventListener("change", () => {
+  updateModel();
+  if (state.lastQuery && !nodes.question.value.trim()) ask(state.lastQuery);
+});
+nodes.compare.addEventListener("click", compare);
+$("open-kb").addEventListener("click", () => { nodes.kb.showModal(); searchKB(); });
+$("kb-form").addEventListener("submit", event => { event.preventDefault(); searchKB(); });
+$("kb-category").addEventListener("change", () => searchKB());
+$("kb-more").addEventListener("click", () => searchKB(true));
+boot();
+</script>
+</body>
+</html>
+

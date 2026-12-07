@@ -1,0 +1,86 @@
+{
+  "model": "m3_biencoder_hnm",
+  "backbone": "bert-base-chinese",
+  "backbone_revision": "8f23c25b06e129b6c986331a13d8d025a92cf0ea",
+  "fallback_failures": [
+    {
+      "backbone": "hfl/chinese-macbert-base",
+      "reason": "repository has no model.safetensors for the fixed Torch 2.5.1 environment"
+    }
+  ],
+  "seed": 42,
+  "device": "cuda:0",
+  "gpu_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "torch_version": "2.5.1+cu121",
+  "amp_dtype": "float16",
+  "epochs": 5,
+  "best_epoch": 5,
+  "train_time_sec": 295.74324179999894,
+  "batch_size": 64,
+  "lr": 2.5e-05,
+  "trainable_transformer_layers": 4,
+  "num_params": 101677058,
+  "trainable_params": 28351490,
+  "selection": "mean(AFQMC val Macro-F1 at 0.5, FAQ validation Recall@1)",
+  "max_length": 64,
+  "model_options": {
+    "projection_dim": 0
+  },
+  "training_counts": {
+    "afqmc": 30898,
+    "faq": 2400,
+    "mined": 2400
+  },
+  "objective": "cosine BCE + AFQMC In-Batch InfoNCE + mined FAQ InfoNCE",
+  "afqmc": {
+    "count": 4316,
+    "loss": 0.7099459171295166,
+    "threshold": 0.585,
+    "val_macro_f1": 0.6655860423038328,
+    "accuracy": 0.6990268767377201,
+    "precision": 0.5124919923126201,
+    "recall": 0.5979073243647235,
+    "macro_f1": 0.6626657561955448,
+    "roc_auc": 0.7442476767847122
+  },
+  "faq": {
+    "overall": {
+      "count": 480,
+      "recall_at_1": 0.6604166666666667,
+      "recall_at_3": 0.8354166666666667,
+      "recall_at_5": 0.8791666666666667,
+      "mrr_at_5": 0.7480902777777776,
+      "ndcg_at_5": 0.781120909189905
+    },
+    "standard": {
+      "count": 160,
+      "recall_at_1": 0.74375,
+      "recall_at_3": 0.91875,
+      "recall_at_5": 0.9375,
+      "mrr_at_5": 0.8248958333333334,
+      "ndcg_at_5": 0.8535069858551794
+    },
+    "colloquial": {
+      "count": 160,
+      "recall_at_1": 0.41875,
+      "recall_at_3": 0.675,
+      "recall_at_5": 0.7625,
+      "mrr_at_5": 0.5522916666666666,
+      "ndcg_at_5": 0.6050102040901484
+    },
+    "typo": {
+      "count": 160,
+      "recall_at_1": 0.81875,
+      "recall_at_3": 0.9125,
+      "recall_at_5": 0.9375,
+      "mrr_at_5": 0.8670833333333334,
+      "ndcg_at_5": 0.8848455376243869
+    }
+  },
+  "latency_ms": {
+    "mean_ms": 47.11303145820693,
+    "p50_ms": 48.890350000874605,
+    "p95_ms": 62.6305499994487,
+    "qps": 21.225549896679453
+  }
+}

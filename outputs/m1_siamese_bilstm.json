@@ -1,0 +1,81 @@
+{
+  "model": "m1_siamese_bilstm",
+  "seed": 42,
+  "device": "cuda:0",
+  "gpu_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "cuda_version": "12.1",
+  "torch_version": "2.5.1+cu121",
+  "num_params": 1175169,
+  "train_time_sec": 197.18550049999976,
+  "epochs": 12,
+  "best_epoch": 7,
+  "batch_size": 64,
+  "max_len": 48,
+  "init_lr": 0.001,
+  "amp_dtype": "float16",
+  "training_counts": {
+    "afqmc": 30898,
+    "faq": 2400,
+    "faq_repeat": 3,
+    "pairs_per_epoch": 38098
+  },
+  "selection": "mean(AFQMC val macro-F1 at 0.5, FAQ val recall@1)",
+  "afqmc": {
+    "count": 4316,
+    "threshold": 0.495,
+    "val_macro_f1": 0.6314307600246416,
+    "loss": 0.6233341097831726,
+    "accuracy": 0.6779425393883225,
+    "precision": 0.48148148148148145,
+    "recall": 0.5052316890881914,
+    "macro_f1": 0.6285387712239588,
+    "roc_auc": 0.6982628463239642
+  },
+  "faq": {
+    "overall": {
+      "count": 480,
+      "recall_at_1": 0.225,
+      "recall_at_3": 0.37083333333333335,
+      "recall_at_5": 0.41041666666666665,
+      "mrr_at_5": 0.2957638888888889,
+      "ndcg_at_5": 0.3245078572532504
+    },
+    "standard": {
+      "count": 160,
+      "recall_at_1": 0.175,
+      "recall_at_3": 0.36875,
+      "recall_at_5": 0.425,
+      "mrr_at_5": 0.26802083333333326,
+      "ndcg_at_5": 0.3072796270179812
+    },
+    "colloquial": {
+      "count": 160,
+      "recall_at_1": 0.04375,
+      "recall_at_3": 0.10625,
+      "recall_at_5": 0.13125,
+      "mrr_at_5": 0.07749999999999999,
+      "ndcg_at_5": 0.09094729378510044
+    },
+    "typo": {
+      "count": 160,
+      "recall_at_1": 0.45625,
+      "recall_at_3": 0.6375,
+      "recall_at_5": 0.675,
+      "mrr_at_5": 0.5417708333333333,
+      "ndcg_at_5": 0.5752966509566695
+    }
+  },
+  "latency_ms": {
+    "mean_ms": 6.106197291683202,
+    "p50_ms": 5.538600000363658,
+    "p95_ms": 9.452194999357742,
+    "qps": 163.76804617204652
+  },
+  "latency_protocol": {
+    "device": "cuda:0",
+    "warmup_queries": 10,
+    "timed_queries": 480,
+    "batch_size": 1,
+    "precomputed_kb": true
+  }
+}

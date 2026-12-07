@@ -1,0 +1,25 @@
+{
+  "backbone": "bert-base-chinese",
+  "methods": [
+    "BM25Okapi/jieba",
+    "M2 cosine",
+    "RRF k=60"
+  ],
+  "query_split": "ecom_faq/train_pairs positives",
+  "query_count": 480,
+  "negatives_per_query": 5,
+  "mined_count": 2400,
+  "same_category_count": 773,
+  "same_category_fraction": 0.32208333333333333,
+  "retained_afqmc_negatives": 21383,
+  "categories": {
+    "退换货售后": 325,
+    "订单操作": 304,
+    "物流配送": 550,
+    "商品与库存": 216,
+    "支付与优惠": 210,
+    "退款与价保": 274,
+    "发票与账单": 342,
+    "账号与会员": 179
+  }
+}

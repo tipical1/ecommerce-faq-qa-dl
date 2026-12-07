@@ -1,0 +1,505 @@
+{
+  "model": "m0_bm25_tfidf",
+  "device": "cpu",
+  "alpha": 0.0,
+  "faq_validation_grid": [
+    {
+      "alpha": 0.0,
+      "recall_at_1": 0.34375,
+      "recall_at_3": 0.6,
+      "recall_at_5": 0.675,
+      "mrr_at_5": 0.47375,
+      "ndcg_at_5": 0.5243562330398951
+    },
+    {
+      "alpha": 0.05,
+      "recall_at_1": 0.34375,
+      "recall_at_3": 0.58125,
+      "recall_at_5": 0.65625,
+      "mrr_at_5": 0.4691666666666666,
+      "ndcg_at_5": 0.5163473408852024
+    },
+    {
+      "alpha": 0.1,
+      "recall_at_1": 0.31875,
+      "recall_at_3": 0.55625,
+      "recall_at_5": 0.65,
+      "mrr_at_5": 0.4496874999999999,
+      "ndcg_at_5": 0.4999635544977504
+    },
+    {
+      "alpha": 0.15000000000000002,
+      "recall_at_1": 0.30625,
+      "recall_at_3": 0.525,
+      "recall_at_5": 0.6125,
+      "mrr_at_5": 0.42666666666666664,
+      "ndcg_at_5": 0.4732124072046628
+    },
+    {
+      "alpha": 0.2,
+      "recall_at_1": 0.29375,
+      "recall_at_3": 0.5125,
+      "recall_at_5": 0.6125,
+      "mrr_at_5": 0.4190625,
+      "ndcg_at_5": 0.4674585876574806
+    },
+    {
+      "alpha": 0.25,
+      "recall_at_1": 0.2875,
+      "recall_at_3": 0.49375,
+      "recall_at_5": 0.5875,
+      "mrr_at_5": 0.40114583333333337,
+      "ndcg_at_5": 0.4476308918533351
+    },
+    {
+      "alpha": 0.30000000000000004,
+      "recall_at_1": 0.26875,
+      "recall_at_3": 0.475,
+      "recall_at_5": 0.55625,
+      "mrr_at_5": 0.38156249999999997,
+      "ndcg_at_5": 0.4254113396082106
+    },
+    {
+      "alpha": 0.35000000000000003,
+      "recall_at_1": 0.26875,
+      "recall_at_3": 0.475,
+      "recall_at_5": 0.55,
+      "mrr_at_5": 0.37718749999999995,
+      "ndcg_at_5": 0.4205385766835298
+    },
+    {
+      "alpha": 0.4,
+      "recall_at_1": 0.26875,
+      "recall_at_3": 0.45625,
+      "recall_at_5": 0.55625,
+      "mrr_at_5": 0.3752083333333333,
+      "ndcg_at_5": 0.4202904843473146
+    },
+    {
+      "alpha": 0.45,
+      "recall_at_1": 0.2625,
+      "recall_at_3": 0.44375,
+      "recall_at_5": 0.55,
+      "mrr_at_5": 0.365,
+      "ndcg_at_5": 0.4108783815130657
+    },
+    {
+      "alpha": 0.5,
+      "recall_at_1": 0.2625,
+      "recall_at_3": 0.44375,
+      "recall_at_5": 0.55625,
+      "mrr_at_5": 0.36520833333333336,
+      "ndcg_at_5": 0.4124779005984599
+    },
+    {
+      "alpha": 0.55,
+      "recall_at_1": 0.25625,
+      "recall_at_3": 0.4375,
+      "recall_at_5": 0.55625,
+      "mrr_at_5": 0.36062500000000003,
+      "ndcg_at_5": 0.4089162447180117
+    },
+    {
+      "alpha": 0.6000000000000001,
+      "recall_at_1": 0.25625,
+      "recall_at_3": 0.4375,
+      "recall_at_5": 0.5375,
+      "mrr_at_5": 0.35625,
+      "ndcg_at_5": 0.40111495769687855
+    },
+    {
+      "alpha": 0.65,
+      "recall_at_1": 0.25,
+      "recall_at_3": 0.43125,
+      "recall_at_5": 0.525,
+      "mrr_at_5": 0.34802083333333333,
+      "ndcg_at_5": 0.3919027151345838
+    },
+    {
+      "alpha": 0.7000000000000001,
+      "recall_at_1": 0.25,
+      "recall_at_3": 0.43125,
+      "recall_at_5": 0.49375,
+      "mrr_at_5": 0.34114583333333337,
+      "ndcg_at_5": 0.37926576802301876
+    },
+    {
+      "alpha": 0.75,
+      "recall_at_1": 0.25,
+      "recall_at_3": 0.425,
+      "recall_at_5": 0.4875,
+      "mrr_at_5": 0.339375,
+      "ndcg_at_5": 0.37641466646576155
+    },
+    {
+      "alpha": 0.8,
+      "recall_at_1": 0.24375,
+      "recall_at_3": 0.425,
+      "recall_at_5": 0.4875,
+      "mrr_at_5": 0.3359375,
+      "ndcg_at_5": 0.3738340789828404
+    },
+    {
+      "alpha": 0.8500000000000001,
+      "recall_at_1": 0.24375,
+      "recall_at_3": 0.41875,
+      "recall_at_5": 0.48125,
+      "mrr_at_5": 0.33416666666666667,
+      "ndcg_at_5": 0.37098297742558317
+    },
+    {
+      "alpha": 0.9,
+      "recall_at_1": 0.2375,
+      "recall_at_3": 0.40625,
+      "recall_at_5": 0.475,
+      "mrr_at_5": 0.32875000000000004,
+      "ndcg_at_5": 0.36539191531610626
+    },
+    {
+      "alpha": 0.9500000000000001,
+      "recall_at_1": 0.2375,
+      "recall_at_3": 0.4,
+      "recall_at_5": 0.475,
+      "mrr_at_5": 0.3279166666666667,
+      "ndcg_at_5": 0.36468474536132217
+    },
+    {
+      "alpha": 1.0,
+      "recall_at_1": 0.2375,
+      "recall_at_3": 0.40625,
+      "recall_at_5": 0.475,
+      "mrr_at_5": 0.32781249999999995,
+      "ndcg_at_5": 0.36457021998787786
+    }
+  ],
+  "afqmc": {
+    "count": 4316,
+    "threshold": 0.265,
+    "val_macro_f1": 0.5510361506085979,
+    "fit_unique_training_sentences": 61064,
+    "accuracy": 0.5968489341983317,
+    "precision": 0.3848797250859107,
+    "recall": 0.5022421524663677,
+    "macro_f1": 0.561085566643008,
+    "roc_auc": 0.599118247316394
+  },
+  "faq": {
+    "overall": {
+      "count": 480,
+      "recall_at_1": 0.44375,
+      "recall_at_3": 0.5875,
+      "recall_at_5": 0.65,
+      "mrr_at_5": 0.5215972222222223,
+      "ndcg_at_5": 0.5536289279022235
+    },
+    "standard": {
+      "count": 160,
+      "recall_at_1": 0.40625,
+      "recall_at_3": 0.61875,
+      "recall_at_5": 0.70625,
+      "mrr_at_5": 0.5196875000000001,
+      "ndcg_at_5": 0.5662697508482976
+    },
+    "colloquial": {
+      "count": 160,
+      "recall_at_1": 0.1375,
+      "recall_at_3": 0.25625,
+      "recall_at_5": 0.3375,
+      "mrr_at_5": 0.20666666666666664,
+      "ndcg_at_5": 0.23895160180230116
+    },
+    "typo": {
+      "count": 160,
+      "recall_at_1": 0.7875,
+      "recall_at_3": 0.8875,
+      "recall_at_5": 0.90625,
+      "mrr_at_5": 0.8384374999999998,
+      "ndcg_at_5": 0.8556654310560715
+    }
+  },
+  "latency_ms": {
+    "mean_ms": 2.3769727082859995,
+    "p50_ms": 2.120999999533524,
+    "p95_ms": 4.185785001209296,
+    "qps": 420.7031896134329
+  },
+  "latency_protocol": {
+    "device": "cpu",
+    "warmup_queries": 10,
+    "timed_queries": 480,
+    "batch_size": 1,
+    "precomputed_kb": true
+  },
+  "faq_mismatch_cases": [
+    {
+      "id": "test_0001",
+      "query": "在哪里查看预计出库日期",
+      "subset": "standard",
+      "target_faq_id": "FAQ_001",
+      "target_question": "下单后什么时候发货",
+      "target_rank_at_5": null,
+      "top5": [
+        {
+          "faq_id": "FAQ_028",
+          "question": "在哪里查看商品保修期限"
+        },
+        {
+          "faq_id": "FAQ_152",
+          "question": "如何查看会员到期日期"
+        },
+        {
+          "faq_id": "FAQ_120",
+          "question": "商品说明书在哪里查看"
+        },
+        {
+          "faq_id": "FAQ_100",
+          "question": "红字发票在哪里查看下载"
+        },
+        {
+          "faq_id": "FAQ_159",
+          "question": "积分快到期了在哪里查"
+        }
+      ]
+    },
+    {
+      "id": "test_0007",
+      "query": "如何打开配送轨迹",
+      "subset": "standard",
+      "target_faq_id": "FAQ_003",
+      "target_question": "怎么查包裹到哪了",
+      "target_rank_at_5": null,
+      "top5": [
+        {
+          "faq_id": "FAQ_093",
+          "question": "配送费可以另开发票吗"
+        },
+        {
+          "faq_id": "FAQ_014",
+          "question": "能预约配送时间吗"
+        },
+        {
+          "faq_id": "FAQ_018",
+          "question": "寄出后还能改配送地址吗"
+        },
+        {
+          "faq_id": "FAQ_091",
+          "question": "如何查看发票开具进度"
+        },
+        {
+          "faq_id": "FAQ_019",
+          "question": "生鲜商品会走冷链配送吗"
+        }
+      ]
+    },
+    {
+      "id": "test_0010",
+      "query": "运输轨迹停滞如何报异常",
+      "subset": "standard",
+      "target_faq_id": "FAQ_004",
+      "target_question": "物流长期没有更新怎么办",
+      "target_rank_at_5": null,
+      "top5": [
+        {
+          "faq_id": "FAQ_006",
+          "question": "包裹在运输中丢失怎么办"
+        },
+        {
+          "faq_id": "FAQ_103",
+          "question": "如何设置到货提醒"
+        },
+        {
+          "faq_id": "FAQ_045",
+          "question": "如何只退一件商品的钱"
+        },
+        {
+          "faq_id": "FAQ_123",
+          "question": "如何修改订单的收货电话"
+        },
+        {
+          "faq_id": "FAQ_091",
+          "question": "如何查看发票开具进度"
+        }
+      ]
+    },
+    {
+      "id": "test_0002",
+      "query": "等半天了,仓库到底动没动啊",
+      "subset": "colloquial",
+      "target_faq_id": "FAQ_001",
+      "target_question": "下单后什么时候发货",
+      "target_rank_at_5": null,
+      "top5": [
+        {
+          "faq_id": "FAQ_077",
+          "question": "付款前发现订单没享受活动价怎么办"
+        },
+        {
+          "faq_id": "FAQ_151",
+          "question": "怎么关闭会员自动续费"
+        },
+        {
+          "faq_id": "FAQ_101",
+          "question": "怎么查商品还有没有库存"
+        },
+        {
+          "faq_id": "FAQ_133",
+          "question": "为什么订单被系统自动取消"
+        },
+        {
+          "faq_id": "FAQ_129",
+          "question": "怎么延长订单的自动确认收货时间"
+        }
+      ]
+    },
+    {
+      "id": "test_0005",
+      "query": "我周五出差,这货赶得及到吗",
+      "subset": "colloquial",
+      "target_faq_id": "FAQ_002",
+      "target_question": "包裹发出后多久送达",
+      "target_rank_at_5": null,
+      "top5": [
+        {
+          "faq_id": "FAQ_013",
+          "question": "支持配送到我所在地区吗"
+        },
+        {
+          "faq_id": "FAQ_005",
+          "question": "显示已签收但我没收到"
+        },
+        {
+          "faq_id": "FAQ_031",
+          "question": "退货自行寄出后怎么填单号"
+        },
+        {
+          "faq_id": "FAQ_018",
+          "question": "寄出后还能改配送地址吗"
+        },
+        {
+          "faq_id": "FAQ_057",
+          "question": "差价补偿什么时候发放"
+        }
+      ]
+    },
+    {
+      "id": "test_0017",
+      "query": "网点说他们找不着那箱,现在呢",
+      "subset": "colloquial",
+      "target_faq_id": "FAQ_006",
+      "target_question": "包裹在运输中丢失怎么办",
+      "target_rank_at_5": null,
+      "top5": [
+        {
+          "faq_id": "FAQ_120",
+          "question": "商品说明书在哪里查看"
+        },
+        {
+          "faq_id": "FAQ_065",
+          "question": "怎么申请他人代付"
+        },
+        {
+          "faq_id": "FAQ_079",
+          "question": "忘记支付密码怎么找回"
+        },
+        {
+          "faq_id": "FAQ_131",
+          "question": "删掉的订单还能找回来吗"
+        },
+        {
+          "faq_id": "FAQ_090",
+          "question": "发票邮箱写错了怎么办"
+        }
+      ]
+    },
+    {
+      "id": "test_0003",
+      "query": "怎么还没发或",
+      "subset": "typo",
+      "target_faq_id": "FAQ_001",
+      "target_question": "下单后什么时候发货",
+      "target_rank_at_5": null,
+      "top5": [
+        {
+          "faq_id": "FAQ_032",
+          "question": "卖家收了退货为什么还没处理"
+        },
+        {
+          "faq_id": "FAQ_046",
+          "question": "没发货可以直接退款吗"
+        },
+        {
+          "faq_id": "FAQ_128",
+          "question": "物流还没到却误点确认收货怎么办"
+        },
+        {
+          "faq_id": "FAQ_101",
+          "question": "怎么查商品还有没有库存"
+        },
+        {
+          "faq_id": "FAQ_055",
+          "question": "怎么看价保还有几天"
+        }
+      ]
+    },
+    {
+      "id": "test_0006",
+      "query": "这个快递几天送搭",
+      "subset": "typo",
+      "target_faq_id": "FAQ_002",
+      "target_question": "包裹发出后多久送达",
+      "target_rank_at_5": null,
+      "top5": [
+        {
+          "faq_id": "FAQ_055",
+          "question": "怎么看价保还有几天"
+        },
+        {
+          "faq_id": "FAQ_010",
+          "question": "包裹在驿站能放几天"
+        },
+        {
+          "faq_id": "FAQ_020",
+          "question": "快递被原路退回怎么办"
+        },
+        {
+          "faq_id": "FAQ_017",
+          "question": "快递因无人收件会再次派送吗"
+        },
+        {
+          "faq_id": "FAQ_011",
+          "question": "订单能指定快递公司吗"
+        }
+      ]
+    },
+    {
+      "id": "test_0009",
+      "query": "在哪查勿流进度",
+      "subset": "typo",
+      "target_faq_id": "FAQ_003",
+      "target_question": "怎么查包裹到哪了",
+      "target_rank_at_5": null,
+      "top5": [
+        {
+          "faq_id": "FAQ_048",
+          "question": "怎么查询退款进度"
+        },
+        {
+          "faq_id": "FAQ_091",
+          "question": "如何查看发票开具进度"
+        },
+        {
+          "faq_id": "FAQ_120",
+          "question": "商品说明书在哪里查看"
+        },
+        {
+          "faq_id": "FAQ_159",
+          "question": "积分快到期了在哪里查"
+        },
+        {
+          "faq_id": "FAQ_028",
+          "question": "在哪里查看商品保修期限"
+        }
+      ]
+    }
+  ]
+}

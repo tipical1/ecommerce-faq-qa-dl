@@ -1,0 +1,224 @@
+{
+  "afqmc": {
+    "dataset_id": "IDEA-CCNL/AFQMC",
+    "revision": "fd907148d4cfaaadad98cd8d39b967ecf95bd094",
+    "data_files": {
+      "train": "https://huggingface.co/datasets/IDEA-CCNL/AFQMC/resolve/fd907148d4cfaaadad98cd8d39b967ecf95bd094/afqmc_public/train.json",
+      "validation": "https://huggingface.co/datasets/IDEA-CCNL/AFQMC/resolve/fd907148d4cfaaadad98cd8d39b967ecf95bd094/afqmc_public/dev.json"
+    },
+    "fallback_failures": [],
+    "raw_counts": {
+      "train": 34334,
+      "validation": 4316
+    },
+    "seed": 42,
+    "test_source_split": "official validation",
+    "official_train_after_dedup_and_holdout_filter": 34332,
+    "removed_from_official_train": {
+      "held_out_pair": 0,
+      "conflicting_labels": 0,
+      "duplicate": 2
+    },
+    "split_counts": {
+      "train": 30898,
+      "val": 3434,
+      "test": 4316
+    },
+    "label_counts": {
+      "train": {
+        "0": 21383,
+        "1": 9515
+      },
+      "val": {
+        "0": 2376,
+        "1": 1058
+      },
+      "test": {
+        "0": 2978,
+        "1": 1338
+      }
+    },
+    "question_length_quantiles": {
+      "train": {
+        "min": 3.0,
+        "p25": 10.0,
+        "p50": 12.0,
+        "p75": 15.0,
+        "p95": 24.0,
+        "max": 111.0
+      },
+      "val": {
+        "min": 5.0,
+        "p25": 10.0,
+        "p50": 12.0,
+        "p75": 16.0,
+        "p95": 25.0,
+        "max": 70.0
+      },
+      "test": {
+        "min": 5.0,
+        "p25": 10.0,
+        "p50": 12.0,
+        "p75": 15.0,
+        "p95": 25.0,
+        "max": 80.0
+      }
+    },
+    "pair_overlap": {
+      "train__val": 0,
+      "train__test": 0,
+      "val__test": 0
+    }
+  },
+  "ecom_faq": {
+    "source": {
+      "type": "author-created benchmark examples based on common Chinese e-commerce workflows",
+      "files": [
+        "data/ecom_faq/faq_source.txt",
+        "data/ecom_faq/ood_source.txt"
+      ],
+      "real_customer_logs": false
+    },
+    "raw_question_counts": {
+      "kb": 160,
+      "train": 480,
+      "val": 220,
+      "test": 564
+    },
+    "normalized_unique_question_counts": {
+      "train": 480,
+      "val": 220,
+      "test": 564,
+      "kb": 160
+    },
+    "counts": {
+      "kb": 160,
+      "train_pairs": 2400,
+      "val_queries": 220,
+      "test_queries": 564
+    },
+    "kb_category_counts": {
+      "物流配送": 20,
+      "退换货售后": 20,
+      "退款与价保": 20,
+      "支付与优惠": 20,
+      "发票与账单": 20,
+      "商品与库存": 20,
+      "订单操作": 20,
+      "账号与会员": 20
+    },
+    "train_label_counts": {
+      "1": 480,
+      "0": 1920
+    },
+    "train_pair_type_counts": {
+      "positive": 480,
+      "same_category": 960,
+      "cross_category": 960
+    },
+    "train_query_category_counts": {
+      "物流配送": 60,
+      "退换货售后": 60,
+      "退款与价保": 60,
+      "支付与优惠": 60,
+      "发票与账单": 60,
+      "商品与库存": 60,
+      "订单操作": 60,
+      "账号与会员": 60
+    },
+    "split_subset_counts": {
+      "val": {
+        "standard": 160,
+        "ood": 60
+      },
+      "test": {
+        "standard": 160,
+        "colloquial": 160,
+        "typo": 160,
+        "ood": 84
+      }
+    },
+    "split_category_counts": {
+      "val": {
+        "物流配送": 20,
+        "退换货售后": 20,
+        "退款与价保": 20,
+        "支付与优惠": 20,
+        "发票与账单": 20,
+        "商品与库存": 20,
+        "订单操作": 20,
+        "账号与会员": 20
+      },
+      "test": {
+        "物流配送": 60,
+        "退换货售后": 60,
+        "退款与价保": 60,
+        "支付与优惠": 60,
+        "发票与账单": 60,
+        "商品与库存": 60,
+        "订单操作": 60,
+        "账号与会员": 60
+      }
+    },
+    "ood_topic_counts": {
+      "val": {
+        "天气": 10,
+        "编程": 10,
+        "数学": 10,
+        "娱乐": 10,
+        "健康": 10,
+        "闲聊": 10
+      },
+      "test": {
+        "天气": 14,
+        "编程": 14,
+        "数学": 14,
+        "娱乐": 14,
+        "健康": 14,
+        "闲聊": 14
+      }
+    },
+    "question_length_quantiles": {
+      "kb": {
+        "min": 6.0,
+        "p25": 10.0,
+        "p50": 11.0,
+        "p75": 12.0,
+        "p95": 14.0,
+        "max": 17.0
+      },
+      "train": {
+        "min": 7.0,
+        "p25": 11.0,
+        "p50": 12.0,
+        "p75": 14.0,
+        "p95": 16.0,
+        "max": 20.0
+      },
+      "val": {
+        "min": 8.0,
+        "p25": 13.0,
+        "p50": 14.0,
+        "p75": 15.0,
+        "p95": 17.0,
+        "max": 20.0
+      },
+      "test": {
+        "min": 5.0,
+        "p25": 10.0,
+        "p50": 13.0,
+        "p75": 15.0,
+        "p95": 17.0,
+        "max": 20.0
+      }
+    },
+    "text_overlap": {
+      "train__val": 0,
+      "train__test": 0,
+      "train__kb": 0,
+      "val__test": 0,
+      "val__kb": 0,
+      "test__kb": 0
+    }
+  }
+}

@@ -1,0 +1,220 @@
+{"id": "val_0001", "query": "今天下单明天能发出去吗", "faq_id": "FAQ_001", "subset": "standard", "is_ood": false}
+{"id": "val_0002", "query": "显示已揽件这周到得了吗", "faq_id": "FAQ_002", "subset": "standard", "is_ood": false}
+{"id": "val_0003", "query": "哪里可以看到快递刚过的网点", "faq_id": "FAQ_003", "subset": "standard", "is_ood": false}
+{"id": "val_0004", "query": "转运中心一直停在周一怎么办", "faq_id": "FAQ_004", "subset": "standard", "is_ood": false}
+{"id": "val_0005", "query": "收到签收短信没见到包裹", "faq_id": "FAQ_005", "subset": "standard", "is_ood": false}
+{"id": "val_0006", "query": "快递客服承认运输环节丢件了", "faq_id": "FAQ_006", "subset": "standard", "is_ood": false}
+{"id": "val_0007", "query": "签收时外箱被雨淋烂了", "faq_id": "FAQ_007", "subset": "standard", "is_ood": false}
+{"id": "val_0008", "query": "能不能避免包裹被放进驿站", "faq_id": "FAQ_008", "subset": "standard", "is_ood": false}
+{"id": "val_0009", "query": "放进智能柜后一直没收到开柜通知", "faq_id": "FAQ_009", "subset": "standard", "is_ood": false}
+{"id": "val_0010", "query": "驿站的件放一周有没有问题", "faq_id": "FAQ_010", "subset": "standard", "is_ood": false}
+{"id": "val_0011", "query": "某家快递不送我这能要求换一家吗", "faq_id": "FAQ_011", "subset": "standard", "is_ood": false}
+{"id": "val_0012", "query": "新疆的邮费在哪里提前查", "faq_id": "FAQ_012", "subset": "standard", "is_ood": false}
+{"id": "val_0013", "query": "这个柜子能发到我家所在区县吗", "faq_id": "FAQ_013", "subset": "standard", "is_ood": false}
+{"id": "val_0014", "query": "买冰箱可以约周末上午送吗", "faq_id": "FAQ_014", "subset": "standard", "is_ood": false}
+{"id": "val_0015", "query": "我只收到订单里的两样,是分开寄吗", "faq_id": "FAQ_015", "subset": "standard", "is_ood": false}
+{"id": "val_0016", "query": "同门店的两个单号能发成一个包裹吗", "faq_id": "FAQ_016", "subset": "standard", "is_ood": false}
+{"id": "val_0017", "query": "家里没人导致未妥投,明天能补送吗", "faq_id": "FAQ_017", "subset": "standard", "is_ood": false}
+{"id": "val_0018", "query": "发出后能把包裹调去另一个区吗", "faq_id": "FAQ_018", "subset": "standard", "is_ood": false}
+{"id": "val_0019", "query": "这盒冷冻饺子运输怎么保温", "faq_id": "FAQ_019", "subset": "standard", "is_ood": false}
+{"id": "val_0020", "query": "运输截回原寄地还能重寄吗", "faq_id": "FAQ_020", "subset": "standard", "is_ood": false}
+{"id": "val_0021", "query": "不知道选哪个原因,东西没问题就是不想要", "faq_id": "FAQ_021", "subset": "standard", "is_ood": false}
+{"id": "val_0022", "query": "退回这双鞋我的邮费该谁付", "faq_id": "FAQ_022", "subset": "standard", "is_ood": false}
+{"id": "val_0023", "query": "我想同款换宽松点的尺寸怎么选", "faq_id": "FAQ_023", "subset": "standard", "is_ood": false}
+{"id": "val_0024", "query": "我下单选的黑色商家寄成米色了", "faq_id": "FAQ_024", "subset": "standard", "is_ood": false}
+{"id": "val_0025", "query": "少发了遥控器能让店补一个吗", "faq_id": "FAQ_025", "subset": "standard", "is_ood": false}
+{"id": "val_0026", "query": "包装好着但里面机身断了", "faq_id": "FAQ_026", "subset": "standard", "is_ood": false}
+{"id": "val_0027", "query": "购买后使用一段时间出现故障如何送检", "faq_id": "FAQ_027", "subset": "standard", "is_ood": false}
+{"id": "val_0028", "query": "保修截止日从哪里看", "faq_id": "FAQ_028", "subset": "standard", "is_ood": false}
+{"id": "val_0029", "query": "申请通过以后把东西寄到哪里", "faq_id": "FAQ_029", "subset": "standard", "is_ood": false}
+{"id": "val_0030", "query": "申请退货之后能约快递明早上门吗", "faq_id": "FAQ_030", "subset": "standard", "is_ood": false}
+{"id": "val_0031", "query": "自己寄回商品后要在哪填运输信息", "faq_id": "FAQ_031", "subset": "standard", "is_ood": false}
+{"id": "val_0032", "query": "退回件签收后迟迟未审核怎么办", "faq_id": "FAQ_032", "subset": "standard", "is_ood": false}
+{"id": "val_0033", "query": "申请完发现能用,怎么不换了", "faq_id": "FAQ_033", "subset": "standard", "is_ood": false}
+{"id": "val_0034", "query": "对售后拒绝结果有异议能提交什么", "faq_id": "FAQ_034", "subset": "standard", "is_ood": false}
+{"id": "val_0035", "query": "退主件的时候活动附送的东西要放回去吗", "faq_id": "FAQ_035", "subset": "standard", "is_ood": false}
+{"id": "val_0036", "query": "打开盒子检查以后这单还可以退回吗", "faq_id": "FAQ_036", "subset": "standard", "is_ood": false}
+{"id": "val_0037", "query": "已经收到我寄回的,给我发的件在哪查", "faq_id": "FAQ_037", "subset": "standard", "is_ood": false}
+{"id": "val_0038", "query": "收货太久走不了无理由还有申请入口吗", "faq_id": "FAQ_038", "subset": "standard", "is_ood": false}
+{"id": "val_0039", "query": "礼盒里的单品能拆出来办退货吗", "faq_id": "FAQ_039", "subset": "standard", "is_ood": false}
+{"id": "val_0040", "query": "我付了运费保险要怎样申请补偿", "faq_id": "FAQ_040", "subset": "standard", "is_ood": false}
+{"id": "val_0041", "query": "退款通过后通常还要几天收到", "faq_id": "FAQ_041", "subset": "standard", "is_ood": false}
+{"id": "val_0042", "query": "订单退款去向和支付工具一样吗", "faq_id": "FAQ_042", "subset": "standard", "is_ood": false}
+{"id": "val_0043", "query": "确认退款成功却没有对应入账明细", "faq_id": "FAQ_043", "subset": "standard", "is_ood": false}
+{"id": "val_0044", "query": "售后明细里的实退金额少于订单实付", "faq_id": "FAQ_044", "subset": "standard", "is_ood": false}
+{"id": "val_0045", "query": "订单里剩下的我保留只退某一条怎么操作", "faq_id": "FAQ_045", "subset": "standard", "is_ood": false}
+{"id": "val_0046", "query": "付款了但是还未出库怎样申请退钱", "faq_id": "FAQ_046", "subset": "standard", "is_ood": false}
+{"id": "val_0047", "query": "在途中申请只退款该先怎么处理包裹", "faq_id": "FAQ_047", "subset": "standard", "is_ood": false}
+{"id": "val_0048", "query": "退钱的跟踪页面从哪打开", "faq_id": "FAQ_048", "subset": "standard", "is_ood": false}
+{"id": "val_0049", "query": "退款单已关闭怎样再次提交申请", "faq_id": "FAQ_049", "subset": "standard", "is_ood": false}
+{"id": "val_0050", "query": "退款遇到支付卡已经注销该找谁", "faq_id": "FAQ_050", "subset": "standard", "is_ood": false}
+{"id": "val_0051", "query": "分期订单退款后如何核对待还款额", "faq_id": "FAQ_051", "subset": "standard", "is_ood": false}
+{"id": "val_0052", "query": "订单退款后可否恢复礼品卡余额", "faq_id": "FAQ_052", "subset": "standard", "is_ood": false}
+{"id": "val_0053", "query": "退货退款完成是否会返还使用过的券", "faq_id": "FAQ_053", "subset": "standard", "is_ood": false}
+{"id": "val_0054", "query": "同款变便宜后在哪发起差额申请", "faq_id": "FAQ_054", "subset": "standard", "is_ood": false}
+{"id": "val_0055", "query": "想知道这个货还有没有在价保期间", "faq_id": "FAQ_055", "subset": "standard", "is_ood": false}
+{"id": "val_0056", "query": "价格保护提交后被拒如何看失败理由", "faq_id": "FAQ_056", "subset": "standard", "is_ood": false}
+{"id": "val_0057", "query": "显示价保通过还要等多久入账", "faq_id": "FAQ_057", "subset": "standard", "is_ood": false}
+{"id": "val_0058", "query": "其他账号能领的券能纳入我的价保吗", "faq_id": "FAQ_058", "subset": "standard", "is_ood": false}
+{"id": "val_0059", "query": "保价期内再次降价会不会再给差额", "faq_id": "FAQ_059", "subset": "standard", "is_ood": false}
+{"id": "val_0060", "query": "同一订单有两条成功扣款怎么追回一笔", "faq_id": "FAQ_060", "subset": "standard", "is_ood": false}
+{"id": "val_0061", "query": "如何确认这个订单是否能用支付账户余额", "faq_id": "FAQ_061", "subset": "standard", "is_ood": false}
+{"id": "val_0062", "query": "提交后支付渠道返回失败要从哪查原因", "faq_id": "FAQ_062", "subset": "standard", "is_ood": false}
+{"id": "val_0063", "query": "成功扣款后系统没更新订单怎么核查", "faq_id": "FAQ_063", "subset": "standard", "is_ood": false}
+{"id": "val_0064", "query": "待支付的订单多久内得付完", "faq_id": "FAQ_064", "subset": "standard", "is_ood": false}
+{"id": "val_0065", "query": "本人下单能否让另一个账户支付", "faq_id": "FAQ_065", "subset": "standard", "is_ood": false}
+{"id": "val_0066", "query": "这笔金额能选择多少期来付", "faq_id": "FAQ_066", "subset": "standard", "is_ood": false}
+{"id": "val_0067", "query": "支付报单笔交易超限该怎么处理", "faq_id": "FAQ_067", "subset": "standard", "is_ood": false}
+{"id": "val_0068", "query": "如何在结算时用已绑定的卡余额", "faq_id": "FAQ_068", "subset": "standard", "is_ood": false}
+{"id": "val_0069", "query": "我绑定的电子礼卡剩余金额显示在哪", "faq_id": "FAQ_069", "subset": "standard", "is_ood": false}
+{"id": "val_0070", "query": "页面写领券购买入口点哪里", "faq_id": "FAQ_070", "subset": "standard", "is_ood": false}
+{"id": "val_0071", "query": "已有抵用券如何手动应用在本单", "faq_id": "FAQ_071", "subset": "standard", "is_ood": false}
+{"id": "val_0072", "query": "选券列表显示不可使用该查哪些规则", "faq_id": "FAQ_072", "subset": "standard", "is_ood": false}
+{"id": "val_0073", "query": "优惠前还是优惠后计算最低使用金额", "faq_id": "FAQ_073", "subset": "standard", "is_ood": false}
+{"id": "val_0074", "query": "领取商家券后还能用平台满减券吗", "faq_id": "FAQ_074", "subset": "standard", "is_ood": false}
+{"id": "val_0075", "query": "失效优惠券是否可以要求重新发放", "faq_id": "FAQ_075", "subset": "standard", "is_ood": false}
+{"id": "val_0076", "query": "结算页能勾多少可用积分去抵扣", "faq_id": "FAQ_076", "subset": "standard", "is_ood": false}
+{"id": "val_0077", "query": "准备付款发现秒杀折扣没有算进去", "faq_id": "FAQ_077", "subset": "standard", "is_ood": false}
+{"id": "val_0078", "query": "下单选了甲银行卡还能改为乙卡吗", "faq_id": "FAQ_078", "subset": "standard", "is_ood": false}
+{"id": "val_0079", "query": "还记得登录密码但不会重置支付密码", "faq_id": "FAQ_079", "subset": "standard", "is_ood": false}
+{"id": "val_0080", "query": "结账时能用余额加银行卡共同付款吗", "faq_id": "FAQ_080", "subset": "standard", "is_ood": false}
+{"id": "val_0081", "query": "现在完成购买,能不能在线申请发票", "faq_id": "FAQ_081", "subset": "standard", "is_ood": false}
+{"id": "val_0082", "query": "电子发票开具成功怎样取得文件", "faq_id": "FAQ_082", "subset": "standard", "is_ood": false}
+{"id": "val_0083", "query": "开票主体名称填错是否能重新开", "faq_id": "FAQ_083", "subset": "standard", "is_ood": false}
+{"id": "val_0084", "query": "公司报销用发票需填写哪几项信息", "faq_id": "FAQ_084", "subset": "standard", "is_ood": false}
+{"id": "val_0085", "query": "订单是否支持开具增值税专票", "faq_id": "FAQ_085", "subset": "standard", "is_ood": false}
+{"id": "val_0086", "query": "优惠前后的金额哪个用来开票", "faq_id": "FAQ_086", "subset": "standard", "is_ood": false}
+{"id": "val_0087", "query": "同店多笔购买是否支持汇总开票", "faq_id": "FAQ_087", "subset": "standard", "is_ood": false}
+{"id": "val_0088", "query": "订单内不同商品能分别开具单据吗", "faq_id": "FAQ_088", "subset": "standard", "is_ood": false}
+{"id": "val_0089", "query": "售后完成后原发票要不要办理红字", "faq_id": "FAQ_089", "subset": "standard", "is_ood": false}
+{"id": "val_0090", "query": "怎样将已开的发票重发到正确邮箱", "faq_id": "FAQ_090", "subset": "standard", "is_ood": false}
+{"id": "val_0091", "query": "已提交电子发票申请怎样跟踪", "faq_id": "FAQ_091", "subset": "standard", "is_ood": false}
+{"id": "val_0092", "query": "历史订单需要追补报销凭证怎么操作", "faq_id": "FAQ_092", "subset": "standard", "is_ood": false}
+{"id": "val_0093", "query": "支付的配送服务费如何取得单独票据", "faq_id": "FAQ_093", "subset": "standard", "is_ood": false}
+{"id": "val_0094", "query": "订单金额各组成项在哪里查和下载", "faq_id": "FAQ_094", "subset": "standard", "is_ood": false}
+{"id": "val_0095", "query": "有票号要到哪里检验这个单据", "faq_id": "FAQ_095", "subset": "standard", "is_ood": false}
+{"id": "val_0096", "query": "发票交易项目与订单描述不符如何核对", "faq_id": "FAQ_096", "subset": "standard", "is_ood": false}
+{"id": "val_0097", "query": "发票能打印成纸质件再配送到公司吗", "faq_id": "FAQ_097", "subset": "standard", "is_ood": false}
+{"id": "val_0098", "query": "可以在哪填发票所需的工程编号", "faq_id": "FAQ_098", "subset": "standard", "is_ood": false}
+{"id": "val_0099", "query": "订单支付记录与税务发票如何分别查询", "faq_id": "FAQ_099", "subset": "standard", "is_ood": false}
+{"id": "val_0100", "query": "发票记录里怎样找冲减原发票的文件", "faq_id": "FAQ_100", "subset": "standard", "is_ood": false}
+{"id": "val_0101", "query": "切换到我这边地址商品是否能买", "faq_id": "FAQ_101", "subset": "standard", "is_ood": false}
+{"id": "val_0102", "query": "从哪里查预计恢复销售时间", "faq_id": "FAQ_102", "subset": "standard", "is_ood": false}
+{"id": "val_0103", "query": "卖光的那一款补货后想收到提醒", "faq_id": "FAQ_103", "subset": "standard", "is_ood": false}
+{"id": "val_0104", "query": "想按肩宽量一下看哪个尺寸合适", "faq_id": "FAQ_104", "subset": "standard", "is_ood": false}
+{"id": "val_0105", "query": "如何查看两个型号的参数差异", "faq_id": "FAQ_105", "subset": "standard", "is_ood": false}
+{"id": "val_0106", "query": "如何理解商品页面标注的预售状态", "faq_id": "FAQ_106", "subset": "standard", "is_ood": false}
+{"id": "val_0107", "query": "购买前怎样查看日期新鲜程度", "faq_id": "FAQ_107", "subset": "standard", "is_ood": false}
+{"id": "val_0108", "query": "下单前如何核对商品含有的原料", "faq_id": "FAQ_108", "subset": "standard", "is_ood": false}
+{"id": "val_0109", "query": "如何查询单件商品的实际大小和净重", "faq_id": "FAQ_109", "subset": "standard", "is_ood": false}
+{"id": "val_0110", "query": "页面的标准配置包含哪些随机附件", "faq_id": "FAQ_110", "subset": "standard", "is_ood": false}
+{"id": "val_0111", "query": "购买时如何判断展示图和实物的颜色差异", "faq_id": "FAQ_111", "subset": "standard", "is_ood": false}
+{"id": "val_0112", "query": "如何确认当前设备可使用这款配件", "faq_id": "FAQ_112", "subset": "standard", "is_ood": false}
+{"id": "val_0113", "query": "下单前怎样了解有没有配套安装服务", "faq_id": "FAQ_113", "subset": "standard", "is_ood": false}
+{"id": "val_0114", "query": "用商品的防伪编号能确认来源吗", "faq_id": "FAQ_114", "subset": "standard", "is_ood": false}
+{"id": "val_0115", "query": "选中的款式哪里能查看原产国", "faq_id": "FAQ_115", "subset": "standard", "is_ood": false}
+{"id": "val_0116", "query": "这款商品能否加购文字定制服务", "faq_id": "FAQ_116", "subset": "standard", "is_ood": false}
+{"id": "val_0117", "query": "一个账户购买该商品的上限是多少", "faq_id": "FAQ_117", "subset": "standard", "is_ood": false}
+{"id": "val_0118", "query": "加入购物车后库存是否会预留", "faq_id": "FAQ_118", "subset": "standard", "is_ood": false}
+{"id": "val_0119", "query": "组合商品中的规格可以自行搭配吗", "faq_id": "FAQ_119", "subset": "standard", "is_ood": false}
+{"id": "val_0120", "query": "怎么找我这个型号的说明文件", "faq_id": "FAQ_120", "subset": "standard", "is_ood": false}
+{"id": "val_0121", "query": "如果订单待发货在哪执行取消", "faq_id": "FAQ_121", "subset": "standard", "is_ood": false}
+{"id": "val_0122", "query": "如何在仓库处理前更新订单配送地点", "faq_id": "FAQ_122", "subset": "standard", "is_ood": false}
+{"id": "val_0123", "query": "怎样更正已提交订单的收件号码", "faq_id": "FAQ_123", "subset": "standard", "is_ood": false}
+{"id": "val_0124", "query": "如何调整待发货商品的规格选项", "faq_id": "FAQ_124", "subset": "standard", "is_ood": false}
+{"id": "val_0125", "query": "已提交的购买件数可以修改吗", "faq_id": "FAQ_125", "subset": "standard", "is_ood": false}
+{"id": "val_0126", "query": "订单已提交还可以追加买家留言吗", "faq_id": "FAQ_126", "subset": "standard", "is_ood": false}
+{"id": "val_0127", "query": "交易编号在订单详情哪里显示", "faq_id": "FAQ_127", "subset": "standard", "is_ood": false}
+{"id": "val_0128", "query": "未妥投时提前确认了订单如何处理", "faq_id": "FAQ_128", "subset": "standard", "is_ood": false}
+{"id": "val_0129", "query": "包裹未到时怎样延长确认时限", "faq_id": "FAQ_129", "subset": "standard", "is_ood": false}
+{"id": "val_0130", "query": "在哪里移除已结束的订单展示", "faq_id": "FAQ_130", "subset": "standard", "is_ood": false}
+{"id": "val_0131", "query": "如何从回收站还原一笔订单", "faq_id": "FAQ_131", "subset": "standard", "is_ood": false}
+{"id": "val_0132", "query": "商品历史订单能否快捷重复下单", "faq_id": "FAQ_132", "subset": "standard", "is_ood": false}
+{"id": "val_0133", "query": "平台自动关闭订单原因在哪里查", "faq_id": "FAQ_133", "subset": "standard", "is_ood": false}
+{"id": "val_0134", "query": "在门店交付订单中如何查看核销码", "faq_id": "FAQ_134", "subset": "standard", "is_ood": false}
+{"id": "val_0135", "query": "如何在关单后按正确规格重新购买", "faq_id": "FAQ_135", "subset": "standard", "is_ood": false}
+{"id": "val_0136", "query": "已付订金订单的剩余款项在哪里结算", "faq_id": "FAQ_136", "subset": "standard", "is_ood": false}
+{"id": "val_0137", "query": "怎样更新新订单默认选用的收货地点", "faq_id": "FAQ_137", "subset": "standard", "is_ood": false}
+{"id": "val_0138", "query": "能否为当前配送订单变更交付类型", "faq_id": "FAQ_138", "subset": "standard", "is_ood": false}
+{"id": "val_0139", "query": "账户过往订单清单可以按月筛选吗", "faq_id": "FAQ_139", "subset": "standard", "is_ood": false}
+{"id": "val_0140", "query": "如何在已有商品评价上新增使用反馈", "faq_id": "FAQ_140", "subset": "standard", "is_ood": false}
+{"id": "val_0141", "query": "如何重设商城账户登录凭据", "faq_id": "FAQ_141", "subset": "standard", "is_ood": false}
+{"id": "val_0142", "query": "账号要换为新手机号码在哪里操作", "faq_id": "FAQ_142", "subset": "standard", "is_ood": false}
+{"id": "val_0143", "query": "获取登录短信校验码失败如何排查", "faq_id": "FAQ_143", "subset": "standard", "is_ood": false}
+{"id": "val_0144", "query": "如何核查账号异常地点的登录记录", "faq_id": "FAQ_144", "subset": "standard", "is_ood": false}
+{"id": "val_0145", "query": "账户可以远程停止某个设备的会话吗", "faq_id": "FAQ_145", "subset": "standard", "is_ood": false}
+{"id": "val_0146", "query": "怎样申请结束该购物平台账户", "faq_id": "FAQ_146", "subset": "standard", "is_ood": false}
+{"id": "val_0147", "query": "购物账号因风控停用怎么发起申诉", "faq_id": "FAQ_147", "subset": "standard", "is_ood": false}
+{"id": "val_0148", "query": "如何编辑对外显示的个人资料", "faq_id": "FAQ_148", "subset": "standard", "is_ood": false}
+{"id": "val_0149", "query": "怎样取消购物应用促销类提醒", "faq_id": "FAQ_149", "subset": "standard", "is_ood": false}
+{"id": "val_0150", "query": "怎样为当前账号购买会员套餐", "faq_id": "FAQ_150", "subset": "standard", "is_ood": false}
+{"id": "val_0151", "query": "怎样终止会员周期性的自动付款", "faq_id": "FAQ_151", "subset": "standard", "is_ood": false}
+{"id": "val_0152", "query": "会员的服务截止日期从哪里查询", "faq_id": "FAQ_152", "subset": "standard", "is_ood": false}
+{"id": "val_0153", "query": "会员套餐提供哪些专属待遇", "faq_id": "FAQ_153", "subset": "standard", "is_ood": false}
+{"id": "val_0154", "query": "如何领取会员计划附带的抵扣券", "faq_id": "FAQ_154", "subset": "standard", "is_ood": false}
+{"id": "val_0155", "query": "会员购买记录完成,账号权限没有更新怎么办", "faq_id": "FAQ_155", "subset": "standard", "is_ood": false}
+{"id": "val_0156", "query": "取消会员时能否退还已支付的费用", "faq_id": "FAQ_156", "subset": "standard", "is_ood": false}
+{"id": "val_0157", "query": "会员计划能否建立共享资格给亲属", "faq_id": "FAQ_157", "subset": "standard", "is_ood": false}
+{"id": "val_0158", "query": "怎样核对积分的获取和消耗记录", "faq_id": "FAQ_158", "subset": "standard", "is_ood": false}
+{"id": "val_0159", "query": "怎么查询积分今年到期的那一批", "faq_id": "FAQ_159", "subset": "standard", "is_ood": false}
+{"id": "val_0160", "query": "如何更新购物账号用于验证的电子邮件地址", "faq_id": "FAQ_160", "subset": "standard", "is_ood": false}
+{"id": "val_0161", "query": "广州明天适合晾被子吗", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "天气"}
+{"id": "val_0162", "query": "周末海边的风会不会很大", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "天气"}
+{"id": "val_0163", "query": "空气湿度和体感温度有什么关系", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "天气"}
+{"id": "val_0164", "query": "今年第一场霜大概在什么时候", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "天气"}
+{"id": "val_0165", "query": "今天早上怎么全是雾", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "天气"}
+{"id": "val_0166", "query": "北方春天为什么容易沙尘", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "天气"}
+{"id": "val_0167", "query": "台风过后还会持续下雨吗", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "天气"}
+{"id": "val_0168", "query": "北京今晚会降到零度吗", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "天气"}
+{"id": "val_0169", "query": "上飞机前怎么看当地天气", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "天气"}
+{"id": "val_0170", "query": "山区有雷雨时能看见日落吗", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "天气"}
+{"id": "val_0171", "query": "用Python如何对列表元素去重", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "编程"}
+{"id": "val_0172", "query": "Git怎样重命名本地分支", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "编程"}
+{"id": "val_0173", "query": "这个循环为什么会越界", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "编程"}
+{"id": "val_0174", "query": "Java里接口可以定义默认方法吗", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "编程"}
+{"id": "val_0175", "query": "CSS怎么实现文字垂直居中", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "编程"}
+{"id": "val_0176", "query": "如何快速理解什么是闭包", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "编程"}
+{"id": "val_0177", "query": "JSON最后一行能不能有逗号", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "编程"}
+{"id": "val_0178", "query": "怎么将日期字符串转成时间对象", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "编程"}
+{"id": "val_0179", "query": "SQL里左连接会保留哪些行", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "编程"}
+{"id": "val_0180", "query": "为什么我的函数返回了None", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "编程"}
+{"id": "val_0181", "query": "两个负数相乘为什么是正的", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "数学"}
+{"id": "val_0182", "query": "怎么求等差数列前十项的和", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "数学"}
+{"id": "val_0183", "query": "梯形面积公式怎么推导", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "数学"}
+{"id": "val_0184", "query": "零的阶乘为什么等于一", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "数学"}
+{"id": "val_0185", "query": "投三枚硬币全反面的概率多大", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "数学"}
+{"id": "val_0186", "query": "三角形的高中线和角平分线有什么区别", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "数学"}
+{"id": "val_0187", "query": "一元二次方程没有实根怎么看出来", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "数学"}
+{"id": "val_0188", "query": "小数循环节怎么化成分数", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "数学"}
+{"id": "val_0189", "query": "怎么快速算出十五的平方", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "数学"}
+{"id": "val_0190", "query": "平行四边形面积已知能求周长吗", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "数学"}
+{"id": "val_0191", "query": "悬疑电影的非线性叙事有什么作用", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "娱乐"}
+{"id": "val_0192", "query": "经典武侠剧有哪些值得讨论的角色", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "娱乐"}
+{"id": "val_0193", "query": "为什么有些音乐会演两次安可", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "娱乐"}
+{"id": "val_0194", "query": "分镜稿和电影剧本有什么区别", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "娱乐"}
+{"id": "val_0195", "query": "看京剧应该先认识哪些行当", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "娱乐"}
+{"id": "val_0196", "query": "有哪些乐器常用来演奏爵士", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "娱乐"}
+{"id": "val_0197", "query": "纪录片一般怎样处理旁白", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "娱乐"}
+{"id": "val_0198", "query": "漫画分格的阅读顺序怎么看", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "娱乐"}
+{"id": "val_0199", "query": "怎么评价小说里的开放式结尾", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "娱乐"}
+{"id": "val_0200", "query": "老电影里为什么会加人工上色", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "娱乐"}
+{"id": "val_0201", "query": "体检报告上的空腹是什么意思", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "健康"}
+{"id": "val_0202", "query": "近视和散光是同一回事吗", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "健康"}
+{"id": "val_0203", "query": "去医院首次就医需要准备哪些资料", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "健康"}
+{"id": "val_0204", "query": "想了解成年人日常如何记录睡眠", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "健康"}
+{"id": "val_0205", "query": "为什么久坐后腿会麻", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "健康"}
+{"id": "val_0206", "query": "口腔溃疡通常挂哪一科", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "健康"}
+{"id": "val_0207", "query": "疫苗接种记录去哪里查看", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "健康"}
+{"id": "val_0208", "query": "人为什么会打哈欠", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "健康"}
+{"id": "val_0209", "query": "发烧时记录体温要写哪些信息", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "健康"}
+{"id": "val_0210", "query": "超声检查和X光原理有什么区别", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "健康"}
+{"id": "val_0211", "query": "我今天忙完突然觉得有点空", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "闲聊"}
+{"id": "val_0212", "query": "你会给一只橘猫取什么名字", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "闲聊"}
+{"id": "val_0213", "query": "怎么练习用左手写字", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "闲聊"}
+{"id": "val_0214", "query": "替我想一句给朋友的毕业祝福", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "闲聊"}
+{"id": "val_0215", "query": "窗台种的薄荷总掉叶子怎么办", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "闲聊"}
+{"id": "val_0216", "query": "周末一个人可以做点什么消遣", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "闲聊"}
+{"id": "val_0217", "query": "家里的猫为什么老坐纸箱里", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "闲聊"}
+{"id": "val_0218", "query": "想给小孩讲个关于海星的小故事", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "闲聊"}
+{"id": "val_0219", "query": "你觉得晚霞是什么颜色", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "闲聊"}
+{"id": "val_0220", "query": "帮我想一个读书会破冰问题", "faq_id": null, "subset": "ood", "is_ood": true, "ood_topic": "闲聊"}

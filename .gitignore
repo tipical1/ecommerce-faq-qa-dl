@@ -1,0 +1,39 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Large model weights & binary exports (keep git repo lightweight)
+checkpoints/
+exports/*.onnx
+exports/*.onnx.data
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# HuggingFace / dataset raw caches
+.cache/
+data/raw_cache/
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Temporary preview, videos, personal report artifacts & logs
+*.tmp
+*.mp4
+report/preview_pages/
+report/student_meta.json
+report/大作业报告.md
+report/*.pdf
+
+# Internal AI/Codex orchestration files (not part of course submission repo)
+AGENTS.md
+CODEX_MASTER_PLAN.md
+prompts/
+scripts/dispatch_codex.ps1
+outputs/codex_*_summary.md

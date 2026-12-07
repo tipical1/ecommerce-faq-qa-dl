@@ -1,0 +1,86 @@
+{
+  "model": "m2_biencoder_base",
+  "backbone": "bert-base-chinese",
+  "backbone_revision": "8f23c25b06e129b6c986331a13d8d025a92cf0ea",
+  "fallback_failures": [
+    {
+      "backbone": "hfl/chinese-macbert-base",
+      "reason": "repository has no model.safetensors for the fixed Torch 2.5.1 environment"
+    }
+  ],
+  "seed": 42,
+  "device": "cuda:0",
+  "gpu_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "torch_version": "2.5.1+cu121",
+  "amp_dtype": "float16",
+  "epochs": 4,
+  "best_epoch": 3,
+  "train_time_sec": 168.13157820000197,
+  "batch_size": 64,
+  "lr": 2.5e-05,
+  "trainable_transformer_layers": 4,
+  "num_params": 101677058,
+  "trainable_params": 28351490,
+  "selection": "mean(AFQMC val Macro-F1 at 0.5, FAQ validation Recall@1)",
+  "max_length": 64,
+  "model_options": {
+    "projection_dim": 0
+  },
+  "training_counts": {
+    "afqmc": 30898,
+    "faq": 2400,
+    "mined": 0
+  },
+  "objective": "cosine BCE",
+  "afqmc": {
+    "count": 4316,
+    "loss": 0.6823487281799316,
+    "threshold": 0.41500000000000004,
+    "val_macro_f1": 0.6517437175571088,
+    "accuracy": 0.6719184430027804,
+    "precision": 0.4785242290748899,
+    "recall": 0.6494768310911808,
+    "macro_f1": 0.6462788954862513,
+    "roc_auc": 0.7266441196577592
+  },
+  "faq": {
+    "overall": {
+      "count": 480,
+      "recall_at_1": 0.45625,
+      "recall_at_3": 0.6375,
+      "recall_at_5": 0.7229166666666667,
+      "mrr_at_5": 0.5545833333333333,
+      "ndcg_at_5": 0.5964742641796915
+    },
+    "standard": {
+      "count": 160,
+      "recall_at_1": 0.49375,
+      "recall_at_3": 0.725,
+      "recall_at_5": 0.8,
+      "mrr_at_5": 0.6119791666666666,
+      "ndcg_at_5": 0.6591274017176874
+    },
+    "colloquial": {
+      "count": 160,
+      "recall_at_1": 0.20625,
+      "recall_at_3": 0.36875,
+      "recall_at_5": 0.4875,
+      "mrr_at_5": 0.3026041666666667,
+      "ndcg_at_5": 0.34817852124111137
+    },
+    "typo": {
+      "count": 160,
+      "recall_at_1": 0.66875,
+      "recall_at_3": 0.81875,
+      "recall_at_5": 0.88125,
+      "mrr_at_5": 0.7491666666666668,
+      "ndcg_at_5": 0.7821168695802759
+    }
+  },
+  "latency_ms": {
+    "mean_ms": 46.21141979169655,
+    "p50_ms": 48.93090000041411,
+    "p95_ms": 62.48786499836569,
+    "qps": 21.63967271526429
+  }
+}

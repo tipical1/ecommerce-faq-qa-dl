@@ -1,0 +1,173 @@
+{
+  "parity": {
+    "m3_biencoder_hnm": {
+      "file": "bi_encoder.onnx",
+      "dtype": "float32",
+      "max_abs_diff": 6.258487701416016e-07,
+      "cases": [
+        {
+          "batch_size": 1,
+          "sequence_length": 13,
+          "max_abs_diff": 3.203749656677246e-07
+        },
+        {
+          "batch_size": 5,
+          "sequence_length": 18,
+          "max_abs_diff": 6.258487701416016e-07
+        },
+        {
+          "batch_size": 10,
+          "sequence_length": 18,
+          "max_abs_diff": 4.917383193969727e-07
+        },
+        {
+          "batch_size": 16,
+          "sequence_length": 16,
+          "max_abs_diff": 3.5762786865234375e-07
+        }
+      ],
+      "bytes": 406955494,
+      "output": "embeddings"
+    },
+    "m4_crossencoder_rdrop": {
+      "file": "cross_encoder.onnx",
+      "dtype": "float32",
+      "max_abs_diff": 4.76837158203125e-06,
+      "cases": [
+        {
+          "batch_size": 1,
+          "sequence_length": 23,
+          "max_abs_diff": 2.5033950805664062e-06
+        },
+        {
+          "batch_size": 5,
+          "sequence_length": 31,
+          "max_abs_diff": 1.430511474609375e-06
+        },
+        {
+          "batch_size": 10,
+          "sequence_length": 32,
+          "max_abs_diff": 4.291534423828125e-06
+        },
+        {
+          "batch_size": 16,
+          "sequence_length": 30,
+          "max_abs_diff": 4.76837158203125e-06
+        }
+      ],
+      "bytes": 406973867,
+      "output": "logits"
+    }
+  },
+  "tolerance": 0.0001,
+  "opset": 17,
+  "onnxruntime_version": "1.23.2",
+  "onnx_providers": [
+    "AzureExecutionProvider",
+    "CPUExecutionProvider"
+  ],
+  "latency": {
+    "brute_force_cpu_fp32": {
+      "device": "cpu",
+      "precision": "float32",
+      "mean_ms": 6629.705987500415,
+      "p50_ms": 6729.227300002094,
+      "p95_ms": 7860.876099998495,
+      "qps": 0.15083625154499922
+    },
+    "m5_pytorch_cpu_fp32": {
+      "device": "cpu",
+      "precision": "float32",
+      "mean_ms": 503.666212500093,
+      "p50_ms": 519.5839499992871,
+      "p95_ms": 675.303545000861,
+      "qps": 1.985441896203858
+    },
+    "brute_force_gpu_fp16": {
+      "device": "cuda:0",
+      "precision": "float16",
+      "mean_ms": 56.45267812531074,
+      "p50_ms": 57.665550000820076,
+      "p95_ms": 64.10216000131186,
+      "qps": 17.7139514582506
+    },
+    "m5_pytorch_gpu_fp16": {
+      "device": "cuda:0",
+      "precision": "float16",
+      "mean_ms": 31.948596875054136,
+      "p50_ms": 31.189350000204286,
+      "p95_ms": 37.955800000054296,
+      "qps": 31.300279129967443
+    },
+    "m5_onnx_cpu_fp32": {
+      "device": "cpu",
+      "precision": "float32",
+      "mean_ms": 587.3176031252569,
+      "p50_ms": 596.7465000012453,
+      "p95_ms": 668.8842400009889,
+      "qps": 1.7026562709490771
+    }
+  },
+  "speedup": {
+    "onnx_vs_torch_cpu": {
+      "p50_ms": 0.8706945914189742,
+      "p95_ms": 1.0095970343087506
+    },
+    "cascade_vs_brute_cpu": {
+      "p50_ms": 12.951183923235748,
+      "p95_ms": 11.640507677163862
+    },
+    "cascade_vs_brute_gpu": {
+      "p50_ms": 1.848885917803429,
+      "p95_ms": 1.688863362153351
+    },
+    "onnx_cpu_vs_brute_gpu": {
+      "p50_ms": 0.09663324376548457,
+      "p95_ms": 0.09583446008717007
+    }
+  },
+  "protocol": {
+    "queries": 32,
+    "query_ids": [
+      "test_0001",
+      "test_0067",
+      "test_0136",
+      "test_0205",
+      "test_0271",
+      "test_0340",
+      "test_0409",
+      "test_0478",
+      "test_0002",
+      "test_0068",
+      "test_0137",
+      "test_0206",
+      "test_0272",
+      "test_0341",
+      "test_0410",
+      "test_0479",
+      "test_0003",
+      "test_0069",
+      "test_0138",
+      "test_0207",
+      "test_0273",
+      "test_0342",
+      "test_0411",
+      "test_0480",
+      "test_0481",
+      "test_0492",
+      "test_0504",
+      "test_0516",
+      "test_0528",
+      "test_0540",
+      "test_0552",
+      "test_0564"
+    ],
+    "samples_per_subset": 8,
+    "warmup": 10,
+    "batch_size": 1,
+    "cpu_threads": 4,
+    "gpu_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "top_k": 5,
+    "end_to_end": true
+  }
+}
